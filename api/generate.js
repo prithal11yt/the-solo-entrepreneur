@@ -43,10 +43,21 @@ export default async function handler(req, res) {
         max_tokens: 1500,
       }),
     });
-    if (!response.ok) return res.status(502).json({ error: 'Generation failed. Please try again.' });
+    if (!response.ok) {
+      // Log only OpenAI's status and short error code (e.g. invalid_api_key, insufficient_quota),
+      // never the key, the prompt or the provider's message. The browser still gets a generic error.
+      let code = '';
+      try {
+        const err = (await response.json())?.error;
+        code = String(err?.code || err?.type || '').replace(/[^\w.-]/g, '').slice(0, 60);
+      } catch {}
+      console.error('[generate] OpenAI request failed with status', response.status, code || '(no code)');
+      return res.status(502).json({ error: 'Generation failed. Please try again.' });
+    }
     const data = await response.json();
     return res.status(200).json({ choices: data.choices });
-  } catch {
+  } catch (err) {
+    console.error('[generate] OpenAI request did not complete:', err?.name || 'Error');
     return res.status(502).json({ error: 'Generation failed. Please try again.' });
   }
 }
