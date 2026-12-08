@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Free Opus Clip Alternative: Find Viral Clips With Claude</title>
+<meta name="description" content="A free Opus Clip alternative: two Claude Code skills that scan long videos, score every candidate clip on a rubric and render only the winners."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/free-opus-clip-alternative-claude"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/free-opus-clip-alternative-claude"/>
+<meta property="og:title" content="Free Opus Clip Alternative: Find Viral Clips With Claude"/>
+<meta property="og:description" content="A free Opus Clip alternative: two Claude Code skills that scan long videos, score every candidate clip on a rubric and render only the winners."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="Free Opus Clip Alternative: Find Viral Clips With Claude"/>
+<meta name="twitter:description" content="A free Opus Clip alternative: two Claude Code skills that scan long videos, score every candidate clip on a rubric and render only the winners."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "A free Opus Clip alternative that scores every clip before it cuts one", "description": "A free Opus Clip alternative: two Claude Code skills that scan long videos, score every candidate clip on a rubric and render only the winners.", "image": "https://www.thesoloentrepreneur.in/images/og-default.png", "author": {"@type": "Person", "name": "Prithal Bhardwaj", "url": "https://www.thesoloentrepreneur.in"}, "publisher": {"@type": "Organization", "name": "The Solo Entrepreneur", "url": "https://www.thesoloentrepreneur.in", "logo": {"@type": "ImageObject", "url": "https://www.thesoloentrepreneur.in/images/icon-512.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://www.thesoloentrepreneur.in/blog/free-opus-clip-alternative-claude"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thesoloentrepreneur.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.thesoloentrepreneur.in/blog"}, {"@type": "ListItem", "position": 3, "name": "Free Opus Clip Alternative With Claude", "item": "https://www.thesoloentrepreneur.in/blog/free-opus-clip-alternative-claude"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this Opus Clip alternative really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Both skills are free downloads (enter your email to get the ZIP). They use free tools like ffmpeg and whisper.cpp and call no paid API. You need Claude Code, which runs on a paid Claude plan."}}, {"@type": "Question", "name": "Does it work on Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Not as shipped. Stream Clipper uses macOS font paths (editable for Linux), and Reel Finder draws its title card with macOS's AppKit."}}, {"@type": "Question", "name": "Can I clip other people's podcasts or streams?", "acceptedAnswer": {"@type": "Answer", "text": "Only with the creator's permission or a clear clipping policy. Use the skills on your own videos, or footage you have the rights to clip."}}, {"@type": "Question", "name": "How long does it take?", "acceptedAnswer": {"@type": "Answer", "text": "The audio scan of an 11.6-hour stream took 45 seconds. Each candidate takes about 75 seconds to inspect, and each final reel one to three minutes to render."}}, {"@type": "Question", "name": "Will high-scoring clips go viral?", "acceptedAnswer": {"@type": "Answer", "text": "No score can promise that. The rubric ranks clips by whether they keep their promise and make sense to a stranger. Compare scores with real results after a few weeks and tune the weights."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+.db-btns{display:flex;flex-direction:column;gap:10px}
+.sidebar-cta .download-btn + .download-btn{margin-top:10px}
+.post-svg{margin:28px 0;color:var(--ink)}
+.post-svg svg{width:100%;height:auto;display:block}
+.post-svg figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · Clipping · 2 Free Skills</div>
+    <h1 class="post-title">A free <em>Opus Clip alternative</em> that scores every clip before it cuts one</h1>
+    <p class="post-subtitle">Two Claude Code skills that find the moments worth posting in your long videos. One scanned an 11.6-hour stream in 45 seconds. The other scored 28 candidate clips and rendered only the top 5.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 9 min read</span><span>📦 2 free skills</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+      <p>Opus Clip is a paid auto-clipping tool. If you are reading this, you are probably looking for an Opus Clip alternative that costs nothing and gives you more say in which moments get picked. I built mine with <a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener">Claude Code</a>. It is two free skills, and the most useful part of them is not the cutting. It is the scoring.</p>
+
+      <p>Here is the problem I kept running into. Finding the loud or busy moments in a long video is easy. Deciding whether one of those moments is actually a reel is hard. A laugh with no setup is not a reel. A great point that stops before the answer is not a reel. So both skills make Claude list the candidates, score every one against a written rubric, and only then render the winners.</p>
+
+      <div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Get both clipping skills free</p>
+          <p>Stream Clipper for long streams, podcasts and webinars. Reel Finder for your own talking-head and tutorial videos. Enter your email and the ZIP downloads.</p>
+        </div>
+        <div class="db-btns">
+          <a class="download-btn" href="/downloads/stream-clipper-skill.zip" data-lead="stream-clipper-skill" download>⬇ Stream Clipper (ZIP, 28 KB)</a>
+          <a class="download-btn" href="/downloads/reel-finder-skill.zip" data-lead="reel-finder-skill" download>⬇ Reel Finder (ZIP, 19 KB)</a>
+        </div>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">11.6 h</span><span class="label">stream scanned</span></div>
+        <div class="number-box"><span class="num">45 s</span><span class="label">for the audio scan</span></div>
+        <div class="number-box"><span class="num">28</span><span class="label">candidate clips scored</span></div>
+        <div class="number-box"><span class="num">5</span><span class="label">rendered</span></div>
+      </div>
+
+      <h2 id="why">Why loud is not the same as good</h2>
+
+      <p>The stream scanner started out doing what most clipping approaches do. It listened to the audio and flagged the strongest peaks: jumps in loudness, laughing and shouting, and for YouTube videos, timestamps viewers wrote in the comments.</p>
+
+      <p>Then I looked at what it found. Most audio-only peaks were false alarms: coming back from a break, an alert, music, two people talking over each other. And the peaks that were real moments often had no ending inside the window. Long recordings resolve slowly. The payoff was often one to three minutes later, so a clip cut around the peak would ask a question and never answer it.</p>
+
+      <p>The one signal that was reliably good was a viewer's comment timestamp. Somebody watched that moment and cared enough to write the time down. Everything else needed a judge.</p>
+
+      <div class="callout ink">
+        <div class="callout-label">The rule both skills are built on</div>
+        <p style="margin:0;font-size:19px">The first two seconds plant a question. The last two seconds answer it. If a clip can't do both, it is not a reel yet.</p>
+      </div>
+
+      <h2 id="two-skills">The two skills in this free Opus Clip alternative</h2>
+
+      <div class="table-scroll">
+      <table class="post-table">
+        <tr><th></th><th>Stream Clipper</th><th>Reel Finder</th></tr>
+        <tr><td><strong>Made for</strong></td><td>Streams, podcasts, interviews, webinars, 1 to 12 hours long</td><td>Your own talking-head, tutorial and explainer videos</td></tr>
+        <tr><td><strong>How it finds moments</strong></td><td>Scans the audio only, then inspects the top peaks</td><td>Reads the whole transcript and lists every stretch that could stand alone</td></tr>
+        <tr><td><strong>How it judges</strong></td><td>6 criteria, 0 to 3 each, max 18. Keep 12+</td><td>7 judged scores, 0 to 10, weighted, plus measured deductions. Build 75+</td></tr>
+        <tr><td><strong>Output</strong></td><td>9:16 reels at 1080x1920, 60 fps, with hook text and captions</td><td>1080x1920 reels with a title card</td></tr>
+        <tr><td><strong>Sources</strong></td><td>Local files and YouTube links</td><td>Local files and YouTube links</td></tr>
+      </table>
+      </div>
+
+      <p>Use them on your own streams and videos, or footage you have the rights to clip. Reposting another creator's stream or podcast can break copyright law and platform rules, and can get your account struck.</p>
+
+      <figure class="post-svg">
+        <svg viewBox="0 0 760 120" role="img" aria-label="Stream Clipper pipeline: scan audio, inspect top peaks, judge with rubric, render, check bookends" xmlns="http://www.w3.org/2000/svg" font-family="Geist, sans-serif" font-size="14">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="4" y="30" width="128" height="56" rx="10"/>
+            <rect x="160" y="30" width="128" height="56" rx="10"/>
+            <rect x="316" y="30" width="128" height="56" rx="10" stroke-width="3"/>
+            <rect x="472" y="30" width="128" height="56" rx="10"/>
+            <rect x="628" y="30" width="128" height="56" rx="10"/>
+            <path d="M132 58h24M288 58h24M444 58h24M600 58h24"/>
+          </g>
+          <g fill="currentColor" text-anchor="middle">
+            <text x="68" y="54" font-weight="700">1. Scan</text><text x="68" y="73">audio only</text>
+            <text x="224" y="54" font-weight="700">2. Inspect</text><text x="224" y="73">top ~12 peaks</text>
+            <text x="380" y="54" font-weight="700">3. Judge</text><text x="380" y="73">rubric, keep 12+</text>
+            <text x="536" y="54" font-weight="700">4. Render</text><text x="536" y="73">9:16 reels</text>
+            <text x="692" y="54" font-weight="700">5. Check</text><text x="692" y="73">first + last 2 s</text>
+            <text x="380" y="112" font-size="12">Most of the quality comes from step 3</text>
+          </g>
+        </svg>
+        <figcaption>Steps 1, 2 and 4 are scripts. Step 3 is Claude reading transcripts and looking at frames.</figcaption>
+      </figure>
+
+      <h2 id="stream-clipper">How the stream clipper works, step by step</h2>
+
+      <h3><span class="step-num">1</span>Scan the audio (45 seconds for 11.6 hours)</h3>
+      <p>The scanner never watches the video. It reads the audio and ranks the strongest peaks. On an 11.6-hour stream that took 45 seconds. For a YouTube link it downloads low-bitrate audio plus the comments, so viewer timestamps, chat replay and the "most replayed" graph become extra signals.</p>
+
+      <h3><span class="step-num">2</span>Inspect the top dozen peaks</h3>
+      <p>For each of the top 12 or so candidates, it cuts just that window at 1080p and transcribes it with word timings using <a href="https://github.com/ggerganov/whisper.cpp" target="_blank" rel="noopener">whisper.cpp</a>, a free speech-to-text tool that runs on your own machine. Each gets a timed transcript and a contact sheet with one frame every four seconds, about 75 seconds of work per candidate. Claude reads the transcript and looks at the frames, the way you would scrub through it.</p>
+
+      <h3><span class="step-num">3</span>Judge against the rubric</h3>
+      <p>This is the step that matters. Before anything else, Claude writes two sentences for each candidate: the promise (the question the opening plants) and the delivery (the exact line that answers it). If it can't find the delivery, it widens the window and looks again. Then it writes the story in one line, "someone wants X, Y gets in the way, it ends with Z", and scores it.</p>
+
+      <div class="table-scroll">
+      <table class="post-table">
+        <tr><th>Criterion</th><th>Scores 0 when</th><th>Scores 3 when</th></tr>
+        <tr><td><strong>Promise kept</strong></td><td>Opening and ending are about different things</td><td>The last 2 seconds answer exactly what the first 2 asked</td></tr>
+        <tr><td><strong>Complete story</strong></td><td>Setup with no ending, or an ending with no setup</td><td>Setup, turn, payoff and a final reaction are all on screen</td></tr>
+        <tr><td><strong>Stands alone</strong></td><td>Needs the previous 10 minutes to make sense</td><td>A stranger gets it with no context</td></tr>
+        <tr><td><strong>First 2 seconds</strong></td><td>Slow walk-up, a menu, small talk</td><td>Action or a line that raises a question straight away</td></tr>
+        <tr><td><strong>Payoff and reaction</strong></td><td>Builds and fizzles, or it's just yelling</td><td>One clear beat with a genuine reaction or a line that lands</td></tr>
+        <tr><td><strong>Share reason</strong></td><td>Could be from any video</td><td>You can finish the sentence "send this to someone who..."</td></tr>
+      </table>
+      </div>
+
+      <p>The maximum is 18. Keep 12 or more. A 0 or 1 on promise kept or complete story drops the clip whatever the total. Sponsor reads, alerts, spoilers and anything about a private person are automatic rejects.</p>
+
+      <p>The reel is then built backwards from the delivery, with jump cuts that drop filler and tangents, to a target of 20 to 40 seconds.</p>
+
+      <h3><span class="step-num">4</span>Render, then check the bookends</h3>
+      <p>A draft render takes seconds; the final one takes one to three minutes per reel, with a three-to-seven-word hook on top. Then a checker puts three frames from the first two seconds beside three from the last two. If someone seeing only those six frames can't say what the reel was about and how it ended, it goes back for another pass.</p>
+
+      <h2 id="reel-finder">How the reel finder scores clips from my own videos</h2>
+
+      <p>For my own tutorials and talking-head videos I wanted something stricter, so the reel finder starts from the transcript instead of the audio. Claude reads every sentence and lists every run of consecutive sentences that could stand alone, 10 to 15 per video, including short and long versions of the same moment. It never stitches separate parts together. On one batch it listed 28 candidates. A script ranked them and only the top 5 were rendered.</p>
+
+      <div class="table-scroll">
+      <table class="post-table">
+        <tr><th>Score (0–10)</th><th>Weight</th><th>A 10 looks like</th></tr>
+        <tr><td>Hook</td><td>x2.5</td><td>The first sentence is a specific claim, number or tension</td></tr>
+        <tr><td>Payoff</td><td>x2.0</td><td>The last sentence delivers what the first one promised</td></tr>
+        <tr><td>Stands alone</td><td>x1.5</td><td>Nothing refers to anything outside the clip</td></tr>
+        <tr><td>Story</td><td>x1.5</td><td>Setup, then proof or steps, then the result</td></tr>
+        <tr><td>Value</td><td>x1.0</td><td>The viewer can use it today</td></tr>
+        <tr><td>Topic</td><td>x0.5</td><td>Names a tool or result people search for</td></tr>
+        <tr><td>Visual</td><td>x0.5 + face</td><td>Something worth watching, plus up to 5 points for a face on screen</td></tr>
+      </table>
+      </div>
+
+      <p>Hook and payoff carry 45 of the roughly 100 points on purpose. A clip that opens on a real promise and closes the loop is most of what makes a short work. Then the script takes points off for things it can measure:</p>
+
+      <ul>
+        <li>Longer than 60 seconds: minus 3 for every extra 10 seconds.</li>
+        <li>Shorter than 18 seconds: minus 8.</li>
+        <li>Opens on a filler word like "so", "and" or "but" (or तो and लेकिन in Hindi): minus 3.</li>
+        <li>Each phrase that points outside the clip, like "later in this video": minus 4.</li>
+        <li>Each flag the judge adds, such as "promises two tips, delivers one": minus 5.</li>
+      </ul>
+
+      <p>75 and above is worth building. 65 to 75 only if you need volume. Under 65, skip it.</p>
+
+      <h2 id="wrong">What went wrong, and what I'd tell you first</h2>
+
+      <ul>
+        <li><strong>Audio peaks lie.</strong> Expect to reject most audio-only candidates. Trust viewer comment timestamps first.</li>
+        <li><strong>Calm talk hides its best points.</strong> Loudness finds laughs and raised voices, not quiet insights. On podcasts, ask Claude to also read wider stretches of the transcript.</li>
+        <li><strong>Endings come late.</strong> In long recordings the payoff is often one to three minutes after the peak. The skill has a widen option for exactly this.</li>
+        <li><strong>Word timings drift.</strong> Whisper's timings can be off by a second or so around music, game audio and crosstalk, so Claude pulls a frame at each cut point before committing to it.</li>
+        <li><strong>Claude can't hear.</strong> It reads and it looks, but jump-cut smoothness and caption timing are unchecked until you listen. Transcripts also mishear names. Watch every reel before you post it.</li>
+        <li><strong>A score is not a view count.</strong> It ranks clips. After a few weeks, compare the scores with how the posted clips did and adjust the weights for your audience.</li>
+      </ul>
+
+      <p>If you want the editing side of this (hooks, on-screen text, length, what makes a podcast clip travel), I wrote that up separately in <a href="how-to-make-viral-podcast-clips.html">how to make viral podcast clips</a>.</p>
+
+      <h2 id="download">What's in the free download and how to set it up</h2>
+
+      <p>Two ZIPs, both free. They run locally on a Mac and call no paid API. Your only cost is the Claude plan you already use for Claude Code.</p>
+
+      <ul>
+        <li><strong>Stream Clipper (28 KB):</strong> <code>SKILL.md</code> (the stages Claude follows), <code>references/rubric.md</code> (promise and delivery, story beats, the 18-point score, trim and hook rules) and the scripts for scan, inspect, render and the bookend check.</li>
+        <li><strong>Reel Finder (19 KB):</strong> <code>SKILL.md</code>, <code>SCORING.md</code>, the prep, score and render scripts, and <code>style.json</code> for speed, colours, caption languages and your own filler words.</li>
+      </ul>
+
+      <h3>Setup</h3>
+      <ol>
+        <li>Install the tools: <code>brew install ffmpeg whisper-cpp</code>, plus <a href="https://github.com/yt-dlp/yt-dlp" target="_blank" rel="noopener">yt-dlp</a> if you want to use YouTube links. The Whisper model is about 3 GB, and each README has the one-line download. Reel Finder also needs Xcode Command Line Tools for its title card.</li>
+        <li>Copy each folder into your Claude skills folder (for example <code>~/.claude/skills/</code>).</li>
+        <li>Make an empty project folder and open it in Claude Code. For Stream Clipper, run its setup script once; it tells you what is missing.</li>
+        <li>Ask in plain words: "Find the best 5 reels in this recording" or "Show me the score table before you render anything."</li>
+      </ol>
+
+      <p>One tip from the README: give Reel Finder the original camera file, not the published YouTube video. Faces and on-screen text stay sharper. Both skills sit alongside the rest of my <a href="../free-claude-skills">free Claude Code skills</a>. And if you'd rather not film at all, the <a href="faceless-reels-autopilot-claude-code.html">faceless reels autopilot</a> post shows the other end of the spectrum.</p>
+
+      <h2 id="right-for-you">Is this the right Opus Clip alternative for you?</h2>
+
+      <p>Be honest about the trade. A paid auto-clipping tool runs in a browser. This setup needs a Mac, a 3 GB Whisper model, a few terminal commands and Claude Code. What you get back is control: you can read why every clip was picked, change the rubric and weights, and see every reject with its reason. If you clip one video a month, it may not be worth the setup. If you record long-form every week, it is.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Is this Opus Clip alternative really free?</h3>
+        <p>Yes. Both skills are free downloads (enter your email to get the ZIP). They use free tools like ffmpeg and whisper.cpp and call no paid API. You need Claude Code, which runs on a paid Claude plan.</p>
+        <h3>Does it work on Windows?</h3>
+        <p>Not as shipped. Stream Clipper uses macOS font paths (editable for Linux), and Reel Finder draws its title card with macOS's AppKit.</p>
+        <h3>Can I clip other people's podcasts or streams?</h3>
+        <p>Only with the creator's permission or a clear clipping policy. Use the skills on your own videos, or footage you have the rights to clip.</p>
+        <h3>How long does it take?</h3>
+        <p>The audio scan of an 11.6-hour stream took 45 seconds. Each candidate takes about 75 seconds to inspect, and each final reel one to three minutes to render.</p>
+        <h3>Will high-scoring clips go viral?</h3>
+        <p>No score can promise that. The rubric ranks clips by whether they keep their promise and make sense to a stranger. Compare scores with real results after a few weeks and tune the weights.</p>
+      </div>
+
+      <div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Download both skills</p>
+          <p>The rubric, the scoring weights, every script and the setup steps. Free, enter your email to get the ZIP.</p>
+        </div>
+        <div class="db-btns">
+          <a class="download-btn" href="/downloads/stream-clipper-skill.zip" data-lead="stream-clipper-skill" download>⬇ Stream Clipper (ZIP, 28 KB)</a>
+          <a class="download-btn" href="/downloads/reel-finder-skill.zip" data-lead="reel-finder-skill" download>⬇ Reel Finder (ZIP, 19 KB)</a>
+        </div>
+      </div>
+
+      <p>Start with one recording, read the score table and argue with it. When you disagree with a pick, tell Claude why and add the reason to the rubric.</p>
+
+      <div class="post-tags">
+        <span class="post-tag">Claude Code</span>
+        <span class="post-tag">Opus Clip Alternative</span>
+        <span class="post-tag">Video Clipping</span>
+        <span class="post-tag">Reels</span>
+        <span class="post-tag">Shorts</span>
+        <span class="post-tag">whisper.cpp</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free · 2 Claude skills</h4>
+        <p>Stream Clipper and Reel Finder. Enter your email to download.</p>
+        <a class="download-btn" href="/downloads/stream-clipper-skill.zip" data-lead="stream-clipper-skill" download>⬇ Stream Clipper</a>
+        <a class="download-btn" href="/downloads/reel-finder-skill.zip" data-lead="reel-finder-skill" download>⬇ Reel Finder</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#why">Why Loud Isn't Good</a></li>
+          <li><a href="#two-skills">The Two Skills</a></li>
+          <li><a href="#stream-clipper">Stream Clipper, Step by Step</a></li>
+          <li><a href="#reel-finder">How Reel Finder Scores</a></li>
+          <li><a href="#wrong">What Went Wrong</a></li>
+          <li><a href="#download">Download and Setup</a></li>
+          <li><a href="#right-for-you">Is It Right for You?</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free skill and kit in one place, ready to drop into Claude Code.</p></a>
+      <a href="how-to-make-viral-podcast-clips.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">PLAYBOOK</div><h4>How to Make Viral Podcast Clips</h4><p>What the top interview shows do in the first seconds of a clip, and why.</p></a>
+      <a href="faceless-reels-autopilot-claude-code.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE KIT</div><h4>Faceless Reels on Autopilot</h4><p>Three animated reels a day, made by Claude Code with free tools.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>

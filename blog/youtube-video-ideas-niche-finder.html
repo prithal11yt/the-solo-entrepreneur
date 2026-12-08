@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>YouTube Video Ideas on Autopilot: Free Niche Finder</title>
+<meta name="description" content="Get 10 scored YouTube video ideas every Monday. A free Python niche finder tracks competitors, Trends and your own data; Claude writes the list."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/youtube-video-ideas-niche-finder"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/youtube-video-ideas-niche-finder"/>
+<meta property="og:title" content="YouTube Video Ideas on Autopilot: Free Niche Finder"/>
+<meta property="og:description" content="A free Python radar watches about 115 channels all week. Every Monday Claude turns the data into 10 scored YouTube video ideas, each with the numbers behind it."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="YouTube Video Ideas on Autopilot: Free Niche Finder"/>
+<meta name="twitter:description" content="A free Python radar watches about 115 channels all week. Every Monday Claude turns the data into 10 scored YouTube video ideas, each with the numbers behind it."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"How I get 10 YouTube video ideas every Monday from a free niche finder","description":"Get 10 scored YouTube video ideas every Monday. A free Python niche finder tracks competitors, Trends and your own data; Claude writes the list.","image":"https://www.thesoloentrepreneur.in/images/og-default.png","author":{"@type":"Person","name":"Prithal Bhardwaj","url":"https://www.thesoloentrepreneur.in"},"publisher":{"@type":"Organization","name":"The Solo Entrepreneur","url":"https://www.thesoloentrepreneur.in","logo":{"@type":"ImageObject","url":"https://www.thesoloentrepreneur.in/images/icon-512.png"}},"datePublished":"2026-12-09","dateModified":"2026-12-09","mainEntityOfPage":"https://www.thesoloentrepreneur.in/blog/youtube-video-ideas-niche-finder"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.thesoloentrepreneur.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.thesoloentrepreneur.in/blog"},{"@type":"ListItem","position":3,"name":"YouTube Video Ideas Niche Finder","item":"https://www.thesoloentrepreneur.in/blog/youtube-video-ideas-niche-finder"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is the YouTube niche finder really free?","acceptedAnswer":{"@type":"Answer","text":"The radar is free and uses only Python's standard library. The YouTube Data API key is free too, with a quota of 10,000 units a day. The weekly idea-writing step uses Claude Code or another agent, and Claude Code needs a paid Claude plan."}},{"@type":"Question","name":"Do I need to know how to code?","acceptedAnswer":{"@type":"Answer","text":"No. You edit two settings files (your watchlist and config) and run two commands. If that feels like a lot, open the folder in Claude Code and ask it to set things up and explain each step in simple words."}},{"@type":"Question","name":"How many channels should I track?","acceptedAnswer":{"@type":"Answer","text":"The setup guide suggests 20 to 60 competitors in your own market and language, plus 20 to 50 channels in a bigger or faster market whose topics reach yours later. I track about 115 in total."}},{"@type":"Question","name":"Will it use up my YouTube API quota?","acceptedAnswer":{"@type":"Answer","text":"Not normally. A daily run uses about 2 to 3 units per tracked channel and a weekly run about 1,000 to 1,500, out of 10,000 a day. A topic deep-dive costs 3,500 to 5,000 units, so run it on a different day from the weekly run."}},{"@type":"Question","name":"Does it work for channels outside India or in English?","acceptedAnswer":{"@type":"Answer","text":"Yes. The example config is set up for a Hindi-audio channel in India, but you change the region, language, time zone and keyword lists for your own niche. For Latin-script languages, set native_script_regex to an empty string."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · YouTube Research · Free Tool</div>
+    <h1 class="post-title">How I get 10 <em>YouTube video ideas</em> every Monday from a free niche finder</h1>
+    <p class="post-subtitle">A small Python radar watches about 115 channels all week. On Monday, Claude turns the data into ten scored ideas, each with the numbers behind it. Here is how it works and what my own data taught me.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 8 min read</span><span>📦 Free download</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+      <p>Every Monday I get ten YouTube video ideas, each with a score and a reason. I don't brainstorm them. A small program collects data all week, and on Monday Claude reads it and writes the shortlist. I just pick.</p>
+
+      <p>I call it a radar. It is really a YouTube niche finder: it tracks competitors, spots videos that are beating their channel's normal views, checks what people are searching for, and compares all of that with what has actually brought subscribers to my own channel. The code is free to download below.</p>
+
+      <div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Download the YouTube Niche Radar</p>
+          <p>The Python radar, example config and watchlist, and the daily and weekly Claude prompts. Nothing to install beyond Python.</p>
+        </div>
+        <a class="download-btn" href="/downloads/youtube-niche-radar.zip" data-lead="youtube-niche-radar" download>⬇ Download free (ZIP, 43 KB)</a>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">~115</span><span class="label">channels tracked</span></div>
+        <div class="number-box"><span class="num">10</span><span class="label">scored ideas every Monday</span></div>
+        <div class="number-box"><span class="num">8.3 vs 1.9</span><span class="label">subs per 1K views, long-form vs Shorts</span></div>
+        <div class="number-box"><span class="num">0</span><span class="label">packages to install</span></div>
+      </div>
+
+      <h2 id="what-is">What the YouTube niche finder is</h2>
+
+      <p>It is a set of Python scripts that use only Python's standard library, so there is nothing extra to install. It has two parts:</p>
+
+      <ul>
+        <li><strong>A daily collector.</strong> It checks every channel on my watchlist for new uploads and saves a view count snapshot for each recent video. Over days, those snapshots show how fast a video is gaining views.</li>
+        <li><strong>A weekly report.</strong> It adds YouTube autocomplete suggestions, Google Trends for YouTube search, GitHub and Hacker News, viewer comments, checks for whether a topic is already covered in my language, and my own YouTube Studio data. Then it scores everything and builds an HTML page.</li>
+      </ul>
+
+      <p>All the data stays on my laptop in one small SQLite database file. The last step is Claude. Every Monday it reads the scored data and writes ten ideas, each with a title, a pillar, five scores and a "why" that has to quote real numbers from that week.</p>
+
+      <h2 id="how">How it turns data into YouTube video ideas, step by step</h2>
+
+      <h3>1. Build two watchlists</h3>
+      <p>The first list is <strong>home</strong>: competitors in my own market and language. The second is <strong>early</strong>: channels in a bigger or faster market whose topics tend to reach mine weeks later. If an English channel's video on a new tool is exploding today, that topic often shows up in my market later. Between the two lists I track about 115 channels.</p>
+
+      <h3>2. Measure view speed every day</h3>
+      <p>Raw views are misleading. A big channel gets big numbers on an average video. So the radar uses an <strong>early score</strong>: a video's views divided by its channel's median views, adjusted for how old the video is. By default, a home-market video counts as a breakout at 2.5× its channel's normal views for its age, and an early-signal video at 2×, whatever the channel's size. Once my Studio export is loaded, the age curve blends in my own channel's real growth pattern.</p>
+
+      <h3>3. Collect demand signals weekly</h3>
+      <p>Autocomplete shows what people are typing right now, and new suggestions compared with last week stand out. Google Trends shows whether a topic is rising. Comments on my videos and competitors' videos show what viewers ask for. Language checks show whether a topic already has videos in my language. That last one is where the gaps are.</p>
+
+      <h3>4. Score every topic</h3>
+      <div class="table-scroll">
+      <table class="post-table">
+        <tr><th>Part of the score</th><th>Weight</th><th>What it asks</th></tr>
+        <tr><td>Demand</td><td>30%</td><td>Are people searching for and watching this?</td></tr>
+        <tr><td>Business fit</td><td>25%</td><td>Does it fit a channel about building a business?</td></tr>
+        <tr><td>Subscriber value</td><td>20%</td><td>Have similar videos brought me subscribers?</td></tr>
+        <tr><td>Language gap</td><td>15%</td><td>Is it missing in my language?</td></tr>
+        <tr><td>Timing</td><td>10%</td><td>Is it rising right now?</td></tr>
+      </table>
+      </div>
+      <p>Each part is scored 0 to 5. Any idea with a business fit below 2.5 is dropped, however big the demand. That rule keeps out viral consumer hacks that would bring views and no useful subscribers.</p>
+
+      <h3>5. Claude writes the shortlist on Monday</h3>
+      <p>The weekly prompt asks for a fixed mix: about six <strong>Core</strong> ideas on the channel's main topic, three <strong>Trend → Business</strong> ideas (a rising tool taught as "how to earn or build with it"), and one <strong>Experiment</strong> borrowed from an early-signal breakout. It also lists two to four of my existing videos that did well with viewers but had weak packaging, so I can retitle them, plus a short "avoid" list. The most important line in the prompt is the simplest one: never invent numbers.</p>
+
+      <h2 id="findings">What one channel's data taught me about YouTube video ideas</h2>
+
+      <p>These came from my own channel's YouTube Studio data, so treat them as one channel's results. The radar recalculates them from your data, and you should trust your numbers over mine.</p>
+
+      <ul>
+        <li><strong>Long-form brought far more subscribers.</strong> About 8.3 subscribers per 1,000 views for long videos, against about 1.9 for Shorts. Shorts still bring views. They just didn't turn into subscribers at anything like the same rate.</li>
+        <li><strong>21 to 40 minutes was the best length for subscribers.</strong></li>
+        <li><strong>Clickable is not the same as valuable.</strong> "FREE", tool names and numbers in titles raised click-through rate but lowered subscribers per view. I still use them sometimes. I just know the trade I'm making.</li>
+        <li><strong>"Claude" in a title went with a 2.05× higher median outlier score.</strong> That is a correlation in one niche at one moment, not a rule, but it is the kind of signal the radar exists to catch.</li>
+        <li><strong>Lead generation, AI agents, client work and course-style videos converted best.</strong> Generic lists of startup ideas and website videos converted worst.</li>
+        <li><strong>Watch out for ambiguous words.</strong> My channel's data is partly Hindi, and in Hindi "saas" also means mother-in-law. So its Trends and autocomplete data are polluted. The config has a <code>trends_ignore</code> list for exactly this.</li>
+      </ul>
+
+      <div class="callout accent">
+        <div class="callout-label">Why subscriber value gets 20%</div>
+        <p style="margin:0;font-size:17px">Views are easy to chase. The radar weighs every idea against what has actually converted viewers into subscribers on your own channel, so the shortlist doesn't drift towards whatever is loud this week.</p>
+      </div>
+
+      <h2 id="podcasts">The same trick finds outlier podcast episodes</h2>
+
+      <p>The core idea, views divided by the channel's usual views, works for any format. A related script I wrote used it to find podcast episodes that broke out. The standout: an episode with Seth Godin on a show with about 14,000 subscribers got 459,000 views. That is roughly 1,800 times that channel's median.</p>
+
+      <p>A small channel doesn't stop a video from travelling if the guest and topic are right. That is exactly what an outlier score shows you and raw view counts hide. The thumbnail app in my <a href="ai-thumbnail-generator-lessons.html">AI thumbnail generator lessons</a> uses the same outlier score to research thumbnails for each title.</p>
+
+      <h2 id="limits">What can go wrong</h2>
+
+      <ul>
+        <li><strong>The API quota.</strong> The free YouTube Data API quota is 10,000 units a day. A daily run uses about 2 to 3 units per tracked channel. A weekly run uses about 1,000 to 1,500. Search calls cost 100 units each, so a topic deep-dive (3,500 to 5,000 units) should run on a different day from the weekly run.</li>
+        <li><strong>Unofficial endpoints.</strong> Google Trends and YouTube autocomplete are read through their public web endpoints. They are not official APIs, can be rate-limited, and may change without notice. When a step fails, the run prints FAILED and carries on.</li>
+        <li><strong>Private data.</strong> Your Studio export includes revenue and analytics. Keep the <code>studio/</code>, <code>data/</code> and <code>reports/</code> folders private, and never share your API key.</li>
+        <li><strong>Other creators' data.</strong> Follow the <a href="https://developers.google.com/youtube/v3" target="_blank" rel="noopener">YouTube Data API</a> terms. Use the data for your own research and don't republish it.</li>
+        <li><strong>Scores are signals, not promises.</strong> A high score means the evidence lines up. It doesn't mean the video will do well. You still have to make it good.</li>
+      </ul>
+
+      <h2 id="download">What's in the free download and how to set it up</h2>
+
+      <p>The ZIP has <code>run.py</code>, the <code>radar/</code> scripts, an HTML report template, an example <code>config.json</code> (set up for an AI-business channel in India with Hindi audio), an example watchlist, and two Claude prompts: <code>niche-radar-daily</code> and <code>niche-radar-weekly</code>. You need Python 3.9 or newer, a free YouTube Data API v3 key from Google Cloud Console, and Claude Code (or another agent) for the weekly idea-writing step.</p>
+
+      <ol>
+        <li>Put your API key in <code>api_key.txt</code>, or set <code>YT_API_KEY</code>.</li>
+        <li>Copy <code>watchlist.example.json</code> to <code>watchlist.json</code>. Add your channel, 20 to 60 home competitors and 20 to 50 early-signal channels. The examples in the file are placeholders.</li>
+        <li>Edit <code>config.json</code>: your region, language, time zone and your niche's keywords.</li>
+        <li>Optional but worth it: export your YouTube Studio content report for the last 365 days and drop it in <code>studio/</code>. This is what makes the subscriber-value score real.</li>
+        <li>Run it, then paste the weekly prompt into Claude Code, or install both prompts as scheduled tasks.</li>
+      </ol>
+
+      <pre><span class="lbl">Run it</span>python3 run.py daily    # new uploads + view snapshots
+python3 run.py weekly   # everything, then reports/latest.html</pre>
+
+      <p>Once you have an idea, the next jobs are the thumbnail and the video itself. If you want to make videos without being on camera, see how I run <a href="faceless-reels-autopilot-claude-code.html">faceless reels on autopilot with Claude Code</a>. All my other free kits are on the <a href="../free-claude-skills">free Claude Code skills page</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Is the YouTube niche finder really free?</h3>
+        <p>The radar is free and uses only Python's standard library. The YouTube Data API key is free too, with a quota of 10,000 units a day. The weekly idea-writing step uses Claude Code or another agent, and Claude Code needs a paid Claude plan.</p>
+        <h3>Do I need to know how to code?</h3>
+        <p>No. You edit two settings files (your watchlist and config) and run two commands. If that feels like a lot, open the folder in Claude Code and ask it to set things up and explain each step in simple words.</p>
+        <h3>How many channels should I track?</h3>
+        <p>The setup guide suggests 20 to 60 competitors in your own market and language, plus 20 to 50 channels in a bigger or faster market whose topics reach yours later. I track about 115 in total.</p>
+        <h3>Will it use up my YouTube API quota?</h3>
+        <p>Not normally. A daily run uses about 2 to 3 units per tracked channel and a weekly run about 1,000 to 1,500, out of 10,000 a day. A topic deep-dive costs 3,500 to 5,000 units, so run it on a different day from the weekly run.</p>
+        <h3>Does it work for channels outside India or in English?</h3>
+        <p>Yes. The example config is set up for a Hindi-audio channel in India, but you change the region, language, time zone and keyword lists for your own niche. For Latin-script languages, set native_script_regex to an empty string.</p>
+      </div>
+
+      <div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Let the radar find your next ten ideas</p>
+          <p>Standard-library Python, a free API key and one Claude prompt a week.</p>
+        </div>
+        <a class="download-btn" href="/downloads/youtube-niche-radar.zip" data-lead="youtube-niche-radar" download>⬇ Download free (ZIP, 43 KB)</a>
+      </div>
+
+      <div class="post-tags">
+        <span class="post-tag">YouTube Video Ideas</span>
+        <span class="post-tag">YouTube Niche Finder</span>
+        <span class="post-tag">Claude Code</span>
+        <span class="post-tag">Python</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free ZIP · 43 KB</h4>
+        <p>The niche radar, example config and the weekly Claude prompt.</p>
+        <a class="download-btn" href="/downloads/youtube-niche-radar.zip" data-lead="youtube-niche-radar" download>⬇ Download free (ZIP, 43 KB)</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#what-is">What the Radar Is</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#findings">What My Data Showed</a></li>
+          <li><a href="#podcasts">Outlier Podcast Episodes</a></li>
+          <li><a href="#limits">What Can Go Wrong</a></li>
+          <li><a href="#download">Free Download</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free kit, skill and playbook in one place.</p></a>
+      <a href="ai-thumbnail-generator-lessons.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">YOUTUBE</div><h4>AI Thumbnail Generator Lessons</h4><p>Why the AI judge passed thumbnails I hated, and the rules that fixed it.</p></a>
+      <a href="faceless-reels-autopilot-claude-code.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">REELS</div><h4>Faceless Reels on Autopilot</h4><p>Three animated reels a day, made by Claude Code with free tools.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI Thumbnail Generator: What I Learned Building One</title>
+<meta name="description" content="I built an AI thumbnail generator with Claude Code. Its judge passed thumbnails I hated. The 3 rules that fixed it, plus free prompts."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/ai-thumbnail-generator-lessons"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/ai-thumbnail-generator-lessons"/>
+<meta property="og:title" content="AI Thumbnail Generator: What I Learned Building One"/>
+<meta property="og:description" content="I built an AI thumbnail generator with Claude Code. Its own judge passed thumbnails I would never upload. The three rules that fixed it, and the free prompts."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="AI Thumbnail Generator: What I Learned Building One"/>
+<meta name="twitter:description" content="I built an AI thumbnail generator with Claude Code. Its own judge passed thumbnails I would never upload. The three rules that fixed it, and the free prompts."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"I built an AI thumbnail generator. The hard part wasn't the AI.","description":"I built an AI thumbnail generator with Claude Code. Its judge passed thumbnails I hated. The 3 rules that fixed it, plus free prompts.","image":"https://www.thesoloentrepreneur.in/images/og-default.png","author":{"@type":"Person","name":"Prithal Bhardwaj","url":"https://www.thesoloentrepreneur.in"},"publisher":{"@type":"Organization","name":"The Solo Entrepreneur","url":"https://www.thesoloentrepreneur.in","logo":{"@type":"ImageObject","url":"https://www.thesoloentrepreneur.in/images/icon-512.png"}},"datePublished":"2026-12-09","dateModified":"2026-12-09","mainEntityOfPage":"https://www.thesoloentrepreneur.in/blog/ai-thumbnail-generator-lessons"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.thesoloentrepreneur.in/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.thesoloentrepreneur.in/blog"},{"@type":"ListItem","position":3,"name":"AI Thumbnail Generator Lessons","item":"https://www.thesoloentrepreneur.in/blog/ai-thumbnail-generator-lessons"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can an AI thumbnail generator replace a designer?","acceptedAnswer":{"@type":"Answer","text":"Not for me, not yet. It is fast at research, ideas and drafts, but its own judge passed thumbnails I called not even close. Use it to get to a strong draft quickly, then judge the result yourself at phone size next to your best real thumbnails."}},{"@type":"Question","name":"How much does it cost to run an AI thumbnail generator?","acceptedAnswer":{"@type":"Answer","text":"In my build, a small test run cost about $0.50 and a full run about $1.50. The bigger risk is a strict judge with automatic retries, which keeps regenerating until something stops it. Cap retries and state the cost before every paid run."}},{"@type":"Question","name":"Which image model should I use?","acceptedAnswer":{"@type":"Answer","text":"Any image model that accepts reference images and renders text well. The prompts in the download are written so you can swap models. You also need an LLM that can look at images, such as Claude, for the concept and judge steps."}},{"@type":"Question","name":"Can I use other channels' thumbnails as references?","acceptedAnswer":{"@type":"Answer","text":"Only privately, to learn patterns. Don't copy them, and don't publish anything that reproduces their people or artwork. The prompts include a no borrowed people rule and a check that catches subjects copied from the references."}},{"@type":"Question","name":"Is the Thumbnail Quality Bar free?","acceptedAnswer":{"@type":"Answer","text":"Yes. It is a free 12 KB ZIP with the rules, the three concept prompts and the judge prompts. Enter your email and it downloads straight away."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · YouTube Thumbnails · Free Prompts</div>
+    <h1 class="post-title">I built an <em>AI thumbnail generator</em>. The hard part wasn't the AI.</h1>
+    <p class="post-subtitle">Its own judge passed thumbnails I would never upload. Here are the three rules that fixed it, what a run costs, and the free prompts that came out of it.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 9 min read</span><span>📦 Free download</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+      <p>I built an AI thumbnail generator with Claude Code, and the first thumbnails it was proud of were the ones I liked least. Its own AI judge scored them as passing. I looked at them and said they were not even close.</p>
+
+      <p>That gap, between what the machine called good and what I would actually put on my channel, is what this post is about. The app works now. But the useful part is not the app. It is the short list of rules I had to write down after each bad result, and the prompts that grew out of them. Both are in the free download.</p>
+
+      <div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Download the Thumbnail Quality Bar</p>
+          <p>The rules, the three concept prompts and the judge prompts with the pass rule. Works with Claude and any image model that takes reference images.</p>
+        </div>
+        <a class="download-btn" href="/downloads/thumbnail-quality-bar.zip" data-lead="thumbnail-quality-bar" download>⬇ Download free (ZIP, 12 KB)</a>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">12</span><span class="label">steps, research to render</span></div>
+        <div class="number-box"><span class="num">28</span><span class="label">automated tests</span></div>
+        <div class="number-box"><span class="num">~$1.50</span><span class="label">per full run</span></div>
+        <div class="number-box"><span class="num">~18</span><span class="label">research runs a day on the free YouTube quota</span></div>
+      </div>
+
+      <h2 id="what-is">What my AI thumbnail generator does</h2>
+
+      <p>It is a local Next.js app. That means a website that runs on my own laptop, not on the internet. It has accounts, a credit system and an admin page, because I built it as if other creators would use it one day. Claude Code wrote it, along with 28 tests: small programs that check the app still behaves after every change.</p>
+
+      <p>You type a video title. The app researches the topic on YouTube, comes up with ideas, designs them, draws rough drafts with an image model, ranks them, renders the best ones properly and reviews the finished thumbnails. Twelve steps from title to image.</p>
+
+      <p>On paper, that is a complete AI thumbnail generator. In practice, almost every step had a way of producing something that looked fine to the software and wrong to me. Each of those moments became a rule.</p>
+
+      <h2 id="how">How the AI thumbnail generator works, step by step</h2>
+
+      <p>The twelve small steps fall into seven stages. This is the flow after the fixes.</p>
+
+      <figure class="post-fig" style="color:var(--ink)">
+        <svg viewBox="0 0 700 120" width="100%" role="img" aria-label="Pipeline: title, research, idea without old thumbnails, design with your look, cheap drafts, judge, and finally you" style="display:block;max-width:700px">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="4" y="30" width="80" height="48" rx="8"/>
+            <rect x="104" y="30" width="80" height="48" rx="8"/>
+            <rect x="204" y="30" width="80" height="48" rx="8" stroke-width="2.5"/>
+            <rect x="304" y="30" width="80" height="48" rx="8" stroke-width="2.5"/>
+            <rect x="404" y="30" width="80" height="48" rx="8"/>
+            <rect x="504" y="30" width="80" height="48" rx="8"/>
+            <rect x="604" y="30" width="92" height="48" rx="8" stroke-width="2.5"/>
+            <path d="M84 54h20M184 54h20M284 54h20M384 54h20M484 54h20M584 54h20"/>
+          </g>
+          <g fill="currentColor" font-family="ui-monospace,monospace" font-size="12" text-anchor="middle">
+            <text x="44" y="58">Title</text>
+            <text x="144" y="58">Research</text>
+            <text x="244" y="58">Idea</text>
+            <text x="344" y="58">Design</text>
+            <text x="444" y="58">Drafts</text>
+            <text x="544" y="58">Judge</text>
+            <text x="650" y="58">You look</text>
+          </g>
+          <g fill="currentColor" font-family="ui-monospace,monospace" font-size="10" text-anchor="middle" opacity=".7">
+            <text x="244" y="98">no old thumbnails</text>
+            <text x="344" y="98">your look only</text>
+            <text x="650" y="98">at phone size</text>
+          </g>
+        </svg>
+        <figcaption>The two middle stages used to be one prompt. Splitting them fixed the biggest problem (lesson 2 below).</figcaption>
+      </figure>
+
+      <ol>
+        <li><strong>Research per title.</strong> It searches YouTube for the title's subject and scores each result by outlier score: views divided by that channel's median views. A video doing five times its channel's usual views is telling you something. The winners are grouped into one to three "what's working" patterns.</li>
+        <li><strong>Idea.</strong> An LLM invents concepts from the title and those patterns only. It never sees my old thumbnails at this stage.</li>
+        <li><strong>Design.</strong> A second prompt takes each idea as fixed and applies my look: typography, colour grading, lighting and finish. It is not allowed to change what the idea shows.</li>
+        <li><strong>Image brief.</strong> The design becomes a written brief for the image model, sent with reference images in a set order.</li>
+        <li><strong>Cheap drafts, ranked.</strong> A few medium-quality drafts are scored together in one call. Only the best one or two get rendered at full quality.</li>
+        <li><strong>Finished review.</strong> A judge prompt runs hard checks (is the text spelled right, is the subject visible, any AI artifacts, readable at phone size) and scores the craft.</li>
+        <li><strong>My eyes.</strong> I look at the winner at phone size, next to my best real thumbnails. This step is not optional, for reasons you are about to see.</li>
+      </ol>
+
+      <h2 id="judge">Lesson 1: a passing judge score is not proof of quality</h2>
+
+      <p>The judge prompt rated every thumbnail on idea, composition, typography, emotion, curiosity and more. Several came back with passing scores. I opened them and my honest reaction was "not even close". They were template-level: a face, a phone and one line of text. Every tool makes that.</p>
+
+      <p>An AI judge measures against whatever bar you hand it. If the bar is a generic rubric, a generic thumbnail passes. So I changed three things.</p>
+
+      <ul>
+        <li><strong>The bar is my own best thumbnails, side by side.</strong> The scale is relative: 8 means as good as my references, 7 means it could sit next to them without looking out of place, 5 to 6 is a clear step down, and 1 to 4 is template-level. If you have no channel yet, the bar is the strongest thumbnails on your topic right now.</li>
+        <li><strong>Hard checks decide, craft scores only rank.</strong> A redraw costs money, so it only happens for objective failures: wrong or missing text, distracting extra text, something important covered or cut off, AI artifacts, unreadable at phone size, low contrast, the subject missing, or a person or prop borrowed from the references. The pass rule runs in code, not inside the prompt, so the model cannot talk its way past it.</li>
+        <li><strong>I still look,</strong> even when every score is green.</li>
+      </ul>
+
+      <div class="callout accent">
+        <div class="callout-label">The rule I keep repeating</div>
+        <p style="margin:0;font-size:17px">A passing judge score is not proof of quality. Use the judge to throw out broken images and to rank the rest. Do not use it to decide what is good.</p>
+      </div>
+
+      <h2 id="style">Lesson 2: keep the idea separate from the style</h2>
+
+      <p>To make results look like my channel, I first attached my old thumbnails to the same prompt that invented the ideas. The model copied their subjects, not just their look. The references had robot mascots in them, so robots started showing up on titles that had nothing to do with robots. A "25 ways to make money" video got a robot.</p>
+
+      <p>The fix was to split one step into two:</p>
+      <ol>
+        <li><strong>Idea</strong>, invented from the title and the topic research only. This step never sees the old thumbnails.</li>
+        <li><strong>Design</strong>, where the idea is locked and an "art director" prompt applies my look to it. The old thumbnails are allowed here, but only for typography, colour, lighting and polish. Their subjects, props, characters and wording are off limits.</li>
+      </ol>
+
+      <p>The judge now checks for this too: a mascot, prop or person reused from the references that the title doesn't call for. There is also a "no borrowed people" rule. Without the creator's own face photos, nobody in the image may resemble a person from the reference thumbnails. Invent a clearly different person, or show hands only.</p>
+
+      <h2 id="subject">Lesson 3: the subject named in the title must be visible</h2>
+
+      <p>I ran a title about Claude Code. The thumbnail came back polished, with clean text, and no Claude logo anywhere in it. Someone scrolling past would have had no idea what the video was about.</p>
+
+      <p>So this became the first check, before any craft score: someone who sees only the thumbnail, at phone size, must know what the video is about. If the title names a product, app, brand, person or place, that subject is one of the largest things in the frame.</p>
+
+      <ul>
+        <li><strong>The removal test.</strong> Take the main subject out of the idea. If the thumbnail still makes sense, the idea is too generic. A video about making money with a tool that shows only money and gadgets could be about anything.</li>
+        <li><strong>Don't ban real logos, show the model real ones.</strong> Give the image model real pictures of the subject, for example thumbnails from your topic research that show the logo, so it draws the real mark instead of inventing a fake one. Logos belong to their owners, so check the platform's rules and the brand's guidelines yourself.</li>
+        <li><strong>Check at 168×94 pixels.</strong> That is roughly how big a thumbnail is in the phone feed. Keep safe margins on all sides, and nothing important in the bottom-right corner, where YouTube puts the video length.</li>
+      </ul>
+
+      <h2 id="cost">What an AI thumbnail generator costs to run</h2>
+
+      <p>In my build, a small test run cost about $0.50 and a full run about $1.50. Cheap per thumbnail. The danger is a loop. A strict judge plus automatic retries will keep regenerating until something stops it, and every round is paid.</p>
+
+      <p>So the rules for spending are simple. Test with a few medium-quality drafts, not a full batch at full quality. Reuse research you already paid for. Re-judge existing images instead of generating new ones. Rank cheap drafts first and only render the best concepts properly. Cap retries. And state the expected cost before any paid run, so it is a decision and not a surprise.</p>
+
+      <p>The YouTube research runs on the free YouTube Data API quota. In my setup that allowed about 18 research runs a day.</p>
+
+      <p>One more honest note. This is the same lesson I keep learning with AI output: the machine's confidence is not evidence. I hit it again when I <a href="vibe-coded-apps-10k-month-claims.html">checked which vibe coded apps really make $10K a month</a>.</p>
+
+      <h2 id="download">What's in the free download and how to set it up</h2>
+
+      <p>The download is the quality bar and the prompts, not the app. That is deliberate: the rules are what made the difference, and they work with whatever tools you already use.</p>
+
+      <ul>
+        <li><strong>THUMBNAIL-RULES.md</strong>: eight rules, from "the bar is your own best thumbnails" to "test cheaply".</li>
+        <li><strong>prompts/concept-prompt.md</strong>: three prompts used in order. Idea (from the title only), Design (art direction in your look) and the final Image brief.</li>
+        <li><strong>prompts/judge-prompt.md</strong>: draft ranking, a finished-thumbnail review with objective checks, the pass rule, and an optional head-to-head round.</li>
+      </ul>
+
+      <p>You need an LLM that can look at images (Claude works), an image model that accepts reference images and renders text well, and three to five of your best thumbnails as look references.</p>
+
+      <ol>
+        <li>Put <code>THUMBNAIL-RULES.md</code> in your project's <code>CLAUDE.md</code> (or your agent's rules file) so it is applied every time.</li>
+        <li>For each video, research the topic and write one to three "what's working" patterns.</li>
+        <li>Run the Idea prompt without your old thumbnails. Then the Design prompt with them attached.</li>
+        <li>Send the Image brief to your image model. Rank cheap drafts, render the best one or two, run the Finished review.</li>
+        <li>Look at the result yourself, at phone size, next to your best thumbnails.</li>
+      </ol>
+
+      <pre><span class="lbl">Or just tell Claude Code</span>Use prompts/concept-prompt.md and THUMBNAIL-RULES.md to make 5 concepts for the title '&lt;your title&gt;'; my look references are in refs/.</pre>
+
+      <p>Use other channels' thumbnails only as private references for patterns. Don't copy them, and only use face photos of people who have agreed to it. If you want more kits like this, they are all on the <a href="../free-claude-skills">free Claude Code skills page</a>. And if you are still deciding what to make in the first place, my <a href="youtube-video-ideas-niche-finder.html">free YouTube niche finder</a> picks the topics before the thumbnail step.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Can an AI thumbnail generator replace a designer?</h3>
+        <p>Not for me, not yet. It is fast at research, ideas and drafts, but its own judge passed thumbnails I called not even close. Use it to get to a strong draft quickly, then judge the result yourself at phone size next to your best real thumbnails.</p>
+        <h3>How much does it cost to run an AI thumbnail generator?</h3>
+        <p>In my build, a small test run cost about $0.50 and a full run about $1.50. The bigger risk is a strict judge with automatic retries, which keeps regenerating until something stops it. Cap retries and state the cost before every paid run.</p>
+        <h3>Which image model should I use?</h3>
+        <p>Any image model that accepts reference images and renders text well. The prompts in the download are written so you can swap models. You also need an LLM that can look at images, such as Claude, for the concept and judge steps.</p>
+        <h3>Can I use other channels&#x27; thumbnails as references?</h3>
+        <p>Only privately, to learn patterns. Don't copy them, and don't publish anything that reproduces their people or artwork. The prompts include a no borrowed people rule and a check that catches subjects copied from the references.</p>
+        <h3>Is the Thumbnail Quality Bar free?</h3>
+        <p>Yes. It is a free 12 KB ZIP with the rules, the three concept prompts and the judge prompts. Enter your email and it downloads straight away.</p>
+      </div>
+
+      <div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Get the rules before your next thumbnail</p>
+          <p>Eight rules, three concept prompts and the judge with its pass rule. Free.</p>
+        </div>
+        <a class="download-btn" href="/downloads/thumbnail-quality-bar.zip" data-lead="thumbnail-quality-bar" download>⬇ Download free (ZIP, 12 KB)</a>
+      </div>
+
+      <div class="post-tags">
+        <span class="post-tag">AI Thumbnail Generator</span>
+        <span class="post-tag">YouTube Thumbnails</span>
+        <span class="post-tag">Claude Code</span>
+        <span class="post-tag">Prompts</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free ZIP · 12 KB</h4>
+        <p>Quality rules, concept prompts and judge prompts for AI thumbnails.</p>
+        <a class="download-btn" href="/downloads/thumbnail-quality-bar.zip" data-lead="thumbnail-quality-bar" download>⬇ Download free (ZIP, 12 KB)</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#what-is">What It Does</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#judge">Judge Scores Lie</a></li>
+          <li><a href="#style">Idea vs Style</a></li>
+          <li><a href="#subject">Show the Subject</a></li>
+          <li><a href="#cost">What It Costs</a></li>
+          <li><a href="#download">Free Download</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free kit, skill and playbook in one place.</p></a>
+      <a href="youtube-video-ideas-niche-finder.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">YOUTUBE</div><h4>YouTube Video Ideas on Autopilot</h4><p>A free niche finder that hands you 10 scored video ideas every Monday.</p></a>
+      <a href="vibe-coded-apps-10k-month-claims.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">RESEARCH</div><h4>Vibe Coded Apps Making $10K/Month?</h4><p>How I checked which revenue claims hold up, and which don't.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>How to Edit a Podcast With AI: My Claude Code Workflow</title>
+<meta name="description" content="How to edit a podcast with AI: the Claude Code workflow that cut a 40.6-minute call to 34.8 minutes, plus my free CLAUDE.md editing rules and scripts."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/how-to-edit-a-podcast-with-ai"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/how-to-edit-a-podcast-with-ai"/>
+<meta property="og:title" content="How to Edit a Podcast With AI: My Claude Code Workflow"/>
+<meta property="og:description" content="How to edit a podcast with AI: the Claude Code workflow that cut a 40.6-minute call to 34.8 minutes, plus my free CLAUDE.md editing rules and scripts."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="How to Edit a Podcast With AI: My Claude Code Workflow"/>
+<meta name="twitter:description" content="How to edit a podcast with AI: the Claude Code workflow that cut a 40.6-minute call to 34.8 minutes, plus my free CLAUDE.md editing rules and scripts."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to edit a podcast with AI: I handed my edits to Claude Code", "description": "How to edit a podcast with AI: the Claude Code workflow that cut a 40.6-minute call to 34.8 minutes, plus my free CLAUDE.md editing rules and scripts.", "image": "https://www.thesoloentrepreneur.in/images/og-default.png", "author": {"@type": "Person", "name": "Prithal Bhardwaj", "url": "https://www.thesoloentrepreneur.in"}, "publisher": {"@type": "Organization", "name": "The Solo Entrepreneur", "url": "https://www.thesoloentrepreneur.in", "logo": {"@type": "ImageObject", "url": "https://www.thesoloentrepreneur.in/images/icon-512.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://www.thesoloentrepreneur.in/blog/how-to-edit-a-podcast-with-ai"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thesoloentrepreneur.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.thesoloentrepreneur.in/blog"}, {"@type": "ListItem", "position": 3, "name": "How to Edit a Podcast With AI", "item": "https://www.thesoloentrepreneur.in/blog/how-to-edit-a-podcast-with-ai"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can AI edit a podcast by itself?", "acceptedAnswer": {"@type": "Answer", "text": "It can do most of the work: cleaning audio, cutting, laying out shots, building a notes board, blurring private text and rendering. You still review it. Watch the result, listen to every cut, and tell the agent what to change. The rules file makes sure each note only has to be given once."}}, {"@type": "Question", "name": "What do I need to edit a podcast with Claude Code?", "acceptedAnswer": {"@type": "Answer", "text": "Claude Code, ffmpeg, Python 3.9 or newer, a transcriber such as whisper.cpp, and a programmatic renderer such as Remotion. The privacy scanner needs macOS. The rules also work as a checklist if you edit by hand."}}, {"@type": "Question", "name": "Is Remotion free?", "acceptedAnswer": {"@type": "Answer", "text": "Remotion is free for individuals and small teams. Check remotion.dev/license for the current terms and whether your case needs a paid licence."}}, {"@type": "Question", "name": "How long does an AI podcast edit take to render?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on the length and how much is on screen. With a notes board, cards and face-tracked cameras, one version of one episode took 1 hour 54 minutes to render."}}, {"@type": "Question", "name": "How do I protect my guest's privacy in screen shares?", "acceptedAnswer": {"@type": "Answer", "text": "Run an on-device text scan on every screen-share frame and blur emails, handles, keys and private names tightly. The included privacy_scan.py does this on macOS. It isn't a guarantee, so check the stills yourself, and get each guest's consent before you publish."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+.db-btns{display:flex;flex-direction:column;gap:10px}
+.sidebar-cta .download-btn + .download-btn{margin-top:10px}
+.post-svg{margin:28px 0;color:var(--ink)}
+.post-svg svg{width:100%;height:auto;display:block}
+.post-svg figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · Podcast Editing · Free Rules + Scripts</div>
+    <h1 class="post-title">How to edit a podcast with AI: <em>I handed my edits to Claude Code</em></h1>
+    <p class="post-subtitle">I told Claude I'd use it only for editing my videos, end to end. It built a small studio of about 60 scripts and edited four podcast episodes. These are the rules that came out of it, free.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 8 min read</span><span>📦 Free CLAUDE.md + 3 scripts</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+      <p>Most guides on how to edit a podcast start with a timeline editor and a list of keyboard shortcuts. I took a different route. I opened Claude Code and typed: "I'll be using you only for editing my videos end to end."</p>
+
+      <p>What it built is less an AI podcast editor and more a small studio. <a href="https://www.remotion.dev" target="_blank" rel="noopener">Remotion</a> (a library that makes videos from code), <a href="https://ffmpeg.org" target="_blank" rel="noopener">FFmpeg</a> for cutting and audio, and <a href="https://github.com/ggerganov/whisper.cpp" target="_blank" rel="noopener">whisper.cpp</a> for word-by-word transcripts, tied together by about 60 scripts. It edited long-form tutorials and four remote-recorded podcast episodes. Each episode came out as an MP4 plus a Final Cut XML, so I could still open the edit in Final Cut and change anything by hand.</p>
+
+      <p>Every time I said "too dark" or "that cut feels choppy", the fix went into one rules file. That file is the free download.</p>
+
+      <div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Get the AI podcast editing rules</p>
+          <p>A CLAUDE.md that tells your coding agent how to cut, lay out, grade, blur and render a podcast, plus three helper scripts. Free, enter your email to download.</p>
+        </div>
+        <a class="download-btn" href="/downloads/ai-podcast-editing-rules.zip" data-lead="ai-podcast-editing-rules" download>⬇ Download free (ZIP, 16 KB)</a>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">40.6 → 34.8</span><span class="label">minutes, one episode</span></div>
+        <div class="number-box"><span class="num">26</span><span class="label">topic patches</span></div>
+        <div class="number-box"><span class="num">128</span><span class="label">handwritten notes</span></div>
+        <div class="number-box"><span class="num">60</span><span class="label">resources on screen</span></div>
+      </div>
+
+      <h2 id="what">What the AI podcast editor actually produces</h2>
+
+      <p>A recorded video call is two webcams and a lot of talking. The edit turns that into a show:</p>
+
+      <ul>
+        <li><strong>A notes board.</strong> One continuous canvas, like a mood board. Each topic is its own patch with a heading, short handwritten-style notes that appear as they're said, and real screenshots, logos and screen recordings. Between topics the camera glides across the board in any direction.</li>
+        <li><strong>Face-tracked cameras.</strong> Each person stays centred in their tile, and both faces stay on screen in every shot.</li>
+        <li><strong>A speaker ring.</strong> A coloured ring sits on whoever is talking, worked out from voice levels.</li>
+        <li><strong>Quote and number cards.</strong> A dark card whose words light up as they're said, and count-up cards for the numbers people care about.</li>
+        <li><strong>A cold open.</strong> The sharpest questions and answers up front, over a produced tension track.</li>
+      </ul>
+
+      <h2 id="steps">How to edit a podcast with AI, step by step</h2>
+
+      <p>This is the order the rules file walks the agent through. Each step is something you can check before moving on.</p>
+
+      <h3><span class="step-num">1</span>Clean and gate the audio</h3>
+      <p>Each voice gets its own cleanup. Then each voice is "gated" to its own speech: turned down by about 24 dB whenever that person isn't talking, so neither mic carries the other person or the room. The same pass writes down who is speaking every quarter of a second, which drives the speaker ring. If your recording platform gives you raw per-person tracks, use them.</p>
+
+      <h3><span class="step-num">2</span>Transcribe with word timings, then distrust them</h3>
+      <p>Whisper gives a time for every word, which is what makes code-driven editing possible. But those times can drift by up to about 3 seconds on some tracks. So no cut is placed on Whisper's timing alone, and after every cut the result is transcribed again to prove no word was clipped. Every number and money claim is also checked against the transcript. When a figure is vague, the lowest reading is used.</p>
+
+      <h3><span class="step-num">3</span>Plan the shots</h3>
+      <p>Both faces stay on screen. When something is shown, like a site or a screen share, it fills the left of the frame and the two cameras stack on the right. Shot types keep changing so the video never feels samey: the notes board for about 45% of the runtime, a solo shot of whoever holds the floor, side by side for back-and-forth, and a quote or number card now and then. A keyword card shows up every 45 to 90 seconds while people talk.</p>
+
+      <h3><span class="step-num">4</span>Build the notes board</h3>
+      <p>At most five short notes per topic. Any more and they spill into the next patch. Notes are anchored to phrases in the transcript, not to hand-typed times, and every phrase that can't be matched gets flagged. Text alone isn't enough: every topic gets real resources, like the actual site or the actual post.</p>
+
+      <h3><span class="step-num">5</span>Cut the cold open</h3>
+      <p>The cold open is modelled on big interview shows like Raj Shamani's and Diary of a CEO's. 30 to 70 seconds of the host's sharpest questions, each followed by the guest's punchiest answer, six to eight times. Then the host introduces the guest. Whole sentences only, never a cut inside one. No stamps, shakes or flashes; they read as AI-generated. The music is a real, licensed tension track that drops to silence before the big line and hits back on the punchline, ducked about 9 dB under speech.</p>
+
+      <h3><span class="step-num">6</span>Grade naturally</h3>
+      <p>Each camera is graded on its own and kept close to the source. A "cinematic" grade with crushed blacks makes webcams and virtual backgrounds look strange. Bright and warm beats moody for talking heads.</p>
+
+      <h3><span class="step-num">7</span>Blur anything private</h3>
+      <p>A privacy scanner reads every screen-share frame with on-device text recognition and blurs things like a guest's email or another person's handle before anything is published. The blurs are tight: just the private word, not the whole sidebar people came to see.</p>
+
+      <h3><span class="step-num">8</span>Level, render and hand over</h3>
+      <p>The final mix is levelled to −14 LUFS (a standard loudness target for online video) in two passes. Then it renders, and the MP4 and the Final Cut XML come back together.</p>
+
+      <h2 id="episode">One episode, in numbers</h2>
+
+      <p>One remote call ran 40.6 minutes. The edit came to 34.8. The notes board for it had 26 topic patches, 128 handwritten notes and 60 resources.</p>
+
+      <p>The hardest part was six screen shares that had no audio of their own. There was nothing to line them up with, except one clue: the small call window inside each share drew a purple border around whoever was speaking. Claude matched that border against which voice was louder at each moment, and that synced all six shares to the conversation.</p>
+
+      <p>And rendering is not quick. One version of one episode took 1 hour 54 minutes to render, so plan your feedback rounds around that.</p>
+
+      <h2 id="wrong">What went wrong, and became a rule</h2>
+
+      <p>The rules came out of many rounds of feedback on real edits. These are the ones worth knowing before you start:</p>
+
+      <ul>
+        <li><strong>Approved shots are frozen.</strong> Once I say I like a shot, it stays as it is in later versions, though it still gets the same grade as everything else.</li>
+        <li><strong>Renders crawled.</strong> A spring animation was being re-simulated from frame zero on every frame. Capping it took one test render from about 26 seconds per frame to 9 seconds for the whole test.</li>
+        <li><strong>The disk filled up.</strong> Graded camera copies at 8 Mbps took about 6 GB for 96 minutes of webcam. About 3 Mbps for the host and 2.5 Mbps for the guest looked fine. Intermediates are now deleted as each step finishes.</li>
+        <li><strong>A render "finished" with no video.</strong> In zsh, part of the loudness command was silently rewritten by the shell. Running it as a script instead of a one-line command fixed it.</li>
+        <li><strong>The privacy scan said "0 hits" because it read nothing.</strong> On some Macs the accurate text-recognition mode returns no text at all. The script now uses the fast mode on upscaled frames and stops with an error if it reads no text anywhere.</li>
+        <li><strong>Synthesised music sounded cheap.</strong> The cold open now uses a real, produced track you have a licence for. Offer the creator a few and let them pick by ear.</li>
+      </ul>
+
+      <p>The lesson under all of them: tell the agent to verify, not assume. Re-transcribe after cutting. Check that the scan read text before trusting "nothing found". Look at the stills before rendering.</p>
+
+      <h2 id="download">What's in the free AI podcast editing rules, and how to set them up</h2>
+
+      <ul>
+        <li><code>CLAUDE.md</code>: the editing rules for podcasts, long-form videos and Shorts. Layout, notes board, cold open, cuts, pacing, audio, grade, privacy, transcription and render gotchas.</li>
+        <li><code>tools/privacy_scan.py</code>: finds emails, API keys and your own private words in a screen recording with on-device text recognition on macOS, and writes tight blur boxes.</li>
+        <li><code>tools/podcast_gate.py</code>: gates each voice to its own speech and writes who's speaking every 0.25 seconds.</li>
+        <li><code>tools/podcast_level.py</code>: two-pass loudness levelling of a finished video to −14 LUFS.</li>
+      </ul>
+
+      <h3>Setup</h3>
+      <ol>
+        <li>Install ffmpeg and Python 3.9 or newer. <code>podcast_gate.py</code> needs numpy. The privacy scan needs macOS and two small Python packages listed in the README.</li>
+        <li>Copy <code>CLAUDE.md</code> into the root of your editing project. If you already have one, paste the sections in.</li>
+        <li>Fill in the placeholders at the top: the host's on-screen name, their company and your channel name.</li>
+        <li>Delete any rule that doesn't fit your style. The numbers are starting points from one channel. Tune them on yours.</li>
+        <li>Open the project in Claude Code and ask for an edit as usual: "Cut this podcast with a cold open, a notes board and quote cards."</li>
+      </ol>
+
+      <p>When you give feedback, ask Claude to add the lesson to <code>CLAUDE.md</code>, so the next edit starts there. The rules assume a code-driven edit (Whisper plus ffmpeg plus a renderer like Remotion), but they also work as a checklist if you edit by hand. Remotion is free for individuals and small teams; check <a href="https://www.remotion.dev/license" target="_blank" rel="noopener">its licence page</a> for your case.</p>
+
+      <p>Edit only footage you own or have a licence for, and get each guest's consent before you publish. If you're still at the recording stage, my <a href="podcast-questions-prep-template.html">podcast questions and prep template</a> covers what to ask. Once the episode is out, <a href="how-to-make-viral-podcast-clips.html">how to make viral podcast clips</a> covers the short versions. And the rest of my <a href="../free-claude-skills">free Claude Code skills</a> are here.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Can AI edit a podcast by itself?</h3>
+        <p>It can do most of the work: cleaning audio, cutting, laying out shots, building a notes board, blurring private text and rendering. You still review it. Watch the result, listen to every cut, and tell the agent what to change. The rules file makes sure each note only has to be given once.</p>
+        <h3>What do I need to edit a podcast with Claude Code?</h3>
+        <p>Claude Code, ffmpeg, Python 3.9 or newer, a transcriber such as whisper.cpp, and a programmatic renderer such as Remotion. The privacy scanner needs macOS. The rules also work as a checklist if you edit by hand.</p>
+        <h3>Is Remotion free?</h3>
+        <p>Remotion is free for individuals and small teams. Check remotion.dev/license for the current terms and whether your case needs a paid licence.</p>
+        <h3>How long does an AI podcast edit take to render?</h3>
+        <p>It depends on the length and how much is on screen. With a notes board, cards and face-tracked cameras, one version of one episode took 1 hour 54 minutes to render.</p>
+        <h3>How do I protect my guest's privacy in screen shares?</h3>
+        <p>Run an on-device text scan on every screen-share frame and blur emails, handles, keys and private names tightly. The included privacy_scan.py does this on macOS. It isn't a guarantee, so check the stills yourself, and get each guest's consent before you publish.</p>
+      </div>
+
+      <div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Start your next edit from these rules</p>
+          <p>CLAUDE.md plus the privacy scanner, voice gate and loudness scripts.</p>
+        </div>
+        <a class="download-btn" href="/downloads/ai-podcast-editing-rules.zip" data-lead="ai-podcast-editing-rules" download>⬇ Download free (ZIP, 16 KB)</a>
+      </div>
+
+      <p>The rules file is the real product here. An agent with good rules gets better every episode; one without them makes the same mistakes every time.</p>
+
+      <div class="post-tags">
+        <span class="post-tag">How to Edit a Podcast</span>
+        <span class="post-tag">AI Podcast Editor</span>
+        <span class="post-tag">Claude Code</span>
+        <span class="post-tag">Remotion</span>
+        <span class="post-tag">FFmpeg</span>
+        <span class="post-tag">whisper.cpp</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free · CLAUDE.md + 3 scripts</h4>
+        <p>The podcast editing rules your coding agent reads first. Enter your email to download.</p>
+        <a class="download-btn" href="/downloads/ai-podcast-editing-rules.zip" data-lead="ai-podcast-editing-rules" download>⬇ Download the rules</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#what">What It Produces</a></li>
+          <li><a href="#steps">The 8 Steps</a></li>
+          <li><a href="#episode">One Episode in Numbers</a></li>
+          <li><a href="#wrong">What Went Wrong</a></li>
+          <li><a href="#download">Download and Setup</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free skill and kit in one place, ready to drop into Claude Code.</p></a>
+      <a href="how-to-make-viral-podcast-clips.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">PLAYBOOK</div><h4>How to Make Viral Podcast Clips</h4><p>Turn one episode into short clips that people share.</p></a>
+      <a href="podcast-questions-prep-template.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SOP</div><h4>Podcast Questions and Prep Template</h4><p>The run sheet, question bank and structure for hosts.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>

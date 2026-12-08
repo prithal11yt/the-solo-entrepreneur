@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI Tweet Generator That Writes in Your Voice (Free)</title>
+<meta name="description" content="A free AI tweet generator kit for Claude Code: 8–10 drafts a day in your voice, a copy check, and a weekly pass that learns from what you post."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/ai-tweet-generator-your-voice"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/ai-tweet-generator-your-voice"/>
+<meta property="og:title" content="AI Tweet Generator That Writes in Your Voice (Free)"/>
+<meta property="og:description" content="A free AI tweet generator kit for Claude Code: 8–10 drafts a day in your voice, a copy check, and a weekly pass that learns from what you post."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="AI Tweet Generator That Writes in Your Voice (Free)"/>
+<meta name="twitter:description" content="A free AI tweet generator kit for Claude Code: 8–10 drafts a day in your voice, a copy check, and a weekly pass that learns from what you post."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I built an AI tweet generator that writes in my voice. Then I posted none of it.", "description": "A free AI tweet generator kit for Claude Code: 8–10 drafts a day in your voice, a copy check, and a weekly pass that learns from what you post.", "image": "https://www.thesoloentrepreneur.in/images/og-default.png", "author": {"@type": "Person", "name": "Prithal Bhardwaj", "url": "https://www.thesoloentrepreneur.in"}, "publisher": {"@type": "Organization", "name": "The Solo Entrepreneur", "url": "https://www.thesoloentrepreneur.in", "logo": {"@type": "ImageObject", "url": "https://www.thesoloentrepreneur.in/images/icon-512.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://www.thesoloentrepreneur.in/blog/ai-tweet-generator-your-voice"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thesoloentrepreneur.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.thesoloentrepreneur.in/blog"}, {"@type": "ListItem", "position": 3, "name": "AI Tweet Generator That Writes in Your Voice", "item": "https://www.thesoloentrepreneur.in/blog/ai-tweet-generator-your-voice"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does this AI tweet generator post to X automatically?", "acceptedAnswer": {"@type": "Answer", "text": "No. Nothing is posted on its own. Drafts land in Slack (or a JSON file) and you pick, edit and post by hand. That was a deliberate rule, and it is also why my own count of posted drafts is zero so far."}}, {"@type": "Question", "name": "How much does it cost to run?", "acceptedAnswer": {"@type": "Answer", "text": "The scraper I tested on Apify cost about $0.15 per 1,000 tweets. The config caps each run at 450 tweets so a mistake cannot burn credit. You also need Claude Code, which needs a paid Claude plan. Prices change, so check each service before you start."}}, {"@type": "Question", "name": "Will it copy other people's tweets?", "acceptedAnswer": {"@type": "Answer", "text": "It is built not to. The rules forbid reusing wording, and a script rejects any draft that shares a run of six words with a source or style tweet, or is more than 60% similar to one. It borrows the angle, never the sentence."}}, {"@type": "Question", "name": "Do I need to know how to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. The scripts are plain Python with no extra packages, and you can ask Claude Code to set them up, run them and fix errors. The hardest part is writing your opinion bible, and you can ask Claude to interview you to fill it in."}}, {"@type": "Question", "name": "Is it allowed to scrape X for this?", "acceptedAnswer": {"@type": "Answer", "text": "Scraping X may break its terms of service. Prefer the official X API or a data provider whose terms you have read, and never republish scraped tweets. The kit keeps the scraper in one function so you can swap the source."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · X (Twitter) · Free Kit</div>
+    <h1 class="post-title">I built an <em>AI tweet generator</em> that writes in my voice. Then I posted none of it.</h1>
+    <p class="post-subtitle">It reads what is working in my niche twice a day, drafts opinionated tweets that sound like me, and refuses to copy anyone. It works. The part that did not work was me. Here is the whole setup, the honest result, and the free kit.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 9 min read</span><span>📦 Free download</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+      <p>Most AI tweet generators work the same way. You type a topic, it hands back ten tweets, and every one sounds like a LinkedIn post wearing a hoodie. I wanted the opposite: a tweet generator that reads what is actually working in my niche, takes a side the way I would, and drafts in my voice without copying anyone.</p>
+
+      <p>So I asked Claude Code to build one. It runs twice a day on a schedule with nobody at the keyboard, drafts 8 to 10 opinionated tweets each time, and sends them to Slack. On Sundays it is supposed to learn from what I posted. The machine works. The honest result is 72 drafts so far, all still marked "new", and zero posted. This post is about both halves.</p>
+
+      <div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Download the AI Tweet Voice Kit</p>
+          <p>The rules, the 10-point rubric, the opinion-bible template, 4 Claude Code skills, the scripts and the config. Free, just your email.</p>
+        </div>
+        <a class="download-btn" href="/downloads/ai-tweet-voice-kit.zip" data-lead="ai-tweet-voice-kit" download>⬇ Download free (ZIP, 42 KB)</a>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">2×</span><span class="label">runs a day</span></div>
+        <div class="number-box"><span class="num">8–10</span><span class="label">drafts per run</span></div>
+        <div class="number-box"><span class="num">~$0.15</span><span class="label">per 1,000 tweets scraped</span></div>
+        <div class="number-box"><span class="num">72 / 0</span><span class="label">drafted / posted</span></div>
+      </div>
+
+      <h2 id="what-is">What this AI tweet generator actually does</h2>
+
+      <p>It is not a prompt box. It is a small agent that lives in a folder on my computer and does five jobs in a row.</p>
+
+      <ul>
+        <li><strong>Watches my niche.</strong> A scraper pulls recent tweets from a watchlist of accounts and keywords.</li>
+        <li><strong>Finds what over-performed.</strong> Not the biggest tweets, the ones that beat their own author's usual engagement, plus fresh tool launches.</li>
+        <li><strong>Drafts takes, not summaries.</strong> Claude works out why each tweet popped, then writes what I would say back: agree hard, disagree, or push it further.</li>
+        <li><strong>Checks for copying.</strong> A script throws out any draft that borrows wording from a source.</li>
+        <li><strong>Hands me the shortlist.</strong> The best 8 to 10 go to Slack. I pick, edit and post by hand.</li>
+      </ul>
+
+      <p>"Headless" just means Claude Code runs from a command on a timer instead of in a chat window. Nobody types anything. A scheduled job fires, Claude reads the files, writes the drafts file and exits.</p>
+
+      <h2 id="how">How the tweet generator works, step by step</h2>
+
+      <figure class="post-fig" style="color:var(--ink)">
+        <svg viewBox="0 0 720 120" role="img" aria-label="Pipeline: collect, score, draft, copy check, you review, weekly learn" style="width:100%;height:auto;display:block" font-family="Geist, sans-serif" font-size="14">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="6" y="34" width="96" height="44" rx="10"/><rect x="126" y="34" width="96" height="44" rx="10"/>
+            <rect x="246" y="34" width="96" height="44" rx="10"/><rect x="366" y="34" width="96" height="44" rx="10"/>
+            <rect x="486" y="34" width="96" height="44" rx="10" stroke-width="3"/><rect x="606" y="34" width="108" height="44" rx="10"/>
+            <path d="M102 56h20M222 56h20M342 56h20M462 56h20M582 56h20"/>
+            <path d="M660 78v24H54V82" stroke-dasharray="4 4"/>
+          </g>
+          <g fill="currentColor" text-anchor="middle">
+            <text x="54" y="61">Collect</text><text x="174" y="61">Score</text><text x="294" y="61">Draft</text>
+            <text x="414" y="61">Copy check</text><text x="534" y="61" font-weight="700">You review</text><text x="660" y="61">Weekly learn</text>
+            <text x="360" y="22" font-size="12">twice a day</text><text x="360" y="116" font-size="12">every Sunday the rules get updated from what you posted</text>
+          </g>
+        </svg>
+        <figcaption>The loop. Every box except the bold one runs on its own. The bold one is where mine stalled.</figcaption>
+      </figure>
+
+      <h3><span class="step-num">1</span>Collect</h3>
+      <p>A scraper on <a href="https://apify.com" target="_blank" rel="noopener">Apify</a> pulls the last day and a half of tweets from the watchlist into a small local database. The one I tested cost about $0.15 per 1,000 tweets. The config caps each run at 450 tweets, so a typo cannot quietly empty your account.</p>
+
+      <h3><span class="step-num">2</span>Score</h3>
+      <p>A script compares each tweet's engagement with that author's median. A tweet has to do at least 1.5 times better than its author normally does to count. That one rule matters more than anything else in the kit. A big account's average tweet tells you nothing. A small account's tweet that did several times its usual tells you an angle landed. Tool launches go in a separate lane, ranked by raw engagement, because a big company's launch rarely beats its own median.</p>
+
+      <h3><span class="step-num">3</span>Draft</h3>
+      <p>Claude reads my voice files first, then the outliers. It writes about 25 candidates, scores every one against a strict rubric, and keeps only the best 8 to 10 that reach 7 out of 10. If fewer clear the bar, it ships fewer. Evening runs can add one thread, but only if a topic genuinely needs five to eight tweets.</p>
+
+      <h3><span class="step-num">4</span>Check for copying</h3>
+      <p>An originality script compares every draft with the source tweets and the style examples. Share a run of six words with any of them, or be more than 60% similar overall, and the draft is rejected. Claude is allowed to borrow the angle (the tension, the format, the type of hook). It is never allowed to borrow the sentence.</p>
+
+      <h3><span class="step-num">5</span>Review</h3>
+      <p>The shortlist lands in Slack. Each draft shows its angle, the source link and a link that opens X's composer with the text filled in. Nothing is posted until you press Post yourself. Afterwards you log what you posted and the exact text you used.</p>
+
+      <h3><span class="step-num">6</span>Learn on Sunday</h3>
+      <p>A weekly pass compares the drafts with what you actually posted, what you edited and how it performed. It adds small dated rules to the rubric, saves your best posts as examples, and marks opinions as confirmed once you have said them in public. It is told to call something a trend only when two or more tweets support it.</p>
+
+      <h2 id="rules">The four rules that keep an AI tweet generator from sounding like a bot</h2>
+
+      <p>The whole kit hangs on four hard rules in one file. They override everything else.</p>
+
+      <ol>
+        <li><strong>No invented facts.</strong> Every number, quote, price or launch must come from a source tweet or from my opinion file. If Claude cannot source a claim, it cuts it or turns it into an opinion.</li>
+        <li><strong>No copying.</strong> Take the angle, say something I actually believe.</li>
+        <li><strong>Take a side.</strong> No "it depends", no neutral summaries, no "here's what you need to know".</li>
+        <li><strong>Sound like a person.</strong> First person, plain words. No hashtags, no emoji bullets, no thread emoji, none of the usual AI words.</li>
+      </ol>
+
+      <p>The rubric then scores what is left out of 10:</p>
+
+      <div class="table-scroll">
+      <table class="post-table">
+        <tr><th>Criterion</th><th>Points</th><th>Full marks means</th></tr>
+        <tr><td>Takes a side</td><td>0–2</td><td>A position someone could argue with</td></tr>
+        <tr><td>Specific detail</td><td>0–2</td><td>A tool, a sourced number or a step only a builder would know</td></tr>
+        <tr><td>Hook</td><td>0–2</td><td>The first line alone stops the scroll</td></tr>
+        <tr><td>Sounds human</td><td>0–2</td><td>Reads like someone typing on their phone</td></tr>
+        <tr><td>Conversation</td><td>0–1</td><td>Invites replies without begging for them</td></tr>
+        <tr><td>On-voice</td><td>0–1</td><td>Matches one of my stated opinions</td></tr>
+      </table>
+      </div>
+
+      <p>Some things score zero with no discussion: an invented fact, copied wording, hashtags, engagement bait, anything over 280 characters, fence-sitting, and any tweet that opens with an income claim like "$10k/month". On X, a sharp opinion and a real build detail beat a revenue hook.</p>
+
+      <p>The file that makes it sound like me is the <strong>opinion bible</strong>: what I believe, my hot takes, what I think is overrated and underrated, words I use and words I never use. Every draft has to express or apply one of those lines. A separate style guide learns <em>how</em> five to eight accounts I admire write (hook types, rhythm, formats), never their phrasing. What I believe comes from me. How to package it comes from people who are good at X.</p>
+
+      <h2 id="result">What went wrong: 72 drafts, 0 posted</h2>
+
+      <p>Here is the part most "I automated my Twitter" posts leave out.</p>
+
+      <p>The agent did its job. Twice a day, drafts showed up. Some were good. I read them, thought "nice", and moved on to whatever was on fire that day. As I write this there are 72 drafts in the database, every one still marked "new". I have posted none of them.</p>
+
+      <p>That broke the clever part. The Sunday learning pass learns from three things: what I posted, how I edited it, and how it performed. With zero posts, it had nothing to learn from. The loop that was supposed to make the drafts better every week never turned once.</p>
+
+      <div class="callout accent">
+        <div class="callout-label">The lesson</div>
+        <p style="margin:0;font-size:17px">The bottleneck was never drafting. It was me reviewing. Automating the cheap step (writing) did nothing for the expensive step (a human deciding what to say in public).</p>
+      </div>
+
+      <p>If you set this up, decide how you will review before you decide how many drafts you want. Ten drafts twice a day is 140 decisions a week. That is a part-time job, and nobody takes on a part-time job by accident. Fewer drafts and a fixed time to look at them would have got me further than a better rubric.</p>
+
+      <p>The kit's README also lists three headless gotchas worth knowing before you schedule anything:</p>
+      <ul>
+        <li><strong>Billing.</strong> Headless Claude Code bills your API account whenever an API key is set in the environment. To run on your subscription, unset it in the scheduled script and use a long-lived token kept in your OS keychain, never in a file.</li>
+        <li><strong>Double runs.</strong> Schedulers can fire missed runs when the machine wakes up. Write a "done" marker per run so the same run never happens twice.</li>
+        <li><strong>Silent failures.</strong> Alert yourself when a run fails, or a silent failure becomes a silent week.</li>
+      </ul>
+
+      <h2 id="scraping">Is scraping X allowed?</h2>
+
+      <p>Scraping X may break its terms of service. The safer route is the official X API or a data provider whose terms you have read. Never republish scraped tweets. The kit keeps the scraper's input in one function, so swapping the source does not touch anything else.</p>
+
+      <h2 id="kit">What's in the free AI tweet generator kit and how to set it up</h2>
+
+      <p>The download is the voice layer and plumbing of my agent, cleaned of anything personal. You bring your own opinions.</p>
+
+      <ul>
+        <li><strong>CLAUDE.md</strong> with the four hard rules and placeholders for your name, handle, niche and audience.</li>
+        <li><strong>The rubric</strong>, the auto-reject list and the thread rules.</li>
+        <li><strong>An opinion-bible template</strong> (empty headings) and an examples template.</li>
+        <li><strong>Four skills:</strong> <code>draft-tweets</code> (the twice-daily drafts), <code>video-thread</code> (turns your newest YouTube video into a thread plus two teasers), <code>build-style-guide</code> (learns patterns from a panel of accounts you admire) and <code>weekly-learn</code> (the Sunday pass).</li>
+        <li><strong>Scripts</strong> in plain Python 3.11+ with no extra packages: fetch, score, copy check, Slack, logging and the weekly report.</li>
+        <li><strong>Config</strong> for limits, the watchlist, the style panel and a narrow permission list so headless runs work without prompts.</li>
+      </ul>
+
+      <p>Setup, in order:</p>
+      <ol>
+        <li>Install <a href="https://code.claude.com/docs/en/overview" target="_blank" rel="noopener">Claude Code</a> and log in. Copy the folder into a new project.</li>
+        <li>Fill in the placeholders in <code>CLAUDE.md</code>.</li>
+        <li>Copy the opinion-bible template and fill it in. The easiest way is to ask Claude Code to "interview me to fill the opinion bible, one section at a time."</li>
+        <li>Copy the examples template and paste in a few of your own best tweets.</li>
+        <li>Edit the watchlist and style panel for your niche, add your scraper token and Slack webhook to a private <code>.env</code> file, then run one cycle by hand: fetch, score, draft.</li>
+        <li>Only then schedule it twice a day, plus the weekly pass on Sunday. And book the review time in your calendar first.</li>
+      </ol>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Does this AI tweet generator post to X automatically?</h3>
+        <p>No. Nothing is posted on its own. Drafts land in Slack (or a JSON file) and you pick, edit and post by hand. That was a deliberate rule, and it is also why my own count of posted drafts is zero so far.</p>
+        <h3>How much does it cost to run?</h3>
+        <p>The scraper I tested on Apify cost about $0.15 per 1,000 tweets. The config caps each run at 450 tweets so a mistake cannot burn credit. You also need Claude Code, which needs a paid Claude plan. Prices change, so check each service before you start.</p>
+        <h3>Will it copy other people's tweets?</h3>
+        <p>It is built not to. The rules forbid reusing wording, and a script rejects any draft that shares a run of six words with a source or style tweet, or is more than 60% similar to one. It borrows the angle, never the sentence.</p>
+        <h3>Do I need to know how to code?</h3>
+        <p>No. The scripts are plain Python with no extra packages, and you can ask Claude Code to set them up, run them and fix errors. The hardest part is writing your opinion bible, and you can ask Claude to interview you to fill it in.</p>
+        <h3>Is it allowed to scrape X for this?</h3>
+        <p>Scraping X may break its terms of service. Prefer the official X API or a data provider whose terms you have read, and never republish scraped tweets. The kit keeps the scraper in one function so you can swap the source.</p>
+      </div>
+
+      <div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Get the kit and fix the review step first</p>
+          <p>Everything in this post in one 42 KB folder: rules, rubric, skills, scripts and config. Nothing posts on its own.</p>
+        </div>
+        <a class="download-btn" href="/downloads/ai-tweet-voice-kit.zip" data-lead="ai-tweet-voice-kit" download>⬇ Download free (ZIP, 42 KB)</a>
+      </div>
+
+      <p>This kit is one of several on the <a href="../free-claude-skills">free Claude Code skills</a> page. If typing is what slows you down, my <a href="free-wispr-flow-alternative-mac.html">free Wispr Flow alternative for Mac</a> lets you dictate a tweet with one key. And if you are growing on Instagram instead, see how I set up <a href="instagram-dm-automation-free.html">Instagram DM automation for free</a>.</p>
+
+      <div class="post-tags">
+        <span class="post-tag">Claude Code</span>
+        <span class="post-tag">AI Tweet Generator</span>
+        <span class="post-tag">X (Twitter)</span>
+        <span class="post-tag">Headless Claude</span>
+        <span class="post-tag">Apify</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free kit · 42 KB</h4>
+        <p>Rubric, opinion bible, 4 skills, scripts and config. You review every draft.</p>
+        <a class="download-btn" href="/downloads/ai-tweet-voice-kit.zip" data-lead="ai-tweet-voice-kit" download>⬇ Download free (ZIP, 42 KB)</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#what-is">What This Tweet Generator Does</a></li>
+          <li><a href="#how">How It Works, Step by Step</a></li>
+          <li><a href="#rules">The Four Rules</a></li>
+          <li><a href="#result">72 Drafts, 0 Posted</a></li>
+          <li><a href="#scraping">Is Scraping X Allowed?</a></li>
+          <li><a href="#kit">What's in the Free Kit</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free kit, skill and playbook from these posts in one place.</p></a>
+      <a href="free-wispr-flow-alternative-mac.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">MAC TOOL</div><h4>Free Wispr Flow Alternative for Mac</h4><p>One key to dictate anywhere, built with Claude. Handy for writing tweets too.</p></a>
+      <a href="instagram-dm-automation-free.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">INSTAGRAM</div><h4>Instagram DM Automation, Free</h4><p>Comment a keyword, get the freebie by DM. +1,323 followers.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>
