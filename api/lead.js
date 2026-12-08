@@ -3,7 +3,25 @@
 export const config = { api: { bodyParser: { sizeLimit: '2kb' } } };
 const ORIGINS = new Set(['https://thesoloentrepreneur.in', 'https://www.thesoloentrepreneur.in']);
 // Each free download the form can be used for. Unknown sources are refused.
-const SOURCES = new Set(['scroll-site-generator', 'motion-director', 'ai-reel-engine', 'ai-for-kids-plan']);
+const SOURCES = new Set([
+  'scroll-site-generator', 'motion-director', 'ai-reel-engine', 'ai-for-kids-plan',
+  // Free downloads on /free-claude-skills
+  'faceless-reels-autopilot-kit',
+  'stream-clipper-skill',
+  'reel-finder-skill',
+  'viral-podcast-clips-playbook',
+  'ai-podcast-editing-rules',
+  'hindi-english-explainer-pipeline',
+  'obs-stream-kit',
+  'youtube-niche-radar',
+  'thumbnail-quality-bar',
+  'instagram-comment-to-dm-funnel',
+  'ai-tweet-voice-kit',
+  'vibe-coded-saas-mrr-checker',
+  'podcast-prep-sop',
+  'google-antigravity-repos',
+  'free-wispr-flow-alternative-mac',
+]);
 
 export default async function handler(req, res) {
   res.setHeader('Cache-Control', 'no-store');
