@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config', 'G-QRXY0C7RZR');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Business Loan EMI Calculator — MSME &amp; Mudra Loan EMI | The Solo Entrepreneur</title>
+<meta name="description" content="Free business loan EMI calculator for India. Get your EMI, total interest, true cost with processing fee and a yearly repayment table for MSME and Mudra loans."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/tools/business-loan-emi-calculator"/>
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="The Solo Entrepreneur"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/tools/business-loan-emi-calculator"/>
+<meta property="og:title" content="Business Loan EMI Calculator — MSME &amp; Mudra Loan EMI"/>
+<meta property="og:description" content="Free business loan EMI calculator for India. Get your EMI, total interest, true cost with processing fee and a yearly repayment table for MSME and Mudra loans."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en_IN"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="Business Loan EMI Calculator — MSME &amp; Mudra Loan EMI"/>
+<meta name="twitter:description" content="Free business loan EMI calculator for India. Get your EMI, total interest, true cost with processing fee and a yearly repayment table for MSME and Mudra loans."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<!-- JSON-LD -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Business Loan EMI Calculator",
+    "url": "https://www.thesoloentrepreneur.in/tools/business-loan-emi-calculator",
+    "description": "Free business loan EMI calculator for India. Get your EMI, total interest, true cost with processing fee and a yearly repayment table for MSME and Mudra loans.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Solo Entrepreneur",
+      "url": "https://www.thesoloentrepreneur.in"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.thesoloentrepreneur.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Free tools",
+        "item": "https://www.thesoloentrepreneur.in/tools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Business Loan EMI Calculator",
+        "item": "https://www.thesoloentrepreneur.in/tools/business-loan-emi-calculator"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How is the EMI on a business loan calculated?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "EMI = P × r × (1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate ÷ 12 ÷ 100) and n is the number of months. For ₹10 lakh at 12% for 5 years, the EMI is about ₹22,244 per month."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the EMI for a ₹10 lakh business loan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on the rate and tenure. At 12% a year, the EMI is about ₹22,244 for 5 years, ₹33,214 for 3 years and ₹14,347 for 10 years. Enter your own rate and tenure in the calculator for an exact figure."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What interest rate do business loans in India charge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Rates vary widely by lender, credit score, business vintage, turnover and collateral. Secured loans and government-backed schemes tend to be cheaper, while unsecured loans from NBFCs and fintech lenders can cost over 20% a year. Get quotes from several lenders and compare effective rates."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this as a Mudra loan EMI calculator?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Mudra loans are regular term loans with monthly repayments, so the same EMI formula applies. Enter the loan amount (up to ₹20 lakh under Tarun Plus), the interest rate your bank quotes and the tenure."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the effective rate including processing fee?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It is the interest rate that would make the money you actually receive (loan minus fee) equal to the value of all your EMIs. Because the fee reduces what you get but not what you repay, the effective rate is always a little higher than the quoted rate."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is GST charged on loan processing fees?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, processing fees and similar charges are generally subject to 18% GST. Interest on the loan itself is not subject to GST. Tick or untick the GST box in the calculator depending on whether your quote already includes it."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does prepaying a business loan reduce the EMI or the tenure?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Lenders usually let you choose. Keeping the EMI and shortening the tenure saves more interest; reducing the EMI eases monthly cash flow. Check your loan agreement for any prepayment or foreclosure charges first."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What credit score do I need for a business loan?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no single cut-off, but a personal CIBIL score of 750 or above is widely seen as good and improves both approval chances and rates. Lenders also look at the business credit report, vintage, GST returns and bank statements."
+        }
+      }
+    ]
+  }
+]
+</script>
+<style>
+.tx-note{font-family:var(--font);font-size:13px;color:var(--muted)}
+.tool-content code,.tool-ui code{overflow-wrap:anywhere;word-break:break-word}
+.tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.tx-stat{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}
+.tx-stat b{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:20px;color:var(--ink);display:block}
+.tx-stat span{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table{width:100%;border-collapse:collapse;margin:16px 0}
+.tx-table th,.tx-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;font-family:var(--font);font-size:15px;vertical-align:top}
+.tx-table th{background:var(--paper-2);font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table tr:nth-child(even) td{background:var(--paper-2)}
+.tx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tx-out{white-space:pre-wrap;font-family:var(--font);font-size:15px;line-height:1.55;background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:520px;overflow:auto}
+.tx-btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tx-chip{display:inline-block;margin:4px 6px 0 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);font-family:var(--font);font-size:14px;cursor:pointer}
+.tx-chip:hover{border-color:var(--accent)}
+.tx-callout{border-left:3px solid var(--accent);background:var(--paper-2);padding:12px 16px;border-radius:4px;margin:16px 0;font-family:var(--font);font-size:15px}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr 1fr}}
+
+
+.emi-ten{display:flex;gap:8px}
+.emi-ten input{flex:1;min-width:0}
+.emi-ten select{width:auto;flex:0 0 auto}
+.emi-chk{display:flex;align-items:center;gap:8px;font-family:var(--font);font-size:15px;margin-top:10px;cursor:pointer}
+.emi-chk input{width:18px;height:18px}</style>
+</head>
+<body class="sub">
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<!-- TOOL HERO -->
+<section class="tool-hero">
+  <div class="wrap">
+    <div class="tool-hero-label">§ FREE CALCULATOR · NO SIGNUP</div>
+    <h1>Business Loan <em>EMI Calculator</em></h1>
+    <p class="tool-hero-sub">Enter the loan amount, interest rate and tenure to see your monthly EMI, total interest, the real cost including processing fees, and a year-by-year repayment schedule.</p>
+    <div class="trust-row">
+      <span class="trust-pill"><strong>Free</strong> · No signup</span>
+      <span class="trust-pill"><strong>Instant</strong> results</span>
+      <span class="trust-pill">Built for <strong>Indian founders</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- TOOL UI -->
+<div class="wrap">
+  <div class="tool-ui">
+    <div class="tool-ui-title">Calculate your business loan EMI</div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="amt">Loan amount (₹)</label>
+        <input type="number" id="amt" class="tool-input" min="0" step="any" value="1000000" placeholder="e.g. 1000000"/>
+      </div>
+      <div class="tool-input-group">
+        <label for="rate">Interest rate (% per year)</label>
+        <input type="number" id="rate" class="tool-input" min="0" step="any" value="12" placeholder="e.g. 12"/>
+      </div>
+    </div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="ten">Loan tenure</label>
+        <div class="emi-ten">
+          <input type="number" id="ten" class="tool-input" min="1" step="1" value="5"/>
+          <select id="unit" class="tool-input"><option value="y" selected>Years</option><option value="m">Months</option></select>
+        </div>
+      </div>
+      <div class="tool-input-group">
+        <label for="fee">Processing fee (% of loan, optional)</label>
+        <input type="number" id="fee" class="tool-input" min="0" step="any" value="1" placeholder="e.g. 1"/>
+        <label class="emi-chk"><input type="checkbox" id="feeGst" checked/> Add 18% GST on the processing fee</label>
+      </div>
+    </div>
+
+    <div class="calc-result-box active" id="result-box">
+      <div class="calc-result-label">Monthly EMI</div>
+      <div class="calc-result-number" id="resEmi">—</div>
+      <div class="tx-grid">
+        <div class="tx-stat"><b id="resInt">—</b><span>Total interest</span></div>
+        <div class="tx-stat"><b id="resTot">—</b><span>Total of all EMIs</span></div>
+        <div class="tx-stat"><b id="resN">—</b><span>Number of EMIs</span></div>
+      </div>
+      <div class="tx-grid">
+        <div class="tx-stat"><b id="resFee">—</b><span>Processing fee</span></div>
+        <div class="tx-stat"><b id="resCost">—</b><span>Total cost of loan</span></div>
+        <div class="tx-stat"><b id="resApr">—</b><span>Effective rate incl. fee</span></div>
+      </div>
+      <div class="calc-tip" id="tip" style="margin-top:16px">—</div>
+      <div class="tx-btn-row"><button type="button" class="tool-reset-btn" id="copyBtn">Copy summary</button></div>
+    </div>
+
+    <div class="tx-scroll" style="margin-top:18px">
+      <table class="tx-table" id="sched"><thead><tr><th>Year</th><th>Opening balance</th><th>Principal paid</th><th>Interest paid</th><th>Closing balance</th></tr></thead><tbody></tbody></table>
+    </div>
+    <p class="tx-note">EMIs are rounded for display; the schedule uses exact values. Lenders may round EMIs to the nearest rupee, so the final EMI can differ slightly.</p>
+  </div>
+
+  <!-- POPULAR TOOLS -->
+  <div class="popular-tools">
+    <a href="break-even-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">⚖️</div>
+      <div class="ptc-name">Break-Even Calculator</div>
+      <div class="ptc-desc">How many units before you&#39;re profitable</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="startup-runway-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">🛫</div>
+      <div class="ptc-name">Startup Runway Calculator</div>
+      <div class="ptc-desc">How many months of cash do you have?</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="profit-margin-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">📊</div>
+      <div class="ptc-name">Profit Margin Calculator</div>
+      <div class="ptc-desc">Gross and net margin in ₹</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="roi-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">📈</div>
+      <div class="ptc-name">ROI Calculator</div>
+      <div class="ptc-desc">ROI, annualised ROI and ROAS in ₹</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="tool-content">
+
+    <h2>What Is a Business Loan EMI?</h2>
+    <p>An EMI (equated monthly instalment) is the fixed amount you pay your lender every month until a term loan is fully repaid. Each EMI has two parts: <strong>interest</strong> on the balance still outstanding, and <strong>principal</strong> that reduces the loan. In the early months most of the EMI goes towards interest; towards the end, most of it repays principal. The EMI itself stays the same throughout (for a fixed rate).</p>
+    <p>This business loan EMI calculator works for any term loan with monthly repayments — an unsecured business loan from a bank or NBFC, an MSME term loan, a Mudra loan, or an equipment or vehicle loan for your business. It also shows something most EMI calculators skip: the <strong>true cost of the loan</strong> once the processing fee is included.</p>
+
+    <h2>How to Use the EMI Calculator for a Business Loan</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong> you plan to borrow.</li>
+      <li>Enter the <strong>annual interest rate</strong> from the lender’s sanction letter or quote.</li>
+      <li>Enter the <strong>tenure</strong> in years or months — the toggle converts between them.</li>
+      <li>Optionally enter the <strong>processing fee</strong> as a percentage of the loan. GST at 18% is normally charged on processing fees; untick the box if your quote already includes it.</li>
+    </ol>
+    <p>You get the EMI, total interest, total repayment, the processing fee in rupees, the total cost of borrowing, and an effective interest rate that treats the fee as extra interest. The table below the result shows, for every year, how much principal and interest you pay and what you still owe.</p>
+
+    <h2>Business Loan EMI Formula</h2>
+    <p><strong>EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</strong></p>
+    <ul>
+      <li><strong>P</strong> = loan amount (principal)</li>
+      <li><strong>r</strong> = monthly interest rate = annual rate ÷ 12 ÷ 100</li>
+      <li><strong>n</strong> = number of monthly instalments</li>
+    </ul>
+    <p>If the interest rate is 0% (for example a subsidised or promotional loan), the formula does not apply; the EMI is simply P ÷ n.</p>
+
+    <h3>Worked example: ₹10 lakh at 12% for 5 years</h3>
+    <ul>
+      <li>P = ₹10,00,000; r = 12 ÷ 12 ÷ 100 = 0.01; n = 5 × 12 = 60</li>
+      <li>(1 + r)<sup>n</sup> = 1.01<sup>60</sup> ≈ 1.8167</li>
+      <li>EMI = 10,00,000 × 0.01 × 1.8167 ÷ 0.8167 ≈ <strong>₹22,244.45 per month</strong></li>
+      <li>Total of 60 EMIs ≈ ₹13,34,667, so the total interest is about <strong>₹3,34,667</strong>.</li>
+    </ul>
+    <p>Add a 1% processing fee plus 18% GST (₹11,800) and the total cost of borrowing rises to about ₹3,46,467. Because you receive ₹11,800 less upfront but still repay the full EMIs, the effective rate works out to roughly 12.5% rather than 12%.</p>
+
+    <h2>What Decides Your Business Loan Interest Rate?</h2>
+    <p>Business loan rates in India vary widely. As a very broad indication, well-secured loans from banks and government-backed schemes tend to sit at the lower end (around single digits to low teens), while unsecured loans from NBFCs and digital lenders can run well above 20% a year. Your actual rate depends on:</p>
+    <ul>
+      <li><strong>Credit score:</strong> lenders check your personal CIBIL score and, for companies and firms, the business credit report. A personal score of 750 or above is widely seen as good.</li>
+      <li><strong>Business vintage:</strong> many lenders want 2–3 years of operating history and filed income tax returns before offering their best rates.</li>
+      <li><strong>Turnover and cash flow:</strong> GST returns and bank statements show whether you can comfortably pay the EMI.</li>
+      <li><strong>Collateral:</strong> property, fixed deposits or machinery pledged as security usually reduce the rate.</li>
+      <li><strong>Lender type and loan size:</strong> banks, NBFCs and fintech lenders price risk differently.</li>
+    </ul>
+    <p>Rates change with RBI policy and each lender’s own benchmarks, so treat any number you see online — including in examples here — as indicative. Get written quotes from two or three lenders and compare the effective rate, not just the headline rate.</p>
+
+    <h2>Secured vs Unsecured Business Loans</h2>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th></th><th>Secured loan</th><th>Unsecured loan</th></tr></thead>
+      <tbody>
+        <tr><td>Collateral</td><td>Property, FD, machinery or other assets</td><td>None — based on credit profile and cash flow</td></tr>
+        <tr><td>Typical interest</td><td>Lower</td><td>Higher</td></tr>
+        <tr><td>Loan size and tenure</td><td>Larger amounts, longer tenures possible</td><td>Smaller amounts, shorter tenures common</td></tr>
+        <tr><td>Speed</td><td>Slower — valuation and legal checks</td><td>Faster, often fully online</td></tr>
+        <tr><td>Risk to you</td><td>The asset can be seized if you default</td><td>No asset at stake, but defaults hit your credit score hard</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Mudra Loan EMI: Categories and Limits</h2>
+    <p>Under the Pradhan Mantri Mudra Yojana (PMMY), banks, NBFCs and microfinance institutions give collateral-free loans to non-farm micro and small businesses — shops, small manufacturers, service businesses and many solo founders. The loans are grouped by size:</p>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th>Category</th><th>Loan amount</th></tr></thead>
+      <tbody>
+        <tr><td>Shishu</td><td>Up to ₹50,000</td></tr>
+        <tr><td>Kishore</td><td>Above ₹50,000 and up to ₹5 lakh</td></tr>
+        <tr><td>Tarun</td><td>Above ₹5 lakh and up to ₹10 lakh</td></tr>
+        <tr><td>Tarun Plus</td><td>Above ₹10 lakh and up to ₹20 lakh — for borrowers who have taken and successfully repaid an earlier Tarun loan</td></tr>
+      </tbody>
+    </table></div>
+    <p>Mudra loan interest rates are set by each lender, so they differ between banks. To use this as a Mudra loan EMI calculator, enter the amount, the rate your bank quotes and the tenure. Check eligibility and charges with your bank or on the official Mudra website.</p>
+
+    <h2>How to Reduce the Interest You Pay</h2>
+    <ul>
+      <li><strong>Choose the shortest tenure you can comfortably afford.</strong> The calculator shows how much interest you save by cutting a year — it is often more than people expect.</li>
+      <li><strong>Prepay when cash allows.</strong> Extra payments go straight to principal and cut future interest. RBI rules issued in 2025 stop many lenders from charging prepayment penalties on floating-rate loans to individuals and micro and small enterprises sanctioned or renewed from 1 January 2026 (some lender types only up to a loan limit). Fixed-rate loans may still carry foreclosure charges, so read your loan agreement.</li>
+      <li><strong>Improve your CIBIL score first.</strong> Pay cards and existing EMIs on time and keep credit utilisation low before you apply.</li>
+      <li><strong>Negotiate the processing fee</strong> and compare the effective rate shown above, not just the headline rate.</li>
+      <li><strong>Borrow only what the business can repay.</strong> Check the EMI against your monthly profit with the <a href="break-even-calculator.html">break-even calculator</a> and <a href="profit-margin-calculator.html">profit margin calculator</a>, and see how long your cash lasts with the <a href="startup-runway-calculator.html">startup runway calculator</a>. If the loan funds equipment or marketing, estimate the payback with the <a href="roi-calculator.html">ROI calculator</a>.</li>
+    </ul>
+
+
+    <h2>Related Blog Posts</h2>
+    <div class="related-posts">
+      <a href="../blog/government-schemes-consulting-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Business Ideas</div>
+        <div class="rpc-title">Govt Schemes Consulting Business India — ₹53L Year 3 Revenue Plan</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/ai-consulting-agency-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Agency</div>
+        <div class="rpc-title">How to Start an AI Consulting Agency in India (₹2 Lakh Budget)</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/digital-marketing-agency-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Agency</div>
+        <div class="rpc-title">Start a Digital Marketing Agency in India with ₹15K</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">How is the EMI on a business loan calculated?</div>
+        <div class="faq-a">EMI = P × r × (1+r)^n ÷ ((1+r)^n − 1), where P is the loan amount, r is the monthly interest rate (annual rate ÷ 12 ÷ 100) and n is the number of months. For ₹10 lakh at 12% for 5 years, the EMI is about ₹22,244 per month.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is the EMI for a ₹10 lakh business loan?</div>
+        <div class="faq-a">It depends on the rate and tenure. At 12% a year, the EMI is about ₹22,244 for 5 years, ₹33,214 for 3 years and ₹14,347 for 10 years. Enter your own rate and tenure in the calculator for an exact figure.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What interest rate do business loans in India charge?</div>
+        <div class="faq-a">Rates vary widely by lender, credit score, business vintage, turnover and collateral. Secured loans and government-backed schemes tend to be cheaper, while unsecured loans from NBFCs and fintech lenders can cost over 20% a year. Get quotes from several lenders and compare effective rates.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I use this as a Mudra loan EMI calculator?</div>
+        <div class="faq-a">Yes. Mudra loans are regular term loans with monthly repayments, so the same EMI formula applies. Enter the loan amount (up to ₹20 lakh under Tarun Plus), the interest rate your bank quotes and the tenure.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is the effective rate including processing fee?</div>
+        <div class="faq-a">It is the interest rate that would make the money you actually receive (loan minus fee) equal to the value of all your EMIs. Because the fee reduces what you get but not what you repay, the effective rate is always a little higher than the quoted rate.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is GST charged on loan processing fees?</div>
+        <div class="faq-a">Yes, processing fees and similar charges are generally subject to 18% GST. Interest on the loan itself is not subject to GST. Tick or untick the GST box in the calculator depending on whether your quote already includes it.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Does prepaying a business loan reduce the EMI or the tenure?</div>
+        <div class="faq-a">Lenders usually let you choose. Keeping the EMI and shortening the tenure saves more interest; reducing the EMI eases monthly cash flow. Check your loan agreement for any prepayment or foreclosure charges first.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What credit score do I need for a business loan?</div>
+        <div class="faq-a">There is no single cut-off, but a personal CIBIL score of 750 or above is widely seen as good and improves both approval chances and rates. Lenders also look at the business credit report, vintage, GST returns and bank statements.</div>
+      </div>
+    </div>
+
+    <p class="tx-note" style="margin-top:28px">Last updated: December 2026</p>
+  </div><!-- end tool-content -->
+</div><!-- end wrap -->
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="../site.js"></script>
+<script>
+
+function copyText(btn, text) {
+  const done = () => { const o = btn.dataset.label || btn.textContent; btn.dataset.label = o; btn.textContent = 'Copied!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = o; btn.classList.remove('copied'); }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => { fallbackCopyText(text); done(); });
+  else { fallbackCopyText(text); done(); }
+}
+function fallbackCopyText(text) { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); }
+function inr(n, d = 0) { if (!isFinite(n)) return '—'; return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+(function () {
+  if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); return; }
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+})();
+
+
+
+const $ = id => document.getElementById(id);
+function emiOf(p, annualRate, n) {
+  if (n <= 0) return 0;
+  const r = annualRate / 12 / 100;
+  if (r === 0) return p / n;
+  const f = Math.pow(1 + r, n);
+  return p * r * f / (f - 1);
+}
+function schedule(p, annualRate, n) {
+  const r = annualRate / 12 / 100, e = emiOf(p, annualRate, n), years = [];
+  let bal = p;
+  for (let m = 1; m <= n; m++) {
+    const y = Math.ceil(m / 12) - 1;
+    if (!years[y]) years[y] = { open: bal, prin: 0, int: 0, close: 0 };
+    const i = bal * r, pr = Math.min(bal, e - i);
+    bal = Math.max(0, bal - pr);
+    years[y].prin += pr; years[y].int += i; years[y].close = bal;
+  }
+  return years;
+}
+function effRate(net, e, n) {
+  if (net <= 0 || e <= 0) return NaN;
+  const pv = i => i === 0 ? e * n : e * (1 - Math.pow(1 + i, -n)) / i;
+  if (pv(0) < net) return NaN;
+  let lo = 0, hi = 1;
+  for (let k = 0; k < 200; k++) { const mid = (lo + hi) / 2; if (pv(mid) > net) lo = mid; else hi = mid; }
+  return (lo + hi) / 2 * 12 * 100;
+}
+function run() {
+  const p = Math.max(0, parseFloat($('amt').value) || 0);
+  const rate = Math.max(0, parseFloat($('rate').value) || 0);
+  const t = Math.max(0, parseFloat($('ten').value) || 0);
+  const n = Math.round($('unit').value === 'y' ? t * 12 : t);
+  const feePct = Math.max(0, parseFloat($('fee').value) || 0);
+  const fee = p * feePct / 100 * ($('feeGst').checked ? 1.18 : 1);
+  const e = emiOf(p, rate, n), total = e * n, interest = total - p;
+  const apr = effRate(p - fee, e, n);
+  $('resEmi').textContent = n > 0 ? inr(e, 2) : '—';
+  $('resInt').textContent = inr(interest, 0);
+  $('resTot').textContent = inr(total, 0);
+  $('resN').textContent = n.toLocaleString('en-IN');
+  $('resFee').textContent = inr(fee, 0);
+  $('resCost').textContent = inr(interest + fee, 0);
+  $('resApr').textContent = isFinite(apr) ? apr.toFixed(2) + '%' : '—';
+  let tip = 'Enter a loan amount and tenure to see your EMI.';
+  if (p > 0 && n > 0) {
+    const share = total > 0 ? Math.round(interest / total * 100) : 0;
+    tip = 'Interest is ' + share + '% of everything you repay.';
+    if (n > 12) {
+      const n2 = n - 12, e2 = emiOf(p, rate, n2), save = interest - (e2 * n2 - p);
+      tip += ' Cutting the tenure by one year would raise the EMI by ' + inr(e2 - e, 0) + ' but save about ' + inr(save, 0) + ' in interest.';
+    }
+    if (fee > 0 && isFinite(apr)) tip += ' The processing fee lifts your effective rate from ' + rate + '% to about ' + apr.toFixed(2) + '%.';
+  }
+  $('tip').textContent = tip;
+  const yrs = p > 0 && n > 0 ? schedule(p, rate, n) : [];
+  $('sched').querySelector('tbody').innerHTML = yrs.map((y, i) => '<tr><td>' + (i + 1) + '</td><td>' + inr(y.open, 0) + '</td><td>' + inr(y.prin, 0) + '</td><td>' + inr(y.int, 0) + '</td><td>' + inr(y.close, 0) + '</td></tr>').join('');
+  window._emiText = 'Loan: ' + inr(p, 0) + ' at ' + rate + '% for ' + n + ' months\nEMI: ' + inr(e, 2) + '\nTotal interest: ' + inr(interest, 0) + '\nTotal of EMIs: ' + inr(total, 0) + '\nProcessing fee: ' + inr(fee, 0) + '\nTotal cost of loan: ' + inr(interest + fee, 0) + (isFinite(apr) ? '\nEffective rate incl. fee: ' + apr.toFixed(2) + '%' : '');
+}
+['amt', 'rate', 'ten', 'fee'].forEach(id => $(id).addEventListener('input', run));
+$('feeGst').addEventListener('change', run);
+$('unit').addEventListener('change', () => { const t = parseFloat($('ten').value) || 0; $('ten').value = $('unit').value === 'm' ? Math.round(t * 12) : Math.round(t / 12 * 100) / 100; run(); });
+$('copyBtn').addEventListener('click', ev => copyText(ev.currentTarget, window._emiText || ''));
+run();
+
+</script>
+</body>
+</html>

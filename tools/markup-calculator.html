@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config', 'G-QRXY0C7RZR');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Markup Calculator — Selling Price, Markup vs Margin | The Solo Entrepreneur</title>
+<meta name="description" content="Free markup calculator for India. Get the selling price from cost and markup %, convert markup to margin, find the price for a target margin and add GST in ₹."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/tools/markup-calculator"/>
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="The Solo Entrepreneur"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/tools/markup-calculator"/>
+<meta property="og:title" content="Markup Calculator — Selling Price, Markup vs Margin"/>
+<meta property="og:description" content="Free markup calculator for India. Get the selling price from cost and markup %, convert markup to margin, find the price for a target margin and add GST in ₹."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en_IN"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="Markup Calculator — Selling Price, Markup vs Margin"/>
+<meta name="twitter:description" content="Free markup calculator for India. Get the selling price from cost and markup %, convert markup to margin, find the price for a target margin and add GST in ₹."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<!-- JSON-LD -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Markup and Selling Price Calculator",
+    "url": "https://www.thesoloentrepreneur.in/tools/markup-calculator",
+    "description": "Free markup calculator for India. Get the selling price from cost and markup %, convert markup to margin, find the price for a target margin and add GST in ₹.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Solo Entrepreneur",
+      "url": "https://www.thesoloentrepreneur.in"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.thesoloentrepreneur.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Free tools",
+        "item": "https://www.thesoloentrepreneur.in/tools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Markup Calculator",
+        "item": "https://www.thesoloentrepreneur.in/tools/markup-calculator"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the difference between markup and margin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both measure the same rupee profit. Markup divides it by the cost; margin divides it by the selling price. A product that costs ₹100 and sells for ₹150 has a 50% markup but a 33.3% margin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the markup percentage formula?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Markup % = (Selling price − Cost) ÷ Cost × 100. For a cost of ₹400 and a price of ₹600, markup = 200 ÷ 400 × 100 = 50%."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I calculate selling price from cost and margin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Selling price = Cost ÷ (1 − Margin %). For a cost of ₹300 and a 40% target margin: 300 ÷ 0.6 = ₹500. A common mistake is to multiply the cost by 1.4, which gives ₹420 and only a 28.6% margin."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is 50% markup the same as 50% margin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. A 50% markup equals a 33.3% margin. To get a 50% margin you need a 100% markup — that is, selling at double your cost."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I convert markup to margin?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Margin = Markup ÷ (1 + Markup), using decimals. A 25% markup gives 0.25 ÷ 1.25 = 20% margin. To go the other way, Markup = Margin ÷ (1 − Margin): a 20% margin needs a 25% markup."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should GST be included when calculating markup?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "If you are GST-registered, no. Calculate markup and margin on prices and costs excluding GST, then add GST to the final price. If you are not registered, the GST you paid on purchases is part of your cost, and you cannot charge GST on sales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good markup for a small business in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It varies by industry. Groceries and electronics resellers often work on thin margins, while D2C brands, handmade products and services usually need much higher markups to pay for marketing and overheads. Start from the margin you need, not from what competitors seem to charge."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can margin be more than 100%?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. Margin is profit divided by the selling price, and profit can never exceed the price, so margin is always below 100%. Markup, measured against cost, can be 200%, 300% or more."
+        }
+      }
+    ]
+  }
+]
+</script>
+<style>
+.tx-note{font-family:var(--font);font-size:13px;color:var(--muted)}
+.tool-content code,.tool-ui code{overflow-wrap:anywhere;word-break:break-word}
+.tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.tx-stat{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}
+.tx-stat b{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:20px;color:var(--ink);display:block}
+.tx-stat span{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table{width:100%;border-collapse:collapse;margin:16px 0}
+.tx-table th,.tx-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;font-family:var(--font);font-size:15px;vertical-align:top}
+.tx-table th{background:var(--paper-2);font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table tr:nth-child(even) td{background:var(--paper-2)}
+.tx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tx-out{white-space:pre-wrap;font-family:var(--font);font-size:15px;line-height:1.55;background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:520px;overflow:auto}
+.tx-btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tx-chip{display:inline-block;margin:4px 6px 0 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);font-family:var(--font);font-size:14px;cursor:pointer}
+.tx-chip:hover{border-color:var(--accent)}
+.tx-callout{border-left:3px solid var(--accent);background:var(--paper-2);padding:12px 16px;border-radius:4px;margin:16px 0;font-family:var(--font);font-size:15px}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr 1fr}}
+
+
+.mk-mode{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.mk-mode button{padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.mk-mode button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}</style>
+</head>
+<body class="sub">
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<!-- TOOL HERO -->
+<section class="tool-hero">
+  <div class="wrap">
+    <div class="tool-hero-label">§ FREE CALCULATOR · NO SIGNUP</div>
+    <h1>Markup <em>Calculator</em></h1>
+    <p class="tool-hero-sub">Turn your cost into a selling price, see the real margin behind any markup, or work backwards from the margin you want — with GST added for the final customer price.</p>
+    <div class="trust-row">
+      <span class="trust-pill"><strong>Free</strong> · No signup</span>
+      <span class="trust-pill"><strong>Instant</strong> results</span>
+      <span class="trust-pill">Built for <strong>Indian founders</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- TOOL UI -->
+<div class="wrap">
+  <div class="tool-ui">
+    <div class="tool-ui-title">Calculate markup and selling price</div>
+    <div class="mk-mode" id="mkMode">
+      <button type="button" class="on" data-mode="a">Cost + markup → price</button>
+      <button type="button" data-mode="b">Cost + price → markup &amp; margin</button>
+      <button type="button" data-mode="c">Cost + target margin → price</button>
+    </div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="cost">Cost per unit, excluding GST (₹)</label>
+        <input type="number" id="cost" class="tool-input" min="0" step="any" value="500" placeholder="e.g. 500"/>
+      </div>
+      <div class="tool-input-group" id="gMarkup">
+        <label for="markup">Markup (%)</label>
+        <input type="number" id="markup" class="tool-input" min="0" step="any" value="50" placeholder="e.g. 50"/>
+      </div>
+      <div class="tool-input-group" id="gPrice" style="display:none">
+        <label for="price">Selling price, excluding GST (₹)</label>
+        <input type="number" id="price" class="tool-input" min="0" step="any" value="800" placeholder="e.g. 800"/>
+      </div>
+      <div class="tool-input-group" id="gMargin" style="display:none">
+        <label for="margin">Target margin (%)</label>
+        <input type="number" id="margin" class="tool-input" min="0" max="99.99" step="any" value="40" placeholder="e.g. 40"/>
+      </div>
+    </div>
+    <div class="tool-input-group">
+      <label for="gst">Add GST to the selling price</label>
+      <select id="gst" class="tool-input">
+        <option value="0">No GST (not registered / exempt)</option>
+        <option value="3">3%</option>
+        <option value="5">5%</option>
+        <option value="12">12%</option>
+        <option value="18" selected>18%</option>
+        <option value="28">28%</option>
+        <option value="40">40%</option>
+      </select>
+    </div>
+
+    <div class="calc-result-box active" id="result-box">
+      <div class="calc-result-label" id="resLabel">Selling price (excl. GST)</div>
+      <div class="calc-result-number" id="resMain">—</div>
+      <div class="calc-status" id="status">—</div>
+      <div class="tx-grid">
+        <div class="tx-stat"><b id="resPrice">—</b><span>Price excl. GST</span></div>
+        <div class="tx-stat"><b id="resProfit">—</b><span>Profit per unit</span></div>
+        <div class="tx-stat"><b id="resMarkup">—</b><span>Markup</span></div>
+      </div>
+      <div class="tx-grid">
+        <div class="tx-stat"><b id="resMargin">—</b><span>Margin</span></div>
+        <div class="tx-stat"><b id="resGst">—</b><span id="gstLbl">GST</span></div>
+        <div class="tx-stat"><b id="resFinal">—</b><span>Final price incl. GST</span></div>
+      </div>
+      <div class="calc-tip" id="tip" style="margin-top:16px">—</div>
+      <div class="tx-btn-row"><button type="button" class="tool-reset-btn" id="copyBtn">Copy result</button></div>
+    </div>
+  </div>
+
+  <!-- POPULAR TOOLS -->
+  <div class="popular-tools">
+    <a href="profit-margin-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">📊</div>
+      <div class="ptc-name">Profit Margin Calculator</div>
+      <div class="ptc-desc">Gross and net margin in ₹</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="gst-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">🧾</div>
+      <div class="ptc-name">GST Calculator</div>
+      <div class="ptc-desc">Add or remove GST, CGST/SGST split</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="break-even-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">⚖️</div>
+      <div class="ptc-name">Break-Even Calculator</div>
+      <div class="ptc-desc">How many units before you&#39;re profitable</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="roi-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">📈</div>
+      <div class="ptc-name">ROI Calculator</div>
+      <div class="ptc-desc">ROI, annualised ROI and ROAS in ₹</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="tool-content">
+
+    <h2>What Is Markup?</h2>
+    <p>Markup is the amount you add on top of your cost to arrive at a selling price, expressed as a percentage of the <strong>cost</strong>. If a product costs you ₹500 and you sell it for ₹750, you have added ₹250 — a 50% markup. Retailers, resellers, D2C brands, caterers and printers all price this way because it starts from the one number they know for certain: what the product cost them.</p>
+    <p>The trouble is that the profit you see in your books is measured as <strong>margin</strong> — profit as a percentage of the <em>selling price</em>. The same ₹250 is a 50% markup but only a 33.3% margin. Mixing the two up is one of the most common pricing mistakes small businesses make. This markup calculator shows both numbers side by side, every time.</p>
+
+    <h2>How to Use the Markup Calculator</h2>
+    <ol>
+      <li><strong>Cost + markup → price:</strong> enter your cost and the markup you want; get the selling price, profit and the real margin.</li>
+      <li><strong>Cost + price → markup and margin:</strong> already know your price? See what markup and margin it gives you.</li>
+      <li><strong>Cost + target margin → price:</strong> decide the margin you need, and the calculator works out the price and the markup to apply. This is the best way to price if you know your business needs, say, 40% to cover overheads.</li>
+      <li>Pick a <strong>GST rate</strong> to see the final, GST-inclusive price your customer pays.</li>
+    </ol>
+    <p>Enter your cost <strong>excluding</strong> any GST you can claim back as input tax credit. If you are not GST-registered, the GST you paid on purchases is a real cost, so include it.</p>
+
+    <h2>Markup Percentage Formula (and Margin Formula)</h2>
+    <ul>
+      <li><strong>Markup % = (Selling price − Cost) ÷ Cost × 100</strong></li>
+      <li><strong>Margin % = (Selling price − Cost) ÷ Selling price × 100</strong></li>
+      <li><strong>Selling price from markup = Cost × (1 + Markup % ÷ 100)</strong></li>
+      <li><strong>Selling price from margin = Cost ÷ (1 − Margin % ÷ 100)</strong></li>
+    </ul>
+    <h3>Converting between markup and margin</h3>
+    <ul>
+      <li><strong>Margin = Markup ÷ (1 + Markup)</strong> — e.g. 50% markup → 0.5 ÷ 1.5 = 33.3% margin</li>
+      <li><strong>Markup = Margin ÷ (1 − Margin)</strong> — e.g. 40% margin → 0.4 ÷ 0.6 = 66.7% markup</li>
+    </ul>
+
+    <h2>Markup vs Margin: Conversion Table</h2>
+    <p>Margin is always smaller than markup for the same rupee profit, because it is divided by a bigger number (the price instead of the cost). Margin can never reach 100%; markup has no upper limit.</p>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th>Markup on cost</th><th>Margin on price</th><th>Cost ₹100 sells at</th></tr></thead>
+      <tbody>
+        <tr><td>10%</td><td>9.1%</td><td>₹110</td></tr>
+        <tr><td>20%</td><td>16.7%</td><td>₹120</td></tr>
+        <tr><td>25%</td><td>20%</td><td>₹125</td></tr>
+        <tr><td>30%</td><td>23.1%</td><td>₹130</td></tr>
+        <tr><td>40%</td><td>28.6%</td><td>₹140</td></tr>
+        <tr><td>50%</td><td>33.3%</td><td>₹150</td></tr>
+        <tr><td>66.7%</td><td>40%</td><td>₹166.67</td></tr>
+        <tr><td>75%</td><td>42.9%</td><td>₹175</td></tr>
+        <tr><td>100%</td><td>50%</td><td>₹200</td></tr>
+        <tr><td>150%</td><td>60%</td><td>₹250</td></tr>
+        <tr><td>200%</td><td>66.7%</td><td>₹300</td></tr>
+        <tr><td>300%</td><td>75%</td><td>₹400</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Worked Example 1: Pricing a D2C Product</h2>
+    <p>A Pune skincare brand sells a face serum on its own Shopify store. Per bottle, it pays ₹140 for the formulation, ₹45 for the bottle and box, ₹60 for shipping and ₹15 in payment-gateway and packaging extras — a total cost of <strong>₹260</strong>, excluding GST it can claim back.</p>
+    <p>The founder knows ads, returns and overheads eat a lot, so she wants a <strong>65% margin</strong>. Using “Cost + target margin”: price = 260 ÷ (1 − 0.65) = 260 ÷ 0.35 = <strong>₹742.86</strong>. That is a markup of about <strong>185.7%</strong>. If her product falls in the 18% GST slab, the customer-facing price is 742.86 × 1.18 = <strong>₹876.57</strong>, which she might round to ₹899 or ₹879. On packaged goods, the MRP printed on the pack must be inclusive of all taxes.</p>
+    <p>Had she simply applied a “65% markup” instead, the price would have been ₹429 — a margin of only 39.4%, far short of what she needed.</p>
+
+    <h2>Worked Example 2: A Reseller</h2>
+    <p>A Surat-based reseller buys sarees from a wholesaler at <strong>₹800</strong> each and sells them on Instagram and WhatsApp at <strong>₹1,200</strong> (before GST).</p>
+    <ul>
+      <li>Profit per saree: ₹400</li>
+      <li>Markup: 400 ÷ 800 = <strong>50%</strong></li>
+      <li>Margin: 400 ÷ 1,200 = <strong>33.3%</strong></li>
+    </ul>
+    <p>If she offers a 10% festive discount, the price drops to ₹1,080 and the margin falls to 25.9% — her profit per saree drops by 30% (from ₹400 to ₹280). Discounts always bite deeper into margin than the headline percentage suggests. If she is GST-registered, she adds GST at the rate that applies to the product on top of her selling price; if she is below the registration threshold and not registered, she cannot charge GST at all.</p>
+
+    <h2>Common Mistakes: Confusing Markup and Margin</h2>
+    <ol>
+      <li><strong>Applying a margin target as a markup.</strong> If you need a 30% margin, a 30% markup gives you only 23.1%. Use the “target margin” mode instead.</li>
+      <li><strong>Including GST in your cost and price.</strong> If you are registered, GST collected belongs to the government and GST paid is claimed back. Work on ex-GST numbers, then add GST at the end. The <a href="gst-calculator.html">GST calculator</a> can strip GST out of any inclusive price.</li>
+      <li><strong>Forgetting hidden costs.</strong> Shipping, packaging, marketplace commission, payment-gateway fees and returns all belong in cost per unit.</li>
+      <li><strong>Using one markup for everything.</strong> Fast-moving, low-cost items and slow-moving premium items rarely deserve the same markup.</li>
+      <li><strong>Ignoring overheads.</strong> Margin here is gross margin per unit. Rent, salaries, software and ads still have to be paid from it. Check your full picture with the <a href="profit-margin-calculator.html">profit margin calculator</a> and how many units you need to sell with the <a href="break-even-calculator.html">break-even calculator</a>.</li>
+    </ol>
+
+    <h2>Use a Selling Price Calculator Before Every Launch</h2>
+    <p>Before you list a new product or send a quote, run the numbers backwards: decide the margin your business needs, find the price that delivers it, and add GST last. If that price looks too high for your market, the fix is in your costs or your positioning — not in quietly accepting a margin that cannot pay for your ads. When you are ready to bill, the <a href="invoice-generator.html">invoice generator</a> adds the GST split for you.</p>
+
+
+    <h2>Related Blog Posts</h2>
+    <div class="related-posts">
+      <a href="../blog/dog-subscription-box-business-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">D2C</div>
+        <div class="rpc-title">Dog Subscription Box Business in India: Complete Startup Guide (2025)</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/ai-ugc-content-agency-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">D2C Marketing</div>
+        <div class="rpc-title">Start an AI UGC Content Agency for D2C Brands India</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/map-art-generator-business.html" class="related-post-card reveal">
+        <div class="rpc-cat">Print on Demand</div>
+        <div class="rpc-title">Map Art Generator Business: How to Build a Print-on-Demand Platform</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">What is the difference between markup and margin?</div>
+        <div class="faq-a">Both measure the same rupee profit. Markup divides it by the cost; margin divides it by the selling price. A product that costs ₹100 and sells for ₹150 has a 50% markup but a 33.3% margin.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is the markup percentage formula?</div>
+        <div class="faq-a">Markup % = (Selling price − Cost) ÷ Cost × 100. For a cost of ₹400 and a price of ₹600, markup = 200 ÷ 400 × 100 = 50%.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I calculate selling price from cost and margin?</div>
+        <div class="faq-a">Selling price = Cost ÷ (1 − Margin %). For a cost of ₹300 and a 40% target margin: 300 ÷ 0.6 = ₹500. A common mistake is to multiply the cost by 1.4, which gives ₹420 and only a 28.6% margin.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is 50% markup the same as 50% margin?</div>
+        <div class="faq-a">No. A 50% markup equals a 33.3% margin. To get a 50% margin you need a 100% markup — that is, selling at double your cost.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I convert markup to margin?</div>
+        <div class="faq-a">Margin = Markup ÷ (1 + Markup), using decimals. A 25% markup gives 0.25 ÷ 1.25 = 20% margin. To go the other way, Markup = Margin ÷ (1 − Margin): a 20% margin needs a 25% markup.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Should GST be included when calculating markup?</div>
+        <div class="faq-a">If you are GST-registered, no. Calculate markup and margin on prices and costs excluding GST, then add GST to the final price. If you are not registered, the GST you paid on purchases is part of your cost, and you cannot charge GST on sales.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is a good markup for a small business in India?</div>
+        <div class="faq-a">It varies by industry. Groceries and electronics resellers often work on thin margins, while D2C brands, handmade products and services usually need much higher markups to pay for marketing and overheads. Start from the margin you need, not from what competitors seem to charge.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can margin be more than 100%?</div>
+        <div class="faq-a">No. Margin is profit divided by the selling price, and profit can never exceed the price, so margin is always below 100%. Markup, measured against cost, can be 200%, 300% or more.</div>
+      </div>
+    </div>
+
+    <p class="tx-note" style="margin-top:28px">Last updated: December 2026</p>
+  </div><!-- end tool-content -->
+</div><!-- end wrap -->
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="../site.js"></script>
+<script>
+
+function copyText(btn, text) {
+  const done = () => { const o = btn.dataset.label || btn.textContent; btn.dataset.label = o; btn.textContent = 'Copied!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = o; btn.classList.remove('copied'); }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => { fallbackCopyText(text); done(); });
+  else { fallbackCopyText(text); done(); }
+}
+function fallbackCopyText(text) { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); }
+function inr(n, d = 0) { if (!isFinite(n)) return '—'; return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+(function () {
+  if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); return; }
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+})();
+
+
+
+let mode = 'a';
+const $ = id => document.getElementById(id);
+const money = n => isFinite(n) && n < 0 ? '−' + inr(-n, 2) : inr(n, 2);
+const f2 = x => isFinite(x) ? (Math.round(x * 100) / 100).toLocaleString('en-IN', { maximumFractionDigits: 2 }) + '%' : '—';
+function fromMarkup(c, m) { const p = c * (1 + m / 100); return { p, markup: m, margin: p > 0 ? (p - c) / p * 100 : NaN }; }
+function fromPrice(c, p) { return { p, markup: c > 0 ? (p - c) / c * 100 : NaN, margin: p > 0 ? (p - c) / p * 100 : NaN }; }
+function fromMargin(c, g) { if (g >= 100) return { p: NaN, markup: NaN, margin: g }; const p = c / (1 - g / 100); return { p, markup: g / (100 - g) * 100, margin: g }; }
+function run() {
+  const c = Math.max(0, parseFloat($('cost').value) || 0);
+  const g = parseFloat($('gst').value) || 0;
+  let x;
+  if (mode === 'a') x = fromMarkup(c, Math.max(0, parseFloat($('markup').value) || 0));
+  else if (mode === 'b') x = fromPrice(c, Math.max(0, parseFloat($('price').value) || 0));
+  else x = fromMargin(c, Math.max(0, parseFloat($('margin').value) || 0));
+  const profit = x.p - c, gstAmt = x.p * g / 100, fin = x.p + gstAmt;
+  $('resLabel').textContent = mode === 'b' ? 'Markup on cost' : 'Selling price (excl. GST)';
+  $('resMain').textContent = mode === 'b' ? f2(x.markup) : inr(x.p, 2);
+  $('resPrice').textContent = inr(x.p, 2); $('resProfit').textContent = money(profit);
+  $('resMarkup').textContent = f2(x.markup); $('resMargin').textContent = f2(x.margin);
+  $('gstLbl').textContent = g ? 'GST @ ' + g + '%' : 'GST'; $('resGst').textContent = inr(gstAmt, 2); $('resFinal').textContent = inr(fin, 2);
+  const st = $('status');
+  let tip;
+  if (mode === 'c' && (parseFloat($('margin').value) || 0) >= 100) { st.className = 'calc-status danger'; st.textContent = 'Margin must be below 100%'; tip = 'A margin of 100% would mean the product cost nothing. Enter a target margin below 100%.'; }
+  else if (!(c > 0) || !isFinite(x.margin)) { st.className = 'calc-status warn'; st.textContent = 'Enter your cost'; tip = 'Enter your cost per unit (excluding GST you can claim back) to see the price, markup and margin.'; }
+  else if (x.margin < 0) { st.className = 'calc-status danger'; st.textContent = 'Selling below cost'; tip = 'You lose ' + inr(-profit, 2) + ' on every unit. Raise the price or cut the cost.'; }
+  else if (x.margin < 20) { st.className = 'calc-status warn'; st.textContent = 'Thin margin'; tip = 'A ' + f2(x.markup) + ' markup leaves only a ' + f2(x.margin) + ' margin. Discounts, returns, marketplace fees or ads can wipe this out quickly.'; }
+  else { st.className = 'calc-status good'; st.textContent = 'Healthy margin'; tip = 'A ' + f2(x.markup) + ' markup on cost equals a ' + f2(x.margin) + ' margin on the selling price. You keep ' + inr(profit, 2) + ' of every ' + inr(x.p, 2) + ' sale before overheads.'; }
+  if (g && isFinite(fin) && c > 0) tip += ' The customer pays ' + inr(fin, 2) + ' including ' + g + '% GST — the GST goes to the government, not into your margin.';
+  $('tip').textContent = tip;
+  window._mkText = 'Cost: ' + inr(c, 2) + '\nSelling price (excl. GST): ' + inr(x.p, 2) + '\nProfit per unit: ' + money(profit) + '\nMarkup: ' + f2(x.markup) + '\nMargin: ' + f2(x.margin) + (g ? '\nGST @ ' + g + '%: ' + inr(gstAmt, 2) + '\nFinal price incl. GST: ' + inr(fin, 2) : '');
+}
+$('mkMode').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; mode = b.dataset.mode; document.querySelectorAll('#mkMode button').forEach(y => y.classList.toggle('on', y === b)); $('gMarkup').style.display = mode === 'a' ? '' : 'none'; $('gPrice').style.display = mode === 'b' ? '' : 'none'; $('gMargin').style.display = mode === 'c' ? '' : 'none'; run(); });
+['cost', 'markup', 'price', 'margin'].forEach(id => $(id).addEventListener('input', run));
+$('gst').addEventListener('change', run);
+$('copyBtn').addEventListener('click', ev => copyText(ev.currentTarget, window._mkText || ''));
+run();
+
+</script>
+</body>
+</html>

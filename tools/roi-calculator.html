@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config', 'G-QRXY0C7RZR');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>ROI Calculator — Return on Investment, CAGR &amp; ROAS | The Solo Entrepreneur</title>
+<meta name="description" content="Free ROI calculator. Find your return on investment, annualised ROI (CAGR) and marketing ROAS in ₹, with the ROI formula, worked examples and mistakes to avoid."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/tools/roi-calculator"/>
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="The Solo Entrepreneur"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/tools/roi-calculator"/>
+<meta property="og:title" content="ROI Calculator — Return on Investment, CAGR &amp; ROAS"/>
+<meta property="og:description" content="Free ROI calculator. Find your return on investment, annualised ROI (CAGR) and marketing ROAS in ₹, with the ROI formula, worked examples and mistakes to avoid."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en_IN"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="ROI Calculator — Return on Investment, CAGR &amp; ROAS"/>
+<meta name="twitter:description" content="Free ROI calculator. Find your return on investment, annualised ROI (CAGR) and marketing ROAS in ₹, with the ROI formula, worked examples and mistakes to avoid."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<!-- JSON-LD -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ROI Calculator",
+    "url": "https://www.thesoloentrepreneur.in/tools/roi-calculator",
+    "description": "Free ROI calculator. Find your return on investment, annualised ROI (CAGR) and marketing ROAS in ₹, with the ROI formula, worked examples and mistakes to avoid.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Solo Entrepreneur",
+      "url": "https://www.thesoloentrepreneur.in"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.thesoloentrepreneur.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Free tools",
+        "item": "https://www.thesoloentrepreneur.in/tools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "ROI Calculator",
+        "item": "https://www.thesoloentrepreneur.in/tools/roi-calculator"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is the formula for ROI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ROI = (Final value − Amount invested) ÷ Amount invested × 100. If you invest ₹50,000 and get back ₹65,000, ROI = 15,000 ÷ 50,000 × 100 = 30%."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I calculate annualised ROI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Annualised ROI = (Final value ÷ Amount invested)^(1 ÷ years) − 1. For ₹1,00,000 growing to ₹2,00,000 in 5 years: 2^(0.2) − 1 ≈ 14.87% a year. It is the same calculation as CAGR."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good ROI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "It depends on risk and time. Compare the annualised ROI with a low-risk alternative such as a bank fixed deposit over the same period. For a business investment with real risk, you should expect a clearly higher return than that, and well above any interest rate you pay if the investment is funded by a loan."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between ROI and ROAS?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "ROAS divides ad revenue by ad spend — 4× means ₹4 of sales for every ₹1 of ads. ROI measures profit: it subtracts all costs, including product costs, from the return. A campaign can have a 3× ROAS and still lose money if your gross margin is below 33%."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is a good ROAS for ads in India?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "There is no universal number. Your break-even ROAS is 1 ÷ gross margin — 2.5× at a 40% margin, 5× at a 20% margin. A good ROAS is comfortably above your own break-even after allowing for returns and other costs."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can ROI be negative?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. If you get back less than you put in, ROI is negative. Investing ₹1,00,000 and recovering ₹80,000 gives an ROI of −20%. The worst possible ROI is −100%, when you lose the entire amount."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I include my time in ROI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For freelancers and solo founders, yes. Multiply the hours an investment takes by your hourly rate and add it to the amount invested. Otherwise projects that eat your time look far more profitable than they really are."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is CAGR the same as annualised ROI?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "For a single lump-sum investment, yes — both give the compounded yearly growth rate between a starting and ending value. For investments with several deposits or withdrawals (like SIPs), use XIRR instead, which accounts for the timing of each cash flow."
+        }
+      }
+    ]
+  }
+]
+</script>
+<style>
+.tx-note{font-family:var(--font);font-size:13px;color:var(--muted)}
+.tool-content code,.tool-ui code{overflow-wrap:anywhere;word-break:break-word}
+.tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.tx-stat{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}
+.tx-stat b{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:20px;color:var(--ink);display:block}
+.tx-stat span{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table{width:100%;border-collapse:collapse;margin:16px 0}
+.tx-table th,.tx-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;font-family:var(--font);font-size:15px;vertical-align:top}
+.tx-table th{background:var(--paper-2);font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table tr:nth-child(even) td{background:var(--paper-2)}
+.tx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tx-out{white-space:pre-wrap;font-family:var(--font);font-size:15px;line-height:1.55;background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:520px;overflow:auto}
+.tx-btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tx-chip{display:inline-block;margin:4px 6px 0 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);font-family:var(--font);font-size:14px;cursor:pointer}
+.tx-chip:hover{border-color:var(--accent)}
+.tx-callout{border-left:3px solid var(--accent);background:var(--paper-2);padding:12px 16px;border-radius:4px;margin:16px 0;font-family:var(--font);font-size:15px}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr 1fr}}
+
+
+.roi-mode{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.roi-mode button{padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.roi-mode button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}</style>
+</head>
+<body class="sub">
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<!-- TOOL HERO -->
+<section class="tool-hero">
+  <div class="wrap">
+    <div class="tool-hero-label">§ FREE CALCULATOR · NO SIGNUP</div>
+    <h1>ROI <em>Calculator</em></h1>
+    <p class="tool-hero-sub">Work out the return on any investment — equipment, a course, an ad campaign — as net profit, ROI % and annualised ROI. Switch to marketing mode for ROAS and profit-based ROI.</p>
+    <div class="trust-row">
+      <span class="trust-pill"><strong>Free</strong> · No signup</span>
+      <span class="trust-pill"><strong>Instant</strong> results</span>
+      <span class="trust-pill">Built for <strong>Indian founders</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- TOOL UI -->
+<div class="wrap">
+  <div class="tool-ui">
+    <div class="tool-ui-title">Calculate ROI</div>
+    <div class="roi-mode" id="roiMode">
+      <button type="button" class="on" data-mode="inv">Investment ROI</button>
+      <button type="button" data-mode="mkt">Marketing ROI &amp; ROAS</button>
+    </div>
+
+    <div id="invPanel">
+      <div class="tool-input-row">
+        <div class="tool-input-group">
+          <label for="inv">Amount invested (₹)</label>
+          <input type="number" id="inv" class="tool-input" min="0" step="any" value="100000" placeholder="e.g. 100000"/>
+        </div>
+        <div class="tool-input-group">
+          <label for="ret">Amount returned / final value (₹)</label>
+          <input type="number" id="ret" class="tool-input" min="0" step="any" value="150000" placeholder="e.g. 150000"/>
+        </div>
+      </div>
+      <div class="tool-input-group">
+        <label for="yrs">Time period in years (optional — for annualised ROI)</label>
+        <input type="number" id="yrs" class="tool-input" min="0" step="any" value="3" placeholder="e.g. 3 or 0.5"/>
+      </div>
+      <div class="calc-result-box active">
+        <div class="calc-result-label">Return on investment (ROI)</div>
+        <div class="calc-result-number" id="resRoi">—</div>
+        <div class="calc-status" id="status">—</div>
+        <div class="tx-grid">
+          <div class="tx-stat"><b id="resProfit">—</b><span>Net profit</span></div>
+          <div class="tx-stat"><b id="resAnn">—</b><span>Annualised ROI (CAGR)</span></div>
+          <div class="tx-stat"><b id="resMult">—</b><span>Money multiple</span></div>
+        </div>
+        <div class="calc-tip" id="tip" style="margin-top:16px">—</div>
+        <div class="tx-btn-row"><button type="button" class="tool-reset-btn" id="copyInv">Copy result</button></div>
+      </div>
+    </div>
+
+    <div id="mktPanel" style="display:none">
+      <div class="tool-input-row">
+        <div class="tool-input-group">
+          <label for="spend">Ad / marketing spend (₹)</label>
+          <input type="number" id="spend" class="tool-input" min="0" step="any" value="50000" placeholder="e.g. 50000"/>
+        </div>
+        <div class="tool-input-group">
+          <label for="rev">Revenue from the campaign (₹)</label>
+          <input type="number" id="rev" class="tool-input" min="0" step="any" value="200000" placeholder="e.g. 200000"/>
+        </div>
+      </div>
+      <div class="tool-input-group">
+        <label for="gm">Gross margin % (optional — profit left after product cost, before ads)</label>
+        <input type="number" id="gm" class="tool-input" min="0" max="100" step="any" value="40" placeholder="e.g. 40"/>
+      </div>
+      <div class="calc-result-box active">
+        <div class="calc-result-label">Return on ad spend (ROAS)</div>
+        <div class="calc-result-number" id="resRoas">—</div>
+        <div class="calc-status" id="mStatus">—</div>
+        <div class="tx-grid">
+          <div class="tx-stat"><b id="resGp">—</b><span>Profit after ad spend</span></div>
+          <div class="tx-stat"><b id="resProi">—</b><span>Marketing ROI (profit-based)</span></div>
+          <div class="tx-stat"><b id="resBe">—</b><span>Break-even ROAS</span></div>
+        </div>
+        <div class="calc-tip" id="mTip" style="margin-top:16px">—</div>
+        <div class="tx-btn-row"><button type="button" class="tool-reset-btn" id="copyMkt">Copy result</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- POPULAR TOOLS -->
+  <div class="popular-tools">
+    <a href="profit-margin-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">📊</div>
+      <div class="ptc-name">Profit Margin Calculator</div>
+      <div class="ptc-desc">Gross and net margin in ₹</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="break-even-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">⚖️</div>
+      <div class="ptc-name">Break-Even Calculator</div>
+      <div class="ptc-desc">How many units before you&#39;re profitable</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="markup-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">🏷️</div>
+      <div class="ptc-name">Markup Calculator</div>
+      <div class="ptc-desc">Selling price, markup and margin</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="business-loan-emi-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">🏦</div>
+      <div class="ptc-name">Business Loan EMI Calculator</div>
+      <div class="ptc-desc">EMI, interest and full repayment table</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="tool-content">
+
+    <h2>What Is ROI (Return on Investment)?</h2>
+    <p>ROI tells you how much you gained or lost on an investment compared with what you put in, as a percentage. It is the simplest way to compare very different uses of money: a ₹1.5 lakh laptop, a ₹40,000 course, a ₹50,000 Meta ads campaign or ₹1 lakh in mutual funds. If ₹1 put in brings back ₹1.30, the ROI is 30%.</p>
+    <p>This return on investment calculator gives you three numbers: <strong>net profit</strong> in rupees, <strong>ROI %</strong>, and — if you add the time period — <strong>annualised ROI</strong>, so a two-month win and a five-year win can be compared fairly. The second tab is a <strong>marketing ROI calculator</strong> that shows ROAS and, more importantly, whether your ads made a profit after product costs.</p>
+
+    <h2>How to Use the ROI Calculator</h2>
+    <ol>
+      <li>Enter the <strong>amount invested</strong> — everything you put in, including fees, taxes and set-up costs.</li>
+      <li>Enter the <strong>amount returned</strong> — the final value of the investment, or the total extra profit it generated.</li>
+      <li>Add the <strong>time period in years</strong> (use 0.5 for six months) to get the annualised ROI.</li>
+      <li>For ad campaigns, switch to <strong>Marketing ROI &amp; ROAS</strong> and enter ad spend, revenue and your gross margin.</li>
+    </ol>
+
+    <h2>ROI Formula</h2>
+    <p><strong>ROI = (Final value − Amount invested) ÷ Amount invested × 100</strong></p>
+    <p>Net profit is simply the final value minus the amount invested. ROI expresses that profit as a percentage of the investment.</p>
+
+    <h3>Annualised ROI (CAGR) formula</h3>
+    <p><strong>Annualised ROI = (Final value ÷ Amount invested)<sup>1 ÷ years</sup> − 1</strong></p>
+    <p>This is the same as CAGR (compound annual growth rate): the steady yearly return that would turn your starting amount into the final amount. For example, ₹1,00,000 that grows to ₹2,00,000 in 5 years has a total ROI of 100%, but an annualised ROI of about <strong>14.87%</strong> a year — not 20%, because returns compound.</p>
+
+    <h3>Marketing ROI and ROAS formulas</h3>
+    <ul>
+      <li><strong>ROAS = Revenue from ads ÷ Ad spend</strong> (written as 4× or 4:1)</li>
+      <li><strong>Gross profit from the campaign = Revenue × Gross margin %</strong></li>
+      <li><strong>Profit-based marketing ROI = (Gross profit − Ad spend) ÷ Ad spend × 100</strong></li>
+      <li><strong>Break-even ROAS = 1 ÷ Gross margin</strong> — at a 40% margin you need 2.5× just to cover the ads.</li>
+    </ul>
+
+    <h2>Worked Examples in ₹</h2>
+    <h3>1. A Meta ads campaign for a D2C brand</h3>
+    <p>A Jaipur home-décor brand spends ₹50,000 on Instagram ads and gets ₹2,00,000 in sales. ROAS = 2,00,000 ÷ 50,000 = <strong>4×</strong>. That looks excellent — but the brand’s gross margin (after product cost, packaging and shipping) is 40%, so the sales brought in ₹80,000 of gross profit. After paying for the ads, ₹30,000 is left. Profit-based ROI = 30,000 ÷ 50,000 = <strong>60%</strong>. Had the margin been 20%, the same 4× ROAS would have meant a ₹10,000 loss.</p>
+
+    <h3>2. A freelancer’s laptop and software</h3>
+    <p>A Bengaluru video editor spends ₹1,50,000 on a new laptop and ₹30,000 a year on editing software. Over two years the total investment is ₹2,10,000. Faster renders let them take on two extra projects a month at ₹8,000 each — ₹3,84,000 extra over two years. ROI = (3,84,000 − 2,10,000) ÷ 2,10,000 = <strong>82.9%</strong>. Annualised over two years: (3,84,000 ÷ 2,10,000)<sup>½</sup> − 1 ≈ <strong>35.2% a year</strong>.</p>
+
+    <h3>3. An online course</h3>
+    <p>You pay ₹40,000 for a performance-marketing course and spend 60 hours on it. Soon after finishing, you use the skill to land a retainer worth ₹15,000 a month. Over the next 12 months that is ₹1,80,000 of extra income. Even after valuing your 60 hours at ₹500 an hour (₹30,000), ROI = (1,80,000 − 70,000) ÷ 70,000 ≈ <strong>157%</strong>.</p>
+
+    <h2>ROI vs ROAS vs CAGR</h2>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th>Metric</th><th>Formula</th><th>Best for</th><th>Watch out</th></tr></thead>
+      <tbody>
+        <tr><td>ROI</td><td>(Gain − Cost) ÷ Cost</td><td>Any one-off investment or project</td><td>Ignores how long it took</td></tr>
+        <tr><td>Annualised ROI / CAGR</td><td>(Final ÷ Start)<sup>1/years</sup> − 1</td><td>Comparing investments of different lengths</td><td>Assumes smooth compounding; hides ups and downs</td></tr>
+        <tr><td>ROAS</td><td>Ad revenue ÷ Ad spend</td><td>Comparing ad campaigns, platforms and creatives</td><td>Revenue, not profit — a high ROAS can still lose money</td></tr>
+        <tr><td>Profit-based marketing ROI</td><td>(Gross profit − Ad spend) ÷ Ad spend</td><td>Deciding whether to scale a campaign</td><td>Needs an honest gross margin figure</td></tr>
+      </tbody>
+    </table></div>
+
+    <h2>Common ROI Mistakes</h2>
+    <ol>
+      <li><strong>Ignoring time.</strong> A 50% return over six months and a 50% return over six years are completely different results. Always add the period and look at annualised ROI.</li>
+      <li><strong>Ignoring your own time.</strong> For freelancers and solo founders, hours are the scarcest resource. Put a rupee value on the hours an investment takes — use the <a href="freelancer-rate-calculator.html">freelancer rate calculator</a> to find your hourly rate.</li>
+      <li><strong>Using revenue instead of profit.</strong> “We spent ₹1 lakh on ads and made ₹3 lakh” says nothing about profit. Subtract product costs, shipping, payment-gateway charges and GST you pass on to the government. Check your real margins with the <a href="profit-margin-calculator.html">profit margin calculator</a>.</li>
+      <li><strong>Leaving out hidden costs.</strong> Set-up fees, subscriptions, agency fees, returns and refunds all belong in the amount invested.</li>
+      <li><strong>Attributing everything to one channel.</strong> Customers often see an ad, search on Google, and buy days later. Platform dashboards can count the same sale twice.</li>
+      <li><strong>Not comparing with the safe option.</strong> A positive ROI is not automatically good — compare the annualised figure with what a low-risk option such as a bank fixed deposit would have paid over the same period.</li>
+    </ol>
+
+    <h2>Plan Before You Invest</h2>
+    <p>ROI looks backwards. Before you spend, work out how many sales you need to recover the cost with the <a href="break-even-calculator.html">break-even calculator</a>, check that your pricing leaves room for marketing with the <a href="markup-calculator.html">markup calculator</a>, and if you are borrowing to invest, compare the expected return with the loan cost using the <a href="business-loan-emi-calculator.html">business loan EMI calculator</a>. An investment financed at 18% interest needs an annualised ROI well above 18% to be worth it.</p>
+
+
+    <h2>Related Blog Posts</h2>
+    <div class="related-posts">
+      <a href="../blog/ai-ads-agency-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Agency</div>
+        <div class="rpc-title">Start an AI Ads Agency in India With Zero Investment</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/which-ai-coding-tool-to-buy-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">AI Tools</div>
+        <div class="rpc-title">Which AI Coding Tool Should You Buy in India? (2026 Prices)</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/online-course-business-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Revenue Models</div>
+        <div class="rpc-title">How to Build an Online Course Business in India — Full Guide</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">What is the formula for ROI?</div>
+        <div class="faq-a">ROI = (Final value − Amount invested) ÷ Amount invested × 100. If you invest ₹50,000 and get back ₹65,000, ROI = 15,000 ÷ 50,000 × 100 = 30%.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I calculate annualised ROI?</div>
+        <div class="faq-a">Annualised ROI = (Final value ÷ Amount invested)^(1 ÷ years) − 1. For ₹1,00,000 growing to ₹2,00,000 in 5 years: 2^(0.2) − 1 ≈ 14.87% a year. It is the same calculation as CAGR.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is a good ROI?</div>
+        <div class="faq-a">It depends on risk and time. Compare the annualised ROI with a low-risk alternative such as a bank fixed deposit over the same period. For a business investment with real risk, you should expect a clearly higher return than that, and well above any interest rate you pay if the investment is funded by a loan.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is the difference between ROI and ROAS?</div>
+        <div class="faq-a">ROAS divides ad revenue by ad spend — 4× means ₹4 of sales for every ₹1 of ads. ROI measures profit: it subtracts all costs, including product costs, from the return. A campaign can have a 3× ROAS and still lose money if your gross margin is below 33%.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is a good ROAS for ads in India?</div>
+        <div class="faq-a">There is no universal number. Your break-even ROAS is 1 ÷ gross margin — 2.5× at a 40% margin, 5× at a 20% margin. A good ROAS is comfortably above your own break-even after allowing for returns and other costs.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can ROI be negative?</div>
+        <div class="faq-a">Yes. If you get back less than you put in, ROI is negative. Investing ₹1,00,000 and recovering ₹80,000 gives an ROI of −20%. The worst possible ROI is −100%, when you lose the entire amount.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Should I include my time in ROI?</div>
+        <div class="faq-a">For freelancers and solo founders, yes. Multiply the hours an investment takes by your hourly rate and add it to the amount invested. Otherwise projects that eat your time look far more profitable than they really are.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is CAGR the same as annualised ROI?</div>
+        <div class="faq-a">For a single lump-sum investment, yes — both give the compounded yearly growth rate between a starting and ending value. For investments with several deposits or withdrawals (like SIPs), use XIRR instead, which accounts for the timing of each cash flow.</div>
+      </div>
+    </div>
+
+    <p class="tx-note" style="margin-top:28px">Last updated: December 2026</p>
+  </div><!-- end tool-content -->
+</div><!-- end wrap -->
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="../site.js"></script>
+<script>
+
+function copyText(btn, text) {
+  const done = () => { const o = btn.dataset.label || btn.textContent; btn.dataset.label = o; btn.textContent = 'Copied!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = o; btn.classList.remove('copied'); }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => { fallbackCopyText(text); done(); });
+  else { fallbackCopyText(text); done(); }
+}
+function fallbackCopyText(text) { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); }
+function inr(n, d = 0) { if (!isFinite(n)) return '—'; return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+(function () {
+  if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); return; }
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+})();
+
+
+
+const $ = id => document.getElementById(id);
+const money = n => isFinite(n) && n < 0 ? '−' + inr(-n, 0) : inr(n, 0);
+const pct = (x, d) => isFinite(x) ? (x * 100).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }) + '%' : '—';
+function roi(inv, fin) { return inv > 0 ? (fin - inv) / inv : NaN; }
+function cagr(inv, fin, yrs) { if (!(inv > 0) || !(yrs > 0)) return NaN; if (fin <= 0) return -1; return Math.pow(fin / inv, 1 / yrs) - 1; }
+function setStatus(el, cls, txt) { el.className = 'calc-status ' + cls; el.textContent = txt; }
+function runInv() {
+  const inv = Math.max(0, parseFloat($('inv').value) || 0), fin = Math.max(0, parseFloat($('ret').value) || 0), yrs = Math.max(0, parseFloat($('yrs').value) || 0);
+  const r = roi(inv, fin), a = cagr(inv, fin, yrs), profit = fin - inv;
+  $('resRoi').textContent = pct(r, 2);
+  $('resProfit').textContent = money(profit);
+  $('resAnn').textContent = yrs > 0 ? pct(a, 2) + ' / yr' : 'Add years';
+  $('resMult').textContent = inv > 0 ? (fin / inv).toFixed(2) + '×' : '—';
+  let tip;
+  if (!(inv > 0)) { setStatus($('status'), 'warn', 'Enter an amount invested'); tip = 'Enter how much you put in and what you got back.'; }
+  else if (r < 0) { setStatus($('status'), 'danger', 'Loss'); tip = 'You lost ' + inr(-profit, 0) + ' (' + pct(-r, 1) + ' of what you put in). Check whether the investment still has value you have not counted, such as equipment you can resell.'; }
+  else if (!(yrs > 0)) { setStatus($('status'), 'warn', 'Add a time period to judge'); tip = 'A ' + pct(r, 1) + ' return is great over one year and weak over ten. Add the time period to see the annualised ROI.'; }
+  else if (a < 0.08) { setStatus($('status'), 'warn', 'Positive, but low per year'); tip = 'You earned ' + pct(a, 2) + ' a year. Compare that with a low-risk option, such as your bank’s current fixed-deposit rate, before repeating this investment.'; }
+  else { setStatus($('status'), 'good', 'Healthy return'); tip = 'Your money grew ' + (fin / inv).toFixed(2) + '× over ' + yrs + ' year(s), or ' + pct(a, 2) + ' a year compounded. Make sure you counted every cost, including your own time.'; }
+  $('tip').textContent = tip;
+  window._invText = 'Invested: ' + inr(inv, 0) + '\nReturned: ' + inr(fin, 0) + '\nNet profit: ' + money(profit) + '\nROI: ' + pct(r, 2) + (yrs > 0 ? '\nAnnualised ROI over ' + yrs + ' yr: ' + pct(a, 2) : '');
+}
+function runMkt() {
+  const sp = Math.max(0, parseFloat($('spend').value) || 0), rv = Math.max(0, parseFloat($('rev').value) || 0);
+  const gmRaw = $('gm').value.trim(), gm = gmRaw === '' ? NaN : Math.min(100, Math.max(0, parseFloat(gmRaw))) / 100;
+  const roas = sp > 0 ? rv / sp : NaN;
+  $('resRoas').textContent = isFinite(roas) ? roas.toFixed(2) + '×' : '—';
+  let tip;
+  if (isFinite(gm) && gm > 0) {
+    const gp = rv * gm - sp, proi = sp > 0 ? gp / sp : NaN, be = 1 / gm;
+    $('resGp').textContent = money(gp); $('resProi').textContent = pct(proi, 1); $('resBe').textContent = be.toFixed(2) + '×';
+    if (!(sp > 0)) { setStatus($('mStatus'), 'warn', 'Enter ad spend'); tip = 'Enter what you spent on ads and the revenue it brought in.'; }
+    else if (gp < 0) { setStatus($('mStatus'), 'danger', 'Losing money'); tip = 'At a ' + pct(gm, 0) + ' gross margin you need a ROAS of at least ' + be.toFixed(2) + '× just to cover the ad spend. This campaign lost ' + inr(-gp, 0) + '.'; }
+    else if (proi < 0.2) { setStatus($('mStatus'), 'warn', 'Barely profitable'); tip = 'The campaign is above break-even (' + be.toFixed(2) + '×) but leaves only ' + inr(gp, 0) + ' after product costs and ads. Small changes in ad costs could tip it into a loss.'; }
+    else { setStatus($('mStatus'), 'good', 'Profitable campaign'); tip = 'After product costs and ad spend you kept ' + inr(gp, 0) + ' — every ₹1 of ads returned ₹' + (1 + proi).toFixed(2) + ' of gross profit back. Revenue-based ROI would show ' + pct(roi(sp, rv), 0) + ', which overstates it.'; }
+  } else {
+    $('resGp').textContent = 'Add margin'; $('resProi').textContent = 'Add margin'; $('resBe').textContent = '—';
+    setStatus($('mStatus'), 'warn', 'Add gross margin for profit view');
+    tip = 'ROAS shows revenue per ₹1 of ads, not profit. Add your gross margin % to see if the campaign actually made money.';
+  }
+  $('mTip').textContent = tip;
+  window._mktText = 'Ad spend: ' + inr(sp, 0) + '\nRevenue: ' + inr(rv, 0) + '\nROAS: ' + (isFinite(roas) ? roas.toFixed(2) + 'x' : '—') + (isFinite(gm) && gm > 0 ? '\nGross margin: ' + pct(gm, 0) + '\nProfit after ads: ' + money(rv * gm - sp) + '\nProfit-based ROI: ' + pct(sp > 0 ? (rv * gm - sp) / sp : NaN, 1) + '\nBreak-even ROAS: ' + (1 / gm).toFixed(2) + 'x' : '');
+}
+$('roiMode').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; document.querySelectorAll('#roiMode button').forEach(x => x.classList.toggle('on', x === b)); const m = b.dataset.mode === 'mkt'; $('invPanel').style.display = m ? 'none' : ''; $('mktPanel').style.display = m ? '' : 'none'; });
+['inv', 'ret', 'yrs'].forEach(id => $(id).addEventListener('input', runInv));
+['spend', 'rev', 'gm'].forEach(id => $(id).addEventListener('input', runMkt));
+$('copyInv').addEventListener('click', ev => copyText(ev.currentTarget, window._invText || ''));
+$('copyMkt').addEventListener('click', ev => copyText(ev.currentTarget, window._mktText || ''));
+runInv(); runMkt();
+
+</script>
+</body>
+</html>

@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config', 'G-QRXY0C7RZR');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>GST Calculator India — Add or Remove GST Online (2026) | The Solo Entrepreneur</title>
+<meta name="description" content="Free GST calculator for India. Add or remove GST at 5%, 18%, 40% or any rate and see the CGST, SGST and IGST split instantly. Updated for GST 2.0 slabs."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/tools/gst-calculator"/>
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="The Solo Entrepreneur"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/tools/gst-calculator"/>
+<meta property="og:title" content="GST Calculator India — Add or Remove GST Online (2026)"/>
+<meta property="og:description" content="Free GST calculator for India. Add or remove GST at 5%, 18%, 40% or any rate and see the CGST, SGST and IGST split instantly. Updated for GST 2.0 slabs."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en_IN"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="GST Calculator India — Add or Remove GST Online (2026)"/>
+<meta name="twitter:description" content="Free GST calculator for India. Add or remove GST at 5%, 18%, 40% or any rate and see the CGST, SGST and IGST split instantly. Updated for GST 2.0 slabs."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<!-- JSON-LD -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "GST Calculator India",
+    "url": "https://www.thesoloentrepreneur.in/tools/gst-calculator",
+    "description": "Free GST calculator for India. Add or remove GST at 5%, 18%, 40% or any rate and see the CGST, SGST and IGST split instantly. Updated for GST 2.0 slabs.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Solo Entrepreneur",
+      "url": "https://www.thesoloentrepreneur.in"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.thesoloentrepreneur.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Free tools",
+        "item": "https://www.thesoloentrepreneur.in/tools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "GST Calculator",
+        "item": "https://www.thesoloentrepreneur.in/tools/gst-calculator"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How do I calculate 18% GST on an amount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Multiply the amount by 0.18 to get the GST, then add it to the amount. For ₹5,000: GST = ₹900 and the total = ₹5,900. For an intra-state sale this is split into ₹450 CGST and ₹450 SGST; for an inter-state sale it is ₹900 IGST."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do I remove GST from a total amount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Divide the GST-inclusive total by (1 + rate/100). For ₹5,900 at 18%: 5,900 ÷ 1.18 = ₹5,000 before GST, so the GST inside is ₹900. Use the “Remove GST” mode of the calculator to do this instantly."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is the difference between CGST, SGST and IGST?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "They are the same tax split differently. For sales within one state, GST is divided equally between the Centre (CGST) and the state (SGST). For sales to another state, the whole amount is collected as IGST by the Centre and later shared with the destination state."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What are the GST slabs after GST 2.0?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Since 22 September 2025 the main slabs are 5% and 18%, with a 40% rate for luxury and sin goods. Nil, 0.25% and 3% rates continue for specific items, and 12% and 28% remain only for a limited set of goods. Always verify the rate for your HSN/SAC code."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What GST rate applies to freelancers and digital services?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Most professional and digital services — design, development, marketing, consulting, video editing, SaaS subscriptions — are taxed at 18%. Exports of services to clients abroad can be zero-rated under an LUT."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do I need GST registration as a freelancer?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "You need to register once your annual turnover crosses ₹20 lakh (₹10 lakh in a few special category states). Below that, registration is optional — but if you are not registered you cannot charge GST on your invoices."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is GST calculated before or after discount?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "GST is charged on the transaction value after any discount shown on the invoice. If you give ₹1,000 off a ₹10,000 service, GST at 18% is charged on ₹9,000 — that is ₹1,620."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I use this GST calculator for reverse charge?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The tax maths is the same; under reverse charge the buyer pays the GST to the government instead of the seller. Calculate the GST here, then record it as payable under RCM in your return."
+        }
+      }
+    ]
+  }
+]
+</script>
+<style>
+.tx-note{font-family:var(--font);font-size:13px;color:var(--muted)}
+.tool-content code,.tool-ui code{overflow-wrap:anywhere;word-break:break-word}
+.tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.tx-stat{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}
+.tx-stat b{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:20px;color:var(--ink);display:block}
+.tx-stat span{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table{width:100%;border-collapse:collapse;margin:16px 0}
+.tx-table th,.tx-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;font-family:var(--font);font-size:15px;vertical-align:top}
+.tx-table th{background:var(--paper-2);font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table tr:nth-child(even) td{background:var(--paper-2)}
+.tx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tx-out{white-space:pre-wrap;font-family:var(--font);font-size:15px;line-height:1.55;background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:520px;overflow:auto}
+.tx-btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tx-chip{display:inline-block;margin:4px 6px 0 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);font-family:var(--font);font-size:14px;cursor:pointer}
+.tx-chip:hover{border-color:var(--accent)}
+.tx-callout{border-left:3px solid var(--accent);background:var(--paper-2);padding:12px 16px;border-radius:4px;margin:16px 0;font-family:var(--font);font-size:15px}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr 1fr}}
+
+
+.gst-mode{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.gst-mode button{padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font:inherit;font-size:15px;cursor:pointer;color:var(--ink)}
+.gst-mode button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.gst-rates{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.gst-rates button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--paper);font:inherit;font-size:14px;cursor:pointer;color:var(--ink)}
+.gst-rates button.on{border-color:var(--accent);background:var(--paper-2);font-weight:600}</style>
+</head>
+<body class="sub">
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<!-- TOOL HERO -->
+<section class="tool-hero">
+  <div class="wrap">
+    <div class="tool-hero-label">§ FREE CALCULATOR · NO SIGNUP</div>
+    <h1>GST <em>Calculator</em> India</h1>
+    <p class="tool-hero-sub">Add GST to a price or take GST out of a GST-inclusive amount. Get the CGST, SGST and IGST split in one click — updated for the GST 2.0 rate slabs.</p>
+    <div class="trust-row">
+      <span class="trust-pill"><strong>Free</strong> · No signup</span>
+      <span class="trust-pill"><strong>Instant</strong> results</span>
+      <span class="trust-pill">Built for <strong>Indian founders</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- TOOL UI -->
+<div class="wrap">
+  <div class="tool-ui">
+    <div class="tool-ui-title">Calculate GST</div>
+    <div class="gst-mode" id="gstMode">
+      <button type="button" class="on" data-mode="add">Add GST (price excludes GST)</button>
+      <button type="button" data-mode="remove">Remove GST (price includes GST)</button>
+    </div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="amount" id="amountLabel">Amount before GST (₹)</label>
+        <input type="number" id="amount" class="tool-input" placeholder="e.g. 10000" min="0" step="any" value="10000"/>
+      </div>
+      <div class="tool-input-group">
+        <label for="supply">Type of supply</label>
+        <select id="supply" class="tool-input">
+          <option value="intra">Within the same state (CGST + SGST)</option>
+          <option value="inter">To another state (IGST)</option>
+        </select>
+      </div>
+    </div>
+    <div class="tool-input-group">
+      <label>GST rate</label>
+      <div class="gst-rates" id="gstRates">
+        <button type="button" data-r="0.25">0.25%</button><button type="button" data-r="3">3%</button><button type="button" data-r="5">5%</button><button type="button" data-r="12">12%</button><button type="button" class="on" data-r="18">18%</button><button type="button" data-r="28">28%</button><button type="button" data-r="40">40%</button>
+        <input type="number" id="customRate" class="tool-input" style="max-width:120px" placeholder="Custom %" min="0" step="any"/>
+      </div>
+    </div>
+
+    <div class="calc-result-box active" id="result-box">
+      <div class="calc-result-label" id="resLabel">Total amount (incl. GST)</div>
+      <div class="calc-result-number" id="resMain">—</div>
+      <div class="tx-grid">
+        <div class="tx-stat"><b id="resBase">—</b><span>Taxable value</span></div>
+        <div class="tx-stat"><b id="resGst">—</b><span>Total GST</span></div>
+        <div class="tx-stat"><b id="resTotal">—</b><span>Total incl. GST</span></div>
+      </div>
+      <div class="tx-grid" id="splitIntra">
+        <div class="tx-stat"><b id="resCgst">—</b><span id="cgstLbl">CGST</span></div>
+        <div class="tx-stat"><b id="resSgst">—</b><span id="sgstLbl">SGST / UTGST</span></div>
+        <div class="tx-stat"><b id="resRate">—</b><span>GST rate</span></div>
+      </div>
+      <div class="tx-grid" id="splitInter" style="display:none">
+        <div class="tx-stat"><b id="resIgst">—</b><span id="igstLbl">IGST</span></div>
+        <div class="tx-stat"><b id="resRate2">—</b><span>GST rate</span></div>
+        <div class="tx-stat"><b>Inter-state</b><span>Supply type</span></div>
+      </div>
+      <div class="tx-btn-row"><button type="button" class="tool-reset-btn" id="copyBtn">Copy breakdown</button></div>
+    </div>
+
+    <div class="tx-scroll" style="margin-top:18px">
+      <table class="tx-table" id="allRates"><thead><tr><th>GST rate</th><th>Taxable value</th><th>GST amount</th><th>Total</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+
+  <!-- POPULAR TOOLS -->
+  <div class="popular-tools">
+    <a href="invoice-generator.html" class="popular-tool-card">
+      <div class="ptc-icon">🧾</div>
+      <div class="ptc-name">GST Invoice Generator</div>
+      <div class="ptc-desc">Make a GST invoice PDF in a minute</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="profit-margin-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">📊</div>
+      <div class="ptc-name">Profit Margin Calculator</div>
+      <div class="ptc-desc">Gross and net margin in ₹</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="quotation-format.html" class="popular-tool-card">
+      <div class="ptc-icon">📝</div>
+      <div class="ptc-name">Quotation Maker</div>
+      <div class="ptc-desc">A price quotation PDF with GST and terms</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="freelancer-rate-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">💰</div>
+      <div class="ptc-name">Freelancer Rate Calculator</div>
+      <div class="ptc-desc">Know exactly what to charge per hour</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="tool-content">
+
+    <h2>How to Calculate GST in India</h2>
+    <p>GST (Goods and Services Tax) is charged on top of the price of most goods and services sold in India. As a seller, you collect it from your customer and pay it to the government, after claiming credit for the GST you paid on your own business purchases. The maths behind it is simple once you know which way you are going: are you adding GST to a price, or pulling GST out of a price that already includes it?</p>
+
+    <h3>Formula to add GST (price excludes GST)</h3>
+    <p><strong>GST amount = Original price × GST rate ÷ 100</strong><br/><strong>Final price = Original price + GST amount</strong></p>
+    <p>Example: you charge a client ₹10,000 for a logo design and the service attracts 18% GST. GST = 10,000 × 18 ÷ 100 = ₹1,800, so the invoice total is ₹11,800.</p>
+
+    <h3>Formula to remove GST (reverse GST calculation)</h3>
+    <p><strong>Price before GST = GST-inclusive price ÷ (1 + GST rate ÷ 100)</strong><br/><strong>GST amount = GST-inclusive price − Price before GST</strong></p>
+    <p>Example: a customer paid you ₹11,800 including 18% GST. Price before GST = 11,800 ÷ 1.18 = ₹10,000, and GST = ₹1,800. A very common mistake is to take 18% of ₹11,800 (₹2,124) — that overstates the tax. Always divide by 1.18, never multiply by 0.18, when the amount already includes GST.</p>
+
+    <h2>CGST, SGST and IGST — Which One Applies?</h2>
+    <p>The total GST rate stays the same; what changes is how it is split between the Centre and the states, which depends on where the buyer is.</p>
+    <ul>
+      <li><strong>Intra-state supply</strong> (seller and buyer — the place of supply — are in the same state): GST is split equally into CGST and SGST. At 18%, that is 9% CGST + 9% SGST. In union territories without a legislature, UTGST replaces SGST.</li>
+      <li><strong>Inter-state supply</strong> (buyer in a different state, or exports): the full rate is charged as IGST. At 18%, that is 18% IGST.</li>
+    </ul>
+    <p>Your invoice must show the split correctly. If you charge CGST + SGST on what was actually an inter-state sale, your client may not get input tax credit and you may have to pay IGST again and claim a refund of the wrong tax — so get the place of supply right before you raise the invoice. Our <a href="invoice-generator.html">free GST invoice generator</a> picks the right split automatically from the two states.</p>
+
+    <h2>GST Rates in India After GST 2.0</h2>
+    <p>From 22 September 2025, the GST Council rationalised most goods and services into two main slabs — 5% and 18% — plus a 40% rate for luxury and "sin" goods. Most items that were at 12% moved to 5%, and most items that were at 28% moved to 18%. The 12% and 28% rates still exist for a limited set of items, so the calculator keeps them. Always confirm the rate for your specific HSN or SAC code in the latest CBIC rate notifications before invoicing.</p>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th>Rate</th><th>Typical examples</th></tr></thead>
+      <tbody>
+        <tr><td>0% (nil / exempt)</td><td>Fresh fruits and vegetables, milk, curd, educational services, most healthcare services</td></tr>
+        <tr><td>0.25% and 3%</td><td>Rough diamonds (0.25%); gold, silver and jewellery (3%)</td></tr>
+        <tr><td>5%</td><td>Packaged food staples, many daily-use items, restaurant services (without input tax credit), economy hotel rooms</td></tr>
+        <tr><td>18%</td><td>Most professional and digital services — IT, consulting, marketing, design, software, coaching for non-exempt courses; most manufactured goods</td></tr>
+        <tr><td>40%</td><td>Luxury and sin goods such as aerated sugary drinks, high-end cars and similar items notified at this rate</td></tr>
+        <tr><td>12% / 28%</td><td>A limited set of items still notified at these legacy rates</td></tr>
+      </tbody>
+    </table></div>
+    <p>For freelancers, agencies, creators and SaaS founders the answer is almost always <strong>18%</strong>: services like web development, video editing, social media management, consulting and software subscriptions fall in that slab.</p>
+
+    <div class="benefit-grid">
+      <div class="benefit-card reveal"><div class="bc-icon">⚡</div><h4>Both directions</h4><p>Add GST to a quote, or reverse-calculate GST from a price that already includes it.</p></div>
+      <div class="benefit-card reveal"><div class="bc-icon">🏛️</div><h4>CGST, SGST, IGST</h4><p>See exactly how the tax splits for same-state and inter-state supplies.</p></div>
+      <div class="benefit-card reveal"><div class="bc-icon">📋</div><h4>Every rate at once</h4><p>The table compares 0.25% to 40% for your amount, so you can check quotes quickly.</p></div>
+      <div class="benefit-card reveal"><div class="bc-icon">🔒</div><h4>Private</h4><p>Runs in your browser. Nothing you type is stored or sent anywhere.</p></div>
+    </div>
+
+    <h2>Do You Even Need to Charge GST?</h2>
+    <p>Not every solo business has to register. You must register for GST (and then charge it) when your aggregate turnover in a financial year crosses:</p>
+    <ul>
+      <li><strong>₹20 lakh</strong> for service providers (₹10 lakh in the special category states of Manipur, Mizoram, Nagaland and Tripura).</li>
+      <li><strong>₹40 lakh</strong> for businesses supplying only goods in most states (₹20 lakh or ₹10 lakh in some states).</li>
+    </ul>
+    <p>Some businesses must register regardless of turnover — for example, anyone making inter-state taxable supplies of goods, sellers on e-commerce marketplaces in most cases, and people liable under reverse charge. Freelancers who export services (clients abroad, paid in foreign currency) can supply without paying IGST under a Letter of Undertaking (LUT), but still need to register once they cross the threshold.</p>
+    <p>If you are below the threshold and not registered, you cannot charge GST at all — issue a plain invoice without any tax line. The invoice and quotation makers on this site have a "not GST-registered" switch for exactly this case.</p>
+
+    <h2>Common GST Calculation Mistakes</h2>
+    <ol>
+      <li><strong>Taking 18% of a GST-inclusive amount.</strong> To find the GST inside ₹1,180, divide by 1.18 (= ₹1,000 base, ₹180 GST). Multiplying ₹1,180 by 18% gives ₹212 — wrong.</li>
+      <li><strong>Treating GST as revenue.</strong> The GST you collect belongs to the government. Your real revenue is the taxable value. Use the <a href="profit-margin-calculator.html">profit margin calculator</a> on ex-GST numbers.</li>
+      <li><strong>Wrong split for out-of-state clients.</strong> A client in another state means IGST, not CGST + SGST.</li>
+      <li><strong>Rounding each line separately.</strong> Calculate tax on the taxable value and round the final invoice total; small line-by-line rounding errors add up on long invoices.</li>
+      <li><strong>Using an old rate after a rate change.</strong> After GST 2.0, many 12% and 28% items moved slabs. Check your HSN/SAC code against the current rate schedule.</li>
+    </ol>
+
+    <h2>Price Your Services Including GST</h2>
+    <p>If you quote B2B clients, quote ex-GST and add GST on the invoice — registered businesses claim it back as input tax credit, so for them the GST is not a real cost. If you sell to consumers (courses, digital products, D2C), price GST-inclusive so the customer sees one clean number, and use the "Remove GST" mode to see what you actually keep. Need to put it in writing? Create a <a href="quotation-format.html">quotation</a> first, then convert it into a <a href="invoice-generator.html">GST invoice</a> when the client says yes.</p>
+
+
+    <h2>Related Blog Posts</h2>
+    <div class="related-posts">
+      <a href="../blog/digital-marketing-agency-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Agency</div>
+        <div class="rpc-title">Start a Digital Marketing Agency in India with ₹15K</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/government-schemes-consulting-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Business Ideas</div>
+        <div class="rpc-title">Govt Schemes Consulting Business India — ₹53L Year 3 Revenue Plan</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/online-course-business-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Revenue Models</div>
+        <div class="rpc-title">How to Build an Online Course Business in India — Full Guide</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">How do I calculate 18% GST on an amount?</div>
+        <div class="faq-a">Multiply the amount by 0.18 to get the GST, then add it to the amount. For ₹5,000: GST = ₹900 and the total = ₹5,900. For an intra-state sale this is split into ₹450 CGST and ₹450 SGST; for an inter-state sale it is ₹900 IGST.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">How do I remove GST from a total amount?</div>
+        <div class="faq-a">Divide the GST-inclusive total by (1 + rate/100). For ₹5,900 at 18%: 5,900 ÷ 1.18 = ₹5,000 before GST, so the GST inside is ₹900. Use the “Remove GST” mode of the calculator to do this instantly.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What is the difference between CGST, SGST and IGST?</div>
+        <div class="faq-a">They are the same tax split differently. For sales within one state, GST is divided equally between the Centre (CGST) and the state (SGST). For sales to another state, the whole amount is collected as IGST by the Centre and later shared with the destination state.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What are the GST slabs after GST 2.0?</div>
+        <div class="faq-a">Since 22 September 2025 the main slabs are 5% and 18%, with a 40% rate for luxury and sin goods. Nil, 0.25% and 3% rates continue for specific items, and 12% and 28% remain only for a limited set of goods. Always verify the rate for your HSN/SAC code.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">What GST rate applies to freelancers and digital services?</div>
+        <div class="faq-a">Most professional and digital services — design, development, marketing, consulting, video editing, SaaS subscriptions — are taxed at 18%. Exports of services to clients abroad can be zero-rated under an LUT.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Do I need GST registration as a freelancer?</div>
+        <div class="faq-a">You need to register once your annual turnover crosses ₹20 lakh (₹10 lakh in a few special category states). Below that, registration is optional — but if you are not registered you cannot charge GST on your invoices.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is GST calculated before or after discount?</div>
+        <div class="faq-a">GST is charged on the transaction value after any discount shown on the invoice. If you give ₹1,000 off a ₹10,000 service, GST at 18% is charged on ₹9,000 — that is ₹1,620.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I use this GST calculator for reverse charge?</div>
+        <div class="faq-a">Yes. The tax maths is the same; under reverse charge the buyer pays the GST to the government instead of the seller. Calculate the GST here, then record it as payable under RCM in your return.</div>
+      </div>
+    </div>
+
+    <p class="tx-note" style="margin-top:28px">Last updated: December 2026</p>
+  </div><!-- end tool-content -->
+</div><!-- end wrap -->
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="../site.js"></script>
+<script>
+
+function copyText(btn, text) {
+  const done = () => { const o = btn.dataset.label || btn.textContent; btn.dataset.label = o; btn.textContent = 'Copied!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = o; btn.classList.remove('copied'); }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => { fallbackCopyText(text); done(); });
+  else { fallbackCopyText(text); done(); }
+}
+function fallbackCopyText(text) { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); }
+function inr(n, d = 0) { if (!isFinite(n)) return '—'; return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+(function () {
+  if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); return; }
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+})();
+
+
+
+let mode = 'add', rate = 18;
+const $ = id => document.getElementById(id);
+function calc(amt, r, m) {
+  if (m === 'add') { const gst = amt * r / 100; return { base: amt, gst, total: amt + gst }; }
+  const base = amt / (1 + r / 100); return { base, gst: amt - base, total: amt };
+}
+function run() {
+  const amt = Math.max(0, parseFloat($('amount').value) || 0);
+  const custom = parseFloat($('customRate').value);
+  const r = isFinite(custom) && $('customRate').value !== '' ? custom : rate;
+  const x = calc(amt, r, mode);
+  const inter = $('supply').value === 'inter';
+  $('resLabel').textContent = mode === 'add' ? 'Total amount (incl. GST)' : 'Amount before GST (taxable value)';
+  $('resMain').textContent = inr(mode === 'add' ? x.total : x.base, 2);
+  $('resBase').textContent = inr(x.base, 2); $('resGst').textContent = inr(x.gst, 2); $('resTotal').textContent = inr(x.total, 2);
+  $('resCgst').textContent = inr(x.gst / 2, 2); $('resSgst').textContent = inr(x.gst / 2, 2); $('resIgst').textContent = inr(x.gst, 2);
+  $('cgstLbl').textContent = 'CGST @ ' + (r / 2) + '%'; $('sgstLbl').textContent = 'SGST @ ' + (r / 2) + '%'; $('igstLbl').textContent = 'IGST @ ' + r + '%';
+  $('resRate').textContent = r + '%'; $('resRate2').textContent = r + '%';
+  $('splitIntra').style.display = inter ? 'none' : ''; $('splitInter').style.display = inter ? '' : 'none';
+  $('allRates').querySelector('tbody').innerHTML = [0.25, 3, 5, 12, 18, 28, 40].map(rr => { const y = calc(amt, rr, mode); return '<tr><td>' + rr + '%</td><td>' + inr(y.base, 2) + '</td><td>' + inr(y.gst, 2) + '</td><td>' + inr(y.total, 2) + '</td></tr>'; }).join('');
+  window._gstText = 'Taxable value: ' + inr(x.base, 2) + '\n' + (inter ? 'IGST @ ' + r + '%: ' + inr(x.gst, 2) : 'CGST @ ' + r / 2 + '%: ' + inr(x.gst / 2, 2) + '\nSGST @ ' + r / 2 + '%: ' + inr(x.gst / 2, 2)) + '\nTotal GST: ' + inr(x.gst, 2) + '\nTotal: ' + inr(x.total, 2);
+}
+$('gstMode').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; mode = b.dataset.mode; document.querySelectorAll('#gstMode button').forEach(x => x.classList.toggle('on', x === b)); $('amountLabel').textContent = mode === 'add' ? 'Amount before GST (₹)' : 'Amount including GST (₹)'; run(); });
+$('gstRates').addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; rate = parseFloat(b.dataset.r); $('customRate').value = ''; document.querySelectorAll('#gstRates button').forEach(x => x.classList.toggle('on', x === b)); run(); });
+$('customRate').addEventListener('input', () => { document.querySelectorAll('#gstRates button').forEach(x => x.classList.toggle('on', $('customRate').value === '' && parseFloat(x.dataset.r) === rate)); run(); });
+['amount', 'supply'].forEach(id => { $(id).addEventListener('input', run); $(id).addEventListener('change', run); });
+$('copyBtn').addEventListener('click', ev => copyText(ev.currentTarget, window._gstText || ''));
+run();
+
+</script>
+</body>
+</html>

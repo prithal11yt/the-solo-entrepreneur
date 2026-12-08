@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config', 'G-QRXY0C7RZR');
+</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Rent Receipt Generator — Free HRA Rent Receipt PDF | The Solo Entrepreneur</title>
+<meta name="description" content="Free rent receipt generator for HRA. Make monthly or quarterly rent receipts with amount in words, landlord PAN and revenue stamp box. Print or save as PDF."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/tools/rent-receipt-generator"/>
+<!-- Open Graph -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="The Solo Entrepreneur"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/tools/rent-receipt-generator"/>
+<meta property="og:title" content="Rent Receipt Generator — Free HRA Rent Receipt PDF"/>
+<meta property="og:description" content="Free rent receipt generator for HRA. Make monthly or quarterly rent receipts with amount in words, landlord PAN and revenue stamp box. Print or save as PDF."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en_IN"/>
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="Rent Receipt Generator — Free HRA Rent Receipt PDF"/>
+<meta name="twitter:description" content="Free rent receipt generator for HRA. Make monthly or quarterly rent receipts with amount in words, landlord PAN and revenue stamp box. Print or save as PDF."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<!-- JSON-LD -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Free Rent Receipt Generator",
+    "url": "https://www.thesoloentrepreneur.in/tools/rent-receipt-generator",
+    "description": "Free rent receipt generator for HRA. Make monthly or quarterly rent receipts with amount in words, landlord PAN and revenue stamp box. Print or save as PDF.",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "INR"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "The Solo Entrepreneur",
+      "url": "https://www.thesoloentrepreneur.in"
+    }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.thesoloentrepreneur.in/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Free tools",
+        "item": "https://www.thesoloentrepreneur.in/tools"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Rent Receipt Generator",
+        "item": "https://www.thesoloentrepreneur.in/tools/rent-receipt-generator"
+      }
+    ]
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Is this rent receipt generator free?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes — no signup, no watermark and no limit. Everything runs in your browser and nothing you type is saved or uploaded."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Who signs the rent receipt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The landlord (the person who receives the rent) signs each receipt. Print the receipts or save them as a PDF, get them signed, and submit them as your employer asks — usually as scanned copies."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is landlord PAN mandatory for HRA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Employers generally require the landlord’s PAN when your annual rent is more than ₹1,00,000. If the landlord does not have a PAN, a signed declaration from the landlord with their name and address is commonly accepted. Check your employer’s rules."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is a revenue stamp needed on a rent receipt?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A ₹1 revenue stamp is usually needed on cash receipts above ₹5,000, signed across by the landlord. Stamp rules vary by state and employers set their own proof requirements, so follow your employer’s instructions. This generator adds a stamp box automatically for cash receipts above ₹5,000."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I claim HRA in the new tax regime?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "No. HRA exemption is available only if you choose the old tax regime. Under the new regime, HRA is fully taxable, so rent receipts do not save tax."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Should I make monthly or quarterly rent receipts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Either works for most employers. Monthly receipts are the most common; quarterly receipts (April–June, July–September and so on) mean fewer signatures. Follow whatever your employer asks for."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can I pay rent to my parents and claim HRA?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes, if the arrangement is genuine: your parent owns the house, you actually pay rent (preferably by bank transfer), and your parent declares the rent as income in their tax return."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "I am self-employed. Can I use rent receipts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Self-employed people don’t get HRA, but under the old regime they may claim a rent deduction under Section 80GG if they meet its conditions. Keep rent receipts as proof and ask your CA how it applies to you."
+        }
+      }
+    ]
+  }
+]
+</script>
+<style>
+.tx-note{font-family:var(--font);font-size:13px;color:var(--muted)}
+.tool-content code,.tool-ui code{overflow-wrap:anywhere;word-break:break-word}
+.tx-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.tx-stat{background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:12px;text-align:center}
+.tx-stat b{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:20px;color:var(--ink);display:block}
+.tx-stat span{font-family:var(--font-mono);font-size:10px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table{width:100%;border-collapse:collapse;margin:16px 0}
+.tx-table th,.tx-table td{border:1px solid var(--line);padding:10px 14px;text-align:left;font-family:var(--font);font-size:15px;vertical-align:top}
+.tx-table th{background:var(--paper-2);font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.tx-table tr:nth-child(even) td{background:var(--paper-2)}
+.tx-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.tx-out{white-space:pre-wrap;font-family:var(--font);font-size:15px;line-height:1.55;background:var(--paper-2);border:1px solid var(--line);border-radius:6px;padding:16px;max-height:520px;overflow:auto}
+.tx-btn-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.tx-chip{display:inline-block;margin:4px 6px 0 0;padding:6px 10px;border:1px solid var(--line);border-radius:999px;background:var(--paper-2);font-family:var(--font);font-size:14px;cursor:pointer}
+.tx-chip:hover{border-color:var(--accent)}
+.tx-callout{border-left:3px solid var(--accent);background:var(--paper-2);padding:12px 16px;border-radius:4px;margin:16px 0;font-family:var(--font);font-size:15px}
+@media (max-width:640px){.tx-grid{grid-template-columns:1fr 1fr}}
+
+
+.rr-list{margin-top:22px;display:flex;flex-direction:column;gap:16px}
+.rr-card{background:#fff;color:#111;border:1px solid var(--line);border-radius:6px;padding:22px 26px;font-family:var(--font),Arial,sans-serif;font-size:14px;line-height:1.6;max-width:760px;width:100%;margin:0 auto;box-sizing:border-box}
+.rr-head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;border-bottom:1px solid #ddd;padding-bottom:10px;margin-bottom:12px}
+.rr-title{font-size:18px;font-weight:700;letter-spacing:.06em}
+.rr-meta{text-align:right;font-size:13px}
+.rr-body{margin:0 0 14px}
+.rr-words{font-style:italic}
+.rr-foot{display:flex;justify-content:space-between;gap:16px;align-items:flex-end}
+.rr-land{font-size:13px;color:#333}
+.rr-signwrap{display:flex;gap:16px;align-items:flex-end}
+.rr-stamp{width:74px;height:84px;border:1px dashed #777;display:flex;align-items:center;justify-content:center;text-align:center;font-size:10px;color:#666;line-height:1.3}
+.rr-sign{border-top:1px solid #111;min-width:190px;text-align:center;padding-top:4px;font-size:12px}
+@media (max-width:640px){.rr-foot,.rr-head{flex-direction:column;align-items:stretch}.rr-meta{text-align:left}.rr-signwrap{justify-content:space-between}}
+#rrPrintHost{display:none}
+@media print{
+  @page{size:A4;margin:12mm}
+  body.rr-printing>*:not(#rrPrintHost){display:none!important}
+  body.rr-printing #rrPrintHost{display:block!important}
+  #rrPrintHost .rr-card{border:1px solid #333;border-radius:0;margin:0 0 9mm;max-width:none;break-inside:avoid;page-break-inside:avoid}
+}</style>
+</head>
+<body class="sub">
+
+<!-- NAVBAR -->
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<!-- TOOL HERO -->
+<section class="tool-hero">
+  <div class="wrap">
+    <div class="tool-hero-label">§ FREE RENT RECEIPTS · NO SIGNUP · NO WATERMARK</div>
+    <h1>Free <em>Rent Receipt</em> Generator</h1>
+    <p class="tool-hero-sub">Enter the rent once and get a receipt for every month (or quarter) of the year — with amount in words, landlord PAN and a revenue stamp box when rent is paid in cash. Ready to submit for HRA.</p>
+    <div class="trust-row">
+      <span class="trust-pill"><strong>Free</strong> · No watermark</span>
+      <span class="trust-pill"><strong>Monthly or quarterly</strong> receipts</span>
+      <span class="trust-pill">Data stays <strong>in your browser</strong></span>
+    </div>
+  </div>
+</section>
+
+<!-- TOOL UI -->
+<div class="wrap">
+  <div class="tool-ui">
+    <div class="tool-ui-title">Create your rent receipts</div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="rrTenant">Tenant name (you)</label>
+        <input type="text" id="rrTenant" class="tool-input" placeholder="e.g. Rahul Verma" maxlength="80"/>
+      </div>
+      <div class="tool-input-group">
+        <label for="rrLandlord">Landlord name</label>
+        <input type="text" id="rrLandlord" class="tool-input" placeholder="e.g. Sunita Deshpande" maxlength="80"/>
+      </div>
+    </div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="rrPan">Landlord PAN (optional)</label>
+        <input type="text" id="rrPan" class="tool-input" placeholder="ABCDE1234F" maxlength="10" style="text-transform:uppercase"/>
+      </div>
+      <div class="tool-input-group">
+        <label for="rrRent">Monthly rent (₹)</label>
+        <input type="number" id="rrRent" class="tool-input" placeholder="e.g. 15000" min="0" step="1" value="15000"/>
+      </div>
+    </div>
+    <div class="tool-input-group">
+      <label for="rrAddr">Address of the rented property</label>
+      <textarea id="rrAddr" class="tool-input" rows="2" maxlength="300" placeholder="Flat 302, Sai Residency, Baner Road, Pune 411045"></textarea>
+    </div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="rrMode">Payment mode</label>
+        <select id="rrMode" class="tool-input">
+          <option value="upi">UPI</option>
+          <option value="bank">Bank transfer</option>
+          <option value="cheque">Cheque</option>
+          <option value="cash">Cash</option>
+        </select>
+      </div>
+      <div class="tool-input-group">
+        <label for="rrPer">Receipts</label>
+        <select id="rrPer" class="tool-input">
+          <option value="month">One receipt per month</option>
+          <option value="quarter">One receipt per quarter (Apr–Jun, Jul–Sep…)</option>
+        </select>
+      </div>
+    </div>
+    <div class="tool-input-row">
+      <div class="tool-input-group">
+        <label for="rrFrom">From month</label>
+        <input type="month" id="rrFrom" class="tool-input"/>
+      </div>
+      <div class="tool-input-group">
+        <label for="rrTo">To month</label>
+        <input type="month" id="rrTo" class="tool-input"/>
+      </div>
+    </div>
+    <p class="tx-note">Landlord PAN is needed by most employers when your annual rent is above ₹1,00,000. A revenue stamp box is added automatically when rent is paid in cash and a receipt is above ₹5,000.</p>
+    <div class="tool-input-actions">
+      <button class="tool-generate-btn" type="button" id="rrPrint">Print / Save as PDF ⬇️</button>
+      <button class="tool-reset-btn" type="button" id="rrReset">Clear</button>
+    </div>
+    <div class="tx-grid">
+      <div class="tx-stat"><b id="rrCount">—</b><span>Receipts</span></div>
+      <div class="tx-stat"><b id="rrTotal">—</b><span>Total rent</span></div>
+      <div class="tx-stat"><b id="rrAnnual">—</b><span>Annual rent</span></div>
+    </div>
+    <div id="rrMsg"></div>
+    <div class="rr-list" id="rrOut"></div>
+  </div>
+
+  <!-- POPULAR TOOLS -->
+  <div class="popular-tools">
+    <a href="invoice-generator.html" class="popular-tool-card">
+      <div class="ptc-icon">🧾</div>
+      <div class="ptc-name">GST Invoice Generator</div>
+      <div class="ptc-desc">Make a GST invoice PDF in a minute</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="bill-format.html" class="popular-tool-card">
+      <div class="ptc-icon">🛒</div>
+      <div class="ptc-name">Bill Format Maker</div>
+      <div class="ptc-desc">Simple cash bill or bill of supply PDF</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="business-loan-emi-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">🏦</div>
+      <div class="ptc-name">Business Loan EMI Calculator</div>
+      <div class="ptc-desc">EMI, interest and full repayment table</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+    <a href="freelancer-rate-calculator.html" class="popular-tool-card">
+      <div class="ptc-icon">💰</div>
+      <div class="ptc-name">Freelancer Rate Calculator</div>
+      <div class="ptc-desc">Know exactly what to charge per hour</div>
+      <div class="ptc-cta">Try free →</div>
+    </a>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="tool-content">
+
+    <h2>What Is a Rent Receipt?</h2>
+    <p>A rent receipt is a signed note from your landlord confirming they received rent from you — how much, for which month, for which property, and how it was paid. Salaried employees submit rent receipts to their employer to claim the House Rent Allowance (HRA) exemption, so less tax is deducted from their salary. Some employers also ask for a copy of the rent agreement.</p>
+    <p>This rent receipt generator makes a receipt for every month (or every quarter) in one go. Enter the details once, check the preview, then print the receipts or save them as a PDF for your landlord to sign.</p>
+
+    <h2>How to Use the Rent Receipt Generator</h2>
+    <ol>
+      <li><strong>Enter your name and the landlord's name</strong> exactly as on the rent agreement.</li>
+      <li><strong>Add the landlord's PAN</strong> if your annual rent is above ₹1,00,000 — most employers require it.</li>
+      <li><strong>Enter the monthly rent, property address and payment mode.</strong> Bank transfer, UPI and cheque leave a trail that supports your claim.</li>
+      <li><strong>Pick the period and format.</strong> By default it covers the current financial year (April to March). Choose one receipt per month or one per quarter.</li>
+      <li><strong>Click “Print / Save as PDF”.</strong> Only the receipts print — two or three per A4 page. Get each one signed by the landlord.</li>
+    </ol>
+    <p>If rent is paid in cash and a receipt is above ₹5,000, the generator adds a box for a ₹1 revenue stamp, which the landlord should sign across.</p>
+
+    <h2>HRA Rent Receipt Rules: How the Exemption Works</h2>
+    <p>HRA exemption is available <strong>only under the old tax regime</strong>. If you are in the new tax regime (the default since FY 2023-24), HRA is fully taxable and rent receipts do not reduce your tax. If you choose the old regime, the exempt part of HRA is the <strong>least</strong> of these three amounts:</p>
+    <ol>
+      <li>Actual HRA received from your employer</li>
+      <li>Rent paid minus 10% of salary</li>
+      <li>50% of salary if you live in a metro city — Delhi, Mumbai, Kolkata or Chennai — or 40% of salary elsewhere</li>
+    </ol>
+    <p>Here “salary” means <strong>basic pay + dearness allowance</strong> (DA) for the period you lived in the rented house. Rules framed under the new Income-tax Act, 2025 were proposed to add more cities to the 50% list, so confirm the current metro list with your employer or CA.</p>
+
+    <h3>Worked HRA example</h3>
+    <p>Priya works in Mumbai. Basic + DA is ₹50,000 a month, HRA received is ₹20,000 a month and she pays ₹18,000 a month in rent.</p>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th>Test (for the year)</th><th>Amount (₹)</th></tr></thead>
+      <tbody>
+        <tr><td>1. Actual HRA received (20,000 × 12)</td><td>2,40,000</td></tr>
+        <tr><td>2. Rent paid − 10% of salary (2,16,000 − 60,000)</td><td>1,56,000</td></tr>
+        <tr><td>3. 50% of salary, metro (50% × 6,00,000)</td><td>3,00,000</td></tr>
+        <tr><td><strong>HRA exemption = least of the three</strong></td><td><strong>1,56,000</strong></td></tr>
+        <tr><td>Taxable HRA (2,40,000 − 1,56,000)</td><td>84,000</td></tr>
+      </tbody>
+    </table></div>
+    <p>Her annual rent is ₹2,16,000 — above ₹1,00,000 — so she will need her landlord's PAN. Paying more rent raises test 2, but the exemption can never be more than the HRA you actually receive (test 1).</p>
+
+    <h2>Rent Receipt Format: What Employers Check</h2>
+    <div class="tx-scroll"><table class="tx-table">
+      <thead><tr><th>Requirement</th><th>What to do</th></tr></thead>
+      <tbody>
+        <tr><td>Tenant and landlord names, address, period, amount</td><td>Every receipt from this generator includes them</td></tr>
+        <tr><td>Landlord's PAN</td><td>Generally needed when annual rent exceeds ₹1,00,000; if the landlord has no PAN, a signed declaration from them is commonly accepted</td></tr>
+        <tr><td>Revenue stamp</td><td>A ₹1 revenue stamp on cash receipts above ₹5,000 is the usual practice; stamp duty rules are set by states, so follow your employer's instructions</td></tr>
+        <tr><td>Landlord's signature</td><td>On every receipt — an unsigned receipt is usually rejected</td></tr>
+        <tr><td>Rent agreement and payment proof</td><td>Some employers ask for these; bank or UPI transfers make it easy</td></tr>
+      </tbody>
+    </table></div>
+    <p>Employers set their own proof rules and deadlines, so follow your employer's HR or payroll instructions. If you miss the employer's deadline, you can still claim the HRA exemption when filing your return under the old regime, provided you keep the proof.</p>
+    <p>One more rule for higher rents: if you pay more than ₹50,000 a month, you must deduct TDS on rent before paying the landlord (Section 194-IB of the old Act; the rate was cut to 2% from October 2024). Check the current rule with your CA.</p>
+
+    <h2>Can You Pay Rent to Your Parents?</h2>
+    <p>Yes — if it is genuine. The parent should own the house, you should actually pay the rent (a monthly bank or UPI transfer is the best evidence), ideally with a rent agreement, and your parent must show the rent as income in their own tax return. Paying rent to a spouse is generally treated with suspicion and is best avoided. Fake receipts with no real payment can lead to the exemption being disallowed with penalty.</p>
+
+    <h2>Self-Employed? Rent Deduction Without HRA</h2>
+    <p>Freelancers and business owners don't get HRA, but under the old regime they may claim a deduction for rent under Section 80GG (Income-tax Act, 1961), if neither they nor their spouse or minor child own a house where they live. It is the least of ₹5,000 a month, 25% of total income, or rent paid minus 10% of total income, and needs a declaration in Form 10BA. Keep rent receipts made here as proof. Section numbers change under the new Income-tax Act, 2025, so ask your CA for the current reference.</p>
+
+    <h2>Common Mistakes</h2>
+    <ul>
+      <li>Claiming HRA while in the new tax regime.</li>
+      <li>Receipts without the landlord's signature or PAN when rent is above ₹1 lakh a year.</li>
+      <li>Rent shown on receipts that doesn't match the agreement or the bank transfers.</li>
+      <li>Cash receipts above ₹5,000 without a revenue stamp, where your employer asks for one.</li>
+    </ul>
+    <p>Run a business too? Bill clients with the <a href="invoice-generator.html">GST invoice generator</a> or the <a href="bill-format.html">bill format maker</a>, and set your pricing with the <a href="freelancer-rate-calculator.html">freelancer rate calculator</a>.</p>
+
+
+    <h2>Related Blog Posts</h2>
+    <div class="related-posts">
+      <a href="../blog/finsight-financial-saas-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Finance</div>
+        <div class="rpc-title">FinSight: AI Financial Report SaaS for India</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+      <a href="../blog/credit-card-ai-tool-india.html" class="related-post-card reveal">
+        <div class="rpc-cat">Personal Finance</div>
+        <div class="rpc-title">Build a Credit Card Optimizer AI App for India</div>
+        <div class="rpc-arrow">Read →</div>
+      </a>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q">Is this rent receipt generator free?</div>
+        <div class="faq-a">Yes — no signup, no watermark and no limit. Everything runs in your browser and nothing you type is saved or uploaded.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Who signs the rent receipt?</div>
+        <div class="faq-a">The landlord (the person who receives the rent) signs each receipt. Print the receipts or save them as a PDF, get them signed, and submit them as your employer asks — usually as scanned copies.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is landlord PAN mandatory for HRA?</div>
+        <div class="faq-a">Employers generally require the landlord’s PAN when your annual rent is more than ₹1,00,000. If the landlord does not have a PAN, a signed declaration from the landlord with their name and address is commonly accepted. Check your employer’s rules.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Is a revenue stamp needed on a rent receipt?</div>
+        <div class="faq-a">A ₹1 revenue stamp is usually needed on cash receipts above ₹5,000, signed across by the landlord. Stamp rules vary by state and employers set their own proof requirements, so follow your employer’s instructions. This generator adds a stamp box automatically for cash receipts above ₹5,000.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I claim HRA in the new tax regime?</div>
+        <div class="faq-a">No. HRA exemption is available only if you choose the old tax regime. Under the new regime, HRA is fully taxable, so rent receipts do not save tax.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Should I make monthly or quarterly rent receipts?</div>
+        <div class="faq-a">Either works for most employers. Monthly receipts are the most common; quarterly receipts (April–June, July–September and so on) mean fewer signatures. Follow whatever your employer asks for.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">Can I pay rent to my parents and claim HRA?</div>
+        <div class="faq-a">Yes, if the arrangement is genuine: your parent owns the house, you actually pay rent (preferably by bank transfer), and your parent declares the rent as income in their tax return.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-q">I am self-employed. Can I use rent receipts?</div>
+        <div class="faq-a">Self-employed people don’t get HRA, but under the old regime they may claim a rent deduction under Section 80GG if they meet its conditions. Keep rent receipts as proof and ask your CA how it applies to you.</div>
+      </div>
+    </div>
+
+    <p class="tx-note" style="margin-top:28px">Last updated: December 2026</p>
+  </div><!-- end tool-content -->
+</div><!-- end wrap -->
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script src="../site.js"></script>
+<script>
+
+function copyText(btn, text) {
+  const done = () => { const o = btn.dataset.label || btn.textContent; btn.dataset.label = o; btn.textContent = 'Copied!'; btn.classList.add('copied'); setTimeout(() => { btn.textContent = o; btn.classList.remove('copied'); }, 1800); };
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(text).then(done, () => { fallbackCopyText(text); done(); });
+  else { fallbackCopyText(text); done(); }
+}
+function fallbackCopyText(text) { const t = document.createElement('textarea'); t.value = text; t.style.position = 'fixed'; t.style.opacity = '0'; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); } catch (e) {} t.remove(); }
+function inr(n, d = 0) { if (!isFinite(n)) return '—'; return '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => q.parentElement.classList.toggle('open')));
+(function () {
+  if (!('IntersectionObserver' in window)) { document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')); return; }
+  const obs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } }), { threshold: 0.07 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+})();
+
+
+
+const $ = id => document.getElementById(id);
+// --- pure logic (unit-tested) ---
+const RR_MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+function rrWords(num) {
+  const a = ['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten','Eleven','Twelve','Thirteen','Fourteen','Fifteen','Sixteen','Seventeen','Eighteen','Nineteen'];
+  const b = ['','','Twenty','Thirty','Forty','Fifty','Sixty','Seventy','Eighty','Ninety'];
+  const two = n => n < 20 ? a[n] : b[Math.floor(n / 10)] + (n % 10 ? ' ' + a[n % 10] : '');
+  const three = n => (n >= 100 ? a[Math.floor(n / 100)] + ' Hundred' + (n % 100 ? ' ' : '') : '') + (n % 100 ? two(n % 100) : '');
+  const rec = n => {
+    if (n === 0) return '';
+    const parts = [];
+    const crore = Math.floor(n / 1e7); n %= 1e7;
+    const lakh = Math.floor(n / 1e5); n %= 1e5;
+    const th = Math.floor(n / 1000); n %= 1000;
+    if (crore) parts.push(rec(crore) + ' Crore');
+    if (lakh) parts.push(two(lakh) + ' Lakh');
+    if (th) parts.push(two(th) + ' Thousand');
+    if (n) parts.push(three(n));
+    return parts.join(' ');
+  };
+  const rupees = Math.floor(num), paise = Math.round((num - rupees) * 100);
+  let s = (rec(rupees) || 'Zero') + ' Rupees';
+  if (paise) s += ' and ' + two(paise) + ' Paise';
+  return s + ' Only';
+}
+function rrMonthList(from, to) {
+  const p = s => { const m = /^(\d{4})-(\d{2})$/.exec(s || ''); return m && +m[2] >= 1 && +m[2] <= 12 ? { y: +m[1], m: +m[2] - 1 } : null; };
+  const a = p(from), b = p(to);
+  if (!a || !b) return null;
+  const out = [];
+  let y = a.y, m = a.m;
+  while ((y < b.y || (y === b.y && m <= b.m)) && out.length <= 120) { out.push({ y: y, m: m }); m++; if (m > 11) { m = 0; y++; } }
+  return out;
+}
+// Indian financial-year quarter: Apr–Jun = Q1, Jul–Sep = Q2, Oct–Dec = Q3, Jan–Mar = Q4.
+function rrQuarterKey(x) { return (x.m >= 3 ? x.y : x.y - 1) + '-Q' + (Math.floor(((x.m + 9) % 12) / 3) + 1); }
+function rrGroups(months, per) {
+  const g = [];
+  months.forEach(x => {
+    const last = g[g.length - 1];
+    if (per === 'quarter' && last && rrQuarterKey(last[last.length - 1]) === rrQuarterKey(x)) last.push(x);
+    else g.push([x]);
+  });
+  return g;
+}
+function rrLabel(g) {
+  const n = x => RR_MONTHS[x.m] + ' ' + x.y;
+  return g.length === 1 ? n(g[0]) : n(g[0]) + ' to ' + n(g[g.length - 1]);
+}
+function rrBuild(o) {
+  if (!(o.rent > 0)) return { error: 'Enter the monthly rent.' };
+  const months = rrMonthList(o.from, o.to);
+  if (!months) return { error: 'Choose the from and to months.' };
+  if (!months.length) return { error: 'The “to” month must be the same as or after the “from” month.' };
+  if (months.length > 36) return { error: 'Choose a period of up to 36 months.' };
+  const receipts = rrGroups(months, o.per).map((g, i) => {
+    const last = g[g.length - 1];
+    const amount = Math.round(o.rent * g.length * 100) / 100;
+    return { no: 'RR-' + String(i + 1).padStart(2, '0'), label: rrLabel(g), months: g.length, amount: amount, date: new Date(last.y, last.m + 1, 0), stamp: o.mode === 'cash' && amount > 5000 };
+  });
+  return { receipts: receipts, total: receipts.reduce((s, r) => s + r.amount, 0) };
+}
+// --- end pure logic ---
+
+const RR_MODE_TEXT = { upi: 'by UPI', bank: 'by bank transfer', cheque: 'by cheque', cash: 'in cash' };
+const rrMoney = n => '₹' + Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const rrDate = d => d.toLocaleDateString('en-IN', { day: '2-digit', month: 'short', year: 'numeric' });
+let rrLast = null;
+
+function rrRender() {
+  const v = id => $(id).value.trim();
+  const rent = Math.max(0, Math.round((+$('rrRent').value || 0) * 100) / 100);
+  const mode = $('rrMode').value;
+  const pan = v('rrPan').toUpperCase();
+  const res = rrBuild({ rent: rent, from: $('rrFrom').value, to: $('rrTo').value, per: $('rrPer').value, mode: mode });
+  const msgs = [];
+  const annual = rent * 12;
+  if (annual > 100000 && !pan) msgs.push('Annual rent is ' + inr(annual) + ' — above ₹1,00,000, so your employer will usually ask for the landlord’s PAN. If the landlord has no PAN, a signed declaration from them is commonly accepted.');
+  if (pan && !/^[A-Z]{5}[0-9]{4}[A-Z]$/.test(pan)) msgs.push('The PAN does not look right — it should be 5 letters, 4 digits and 1 letter (e.g. ABCDE1234F).');
+  if (res.error) msgs.unshift(res.error);
+  $('rrMsg').innerHTML = msgs.map(m => '<div class="tx-callout">' + escapeText(m) + '</div>').join('');
+  $('rrAnnual').textContent = rent ? inr(annual) : '—';
+  if (res.error) { rrLast = null; $('rrOut').innerHTML = ''; $('rrCount').textContent = '—'; $('rrTotal').textContent = '—'; return; }
+  rrLast = res;
+  $('rrCount').textContent = res.receipts.length;
+  $('rrTotal').textContent = inr(res.total);
+  const tenant = escapeText(v('rrTenant') || 'Tenant name');
+  const landlord = escapeText(v('rrLandlord') || 'Landlord name');
+  const addr = escapeText(v('rrAddr') || 'Address of the property');
+  $('rrOut').innerHTML = res.receipts.map(r =>
+    '<div class="rr-card">' +
+      '<div class="rr-head"><div class="rr-title">RENT RECEIPT</div><div class="rr-meta">Receipt No. <b>' + r.no + '</b><br/>Date: ' + rrDate(r.date) + '</div></div>' +
+      '<p class="rr-body">Received with thanks from <b>' + tenant + '</b> a sum of <b>' + rrMoney(r.amount) + '</b> (<span class="rr-words">' + rrWords(r.amount) + '</span>) ' + RR_MODE_TEXT[mode] + ' towards rent of the property at <b>' + addr + '</b> for the period <b>' + r.label + '</b>' + (r.months > 1 ? ' (' + r.months + ' months × ' + rrMoney(rent) + ')' : '') + '.</p>' +
+      '<div class="rr-foot"><div class="rr-land">Landlord: <b>' + landlord + '</b>' + (pan ? '<br/>PAN: ' + escapeText(pan) : '') + '</div>' +
+      '<div class="rr-signwrap">' + (r.stamp ? '<div class="rr-stamp">Revenue<br/>stamp</div>' : '') + '<div class="rr-sign">Signature of landlord<br/>(' + landlord + ')</div></div></div>' +
+    '</div>').join('');
+}
+
+(function rrInit() {
+  const now = new Date();
+  const fy = now.getMonth() >= 3 ? now.getFullYear() : now.getFullYear() - 1;
+  $('rrFrom').value = fy + '-04';
+  $('rrTo').value = (fy + 1) + '-03';
+  document.querySelector('.tool-ui').addEventListener('input', rrRender);
+  document.querySelector('.tool-ui').addEventListener('change', rrRender);
+  $('rrPrint').addEventListener('click', () => {
+    rrRender();
+    if (!rrLast) { alert('Please fix the highlighted details first.'); return; }
+    const old = document.title;
+    document.title = 'Rent Receipts ' + $('rrFrom').value + ' to ' + $('rrTo').value;
+    let host = $('rrPrintHost');
+    if (!host) { host = document.createElement('div'); host.id = 'rrPrintHost'; document.body.appendChild(host); }
+    host.innerHTML = $('rrOut').innerHTML;
+    document.body.classList.add('rr-printing');
+    const done = () => { document.body.classList.remove('rr-printing'); document.title = old; window.removeEventListener('afterprint', done); };
+    window.addEventListener('afterprint', done);
+    window.print();
+    setTimeout(done, 1500);
+  });
+  $('rrReset').addEventListener('click', () => {
+    ['rrTenant', 'rrLandlord', 'rrPan', 'rrAddr'].forEach(id => ($(id).value = ''));
+    $('rrRent').value = '';
+    rrRender();
+  });
+  rrRender();
+})();
+
+</script>
+</body>
+</html>
