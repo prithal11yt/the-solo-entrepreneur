@@ -73,6 +73,8 @@ document.documentElement.classList.add('js');
   const seen = () => { try { sessionStorage.setItem('fw_pop_seen', '1'); } catch (e) {} };
   function build() {
     if (document.getElementById('fwPop')) return;
+    // Never stack on top of the free-download email form; try again once it's closed.
+    if (document.querySelector('.lg-overlay.open')) { setTimeout(build, 8000); return; }
     const css = document.createElement('style');
     css.textContent = `
       .fw-pop-ov{position:fixed;inset:0;z-index:99999;display:flex;align-items:center;justify-content:center;padding:20px;background:rgba(20,20,20,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;transition:opacity .3s}
