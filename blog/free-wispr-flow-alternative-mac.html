@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Free Wispr Flow Alternative for Mac, Built With Claude</title>
+<meta name="description" content="I didn&#x27;t want another subscription, so Claude built me a free Wispr Flow alternative for Mac: double-tap Option, talk, and local Whisper types for you."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/free-wispr-flow-alternative-mac"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/free-wispr-flow-alternative-mac"/>
+<meta property="og:title" content="Free Wispr Flow Alternative for Mac, Built With Claude"/>
+<meta property="og:description" content="I didn&#x27;t want another subscription, so Claude built me a free Wispr Flow alternative for Mac: double-tap Option, talk, and local Whisper types for you."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:image:width" content="1200"/><meta property="og:image:height" content="630"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="Free Wispr Flow Alternative for Mac, Built With Claude"/>
+<meta name="twitter:description" content="I didn&#x27;t want another subscription, so Claude built me a free Wispr Flow alternative for Mac: double-tap Option, talk, and local Whisper types for you."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I asked Claude for one key that types what I say. It built a free Wispr Flow alternative", "description": "I didn't want another subscription, so Claude built me a free Wispr Flow alternative for Mac: double-tap Option, talk, and local Whisper types for you.", "image": "https://www.thesoloentrepreneur.in/images/og-default.png", "author": {"@type": "Person", "name": "Prithal Bhardwaj", "url": "https://www.thesoloentrepreneur.in"}, "publisher": {"@type": "Organization", "name": "The Solo Entrepreneur", "url": "https://www.thesoloentrepreneur.in", "logo": {"@type": "ImageObject", "url": "https://www.thesoloentrepreneur.in/images/icon-512.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://www.thesoloentrepreneur.in/blog/free-wispr-flow-alternative-mac"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thesoloentrepreneur.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.thesoloentrepreneur.in/blog"}, {"@type": "ListItem", "position": 3, "name": "Free Wispr Flow Alternative for Mac", "item": "https://www.thesoloentrepreneur.in/blog/free-wispr-flow-alternative-mac"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is this Wispr Flow alternative really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The app, the Whisper model and the Python packages are all free, and there is no account or subscription. You need a Mac with Apple Silicon and about 1.6 GB of disk for the model."}}, {"@type": "Question", "name": "Does it work on an Intel Mac?", "acceptedAnswer": {"@type": "Answer", "text": "No. It uses mlx-whisper, which runs on Apple's MLX framework and needs an M1 chip or newer. It also needs macOS 13 or newer."}}, {"@type": "Question", "name": "Does my audio get sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Speech is transcribed on your Mac and nothing is sent to a server. The one thing to watch is the log file, dictate.log, which records the text you dictated for debugging. Delete it whenever you like."}}, {"@type": "Question", "name": "Which apps does it type into?", "acceptedAnswer": {"@type": "Answer", "text": "Whatever app has focus: Slack, Claude, Notes, your browser and so on. It works by pasting, so it needs the Accessibility permission on your Mac."}}, {"@type": "Question", "name": "Can it handle Hindi or mixed languages?", "acceptedAnswer": {"@type": "Answer", "text": "Whisper detects the language automatically by default, and you can force one with a setting. It is accurate but not perfect, especially with names and mixed languages, so read what it typed before you send it."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · Mac · Free Tool</div>
+    <h1 class="post-title">I asked Claude for one key that types what I say. It built a free <em>Wispr Flow alternative</em></h1>
+    <p class="post-subtitle">A small menu-bar app for Apple Silicon Macs. Double-tap Option, talk, and your words are typed into whatever app is open. Free, private, and about 600 lines of Python. Here is how it works, the bugs that taught me something, and how to set it up.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 6 min read</span><span>📦 Free download (16 KB)</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+<div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Download the free dictation app</p>
+          <p>dictate.py, the setup script, the menu bar app builder and a README with every step. For Apple Silicon Macs. Free, no subscription.</p>
+        </div>
+        <a class="download-btn" href="/downloads/free-wispr-flow-alternative-mac.zip" data-lead="free-wispr-flow-alternative-mac" download>⬇ Download free (ZIP, 16 KB)</a>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">~600</span><span class="label">lines of Python</span></div>
+        <div class="number-box"><span class="num">2 taps</span><span class="label">of Option to start</span></div>
+        <div class="number-box"><span class="num">0</span><span class="label">audio sent to a server</span></div>
+        <div class="number-box"><span class="num">₹0</span><span class="label">a month</span></div>
+      </div>
+
+      <h2 id="why">Why I wanted a free Wispr Flow alternative</h2>
+
+      <p>I wanted to talk to my Mac instead of typing. Wispr Flow, the popular dictation app, is a paid subscription, and I didn't want one more of those. So I asked Claude a simple thing: set up one key that starts the mic and types for me.</p>
+
+      <p>What came back is a small menu-bar app, about 600 lines in one file called <code>dictate.py</code>. It runs Whisper on my Mac's own chip, so it's free and the audio never leaves the machine. This post is how it works, the three bugs that took the longest to understand, and how to set it up yourself.</p>
+
+      <h2 id="what">What this free Wispr Flow alternative does</h2>
+
+      <ul>
+        <li><strong>Double-tap Option to start.</strong> A soft sound plays and a small waveform pill appears so you know it's listening.</li>
+        <li><strong>Text appears phrase by phrase.</strong> Each time you pause, what you just said is typed into the app you're in. You don't wait until the end.</li>
+        <li><strong>Tap Option once to stop.</strong> Press Esc to cancel.</li>
+        <li><strong>It starts at login and restarts itself if it crashes,</strong> if you build the optional menu-bar app.</li>
+        <li><strong>Free and private.</strong> No account, no subscription, nothing sent to a server.</li>
+      </ul>
+
+      <p>There are options too: hold-to-talk instead of double-tap, a different key, forcing one language, typing everything at the end instead of phrase by phrase, and hiding the pill.</p>
+
+      <h2 id="how">How it works, in plain words</h2>
+
+      <figure class="post-fig">
+        <svg viewBox="0 0 760 150" role="img" aria-label="How it works: double-tap Option, the microphone records, Whisper transcribes on your Mac, and the text is typed into the app you are using" style="width:100%;height:auto;display:block;color:inherit" xmlns="http://www.w3.org/2000/svg">
+          <g fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="10" y="35" width="150" height="70" rx="12"/>
+            <rect x="205" y="35" width="150" height="70" rx="12"/>
+            <rect x="400" y="35" width="150" height="70" rx="12" stroke-dasharray="6 4"/>
+            <rect x="595" y="35" width="155" height="70" rx="12"/>
+            <path d="M162 70h36M192 64l6 6-6 6M357 70h36M387 64l6 6-6 6M552 70h36M582 64l6 6-6 6"/>
+          </g>
+          <g fill="currentColor" font-family="Geist, system-ui, sans-serif" text-anchor="middle">
+            <text x="85" y="66" font-size="16" font-weight="600">Option × 2</text>
+            <text x="85" y="88" font-size="13">starts listening</text>
+            <text x="280" y="66" font-size="16" font-weight="600">Your mic</text>
+            <text x="280" y="88" font-size="13">phrase ends on a pause</text>
+            <text x="475" y="66" font-size="16" font-weight="600">Whisper</text>
+            <text x="475" y="88" font-size="13">runs on your Mac</text>
+            <text x="672" y="66" font-size="16" font-weight="600">Typed text</text>
+            <text x="672" y="88" font-size="13">in whatever app is open</text>
+            <text x="475" y="130" font-size="12">audio never leaves the Mac</text>
+          </g>
+        </svg>
+        <figcaption>The whole loop, start to finish, runs on your Mac.</figcaption>
+      </figure>
+
+      <ol>
+        <li><strong>It watches one key.</strong> A small listener counts Option taps. Two quick taps start a recording. Typing anything in between breaks the double-tap, so normal use of Option doesn't trigger it.</li>
+        <li><strong>It records and listens for pauses.</strong> It measures how loud each slice of audio is. When the loudness drops for a moment, that's the end of a phrase.</li>
+        <li><strong>Whisper turns the phrase into text.</strong> Whisper is a speech-recognition model. This uses the large-v3-turbo version through <code>mlx-whisper</code>, which runs on Apple's MLX framework, built for M-series chips. The model is downloaded once (about 1.6 GB) and then works offline.</li>
+        <li><strong>It types by pasting.</strong> It puts the text on the clipboard and presses Cmd+V for you. That's why it needs the Accessibility permission.</li>
+        <li><strong>A small launcher keeps it alive.</strong> The optional app is a tiny program that starts the Python script and restarts it if it ever crashes.</li>
+      </ol>
+
+      <p>I didn't write the code myself. I described what I wanted, tried it, told Claude what felt wrong, and it changed the code. The debugging is where the time went.</p>
+
+      <h2 id="bugs">Three bugs that taught me something</h2>
+
+      <h3>1. It kept typing "Thank you."</h3>
+      <p>I'd double-tap, say nothing or say something quietly, and it would type "Thank you." Sometimes "you", sometimes "Thanks for watching!" This is a known Whisper habit: when it receives silence, it invents a phrase it saw a lot in training.</p>
+      <p>The real cause was the microphone. The Mac's default input device was recording pure silence, so Whisper had nothing to hear. The fix was to pick the right mic. You can name it with the <code>DICTATE_MIC</code> setting, using part of its name as shown in Sound settings. If that mic is unplugged, it falls back to the default and switches back when it returns. The script also filters the common made-up phrases now. If you ever see garbled words in random languages, it's the same problem: the mic is hearing mostly noise.</p>
+
+      <h3>2. Claude desktop had the same shortcut</h3>
+      <p>The Claude desktop app has its own double-tap-Option shortcut. So one double-tap set off both: my dictation and Claude's. The fix is either to change or turn off Claude's shortcut in its settings, or to move dictation to another key, like Right Option only (<code>--key alt_r</code>) or Right Command (<code>--key cmd_r</code>).</p>
+
+      <h3>3. Every rebuild asked for permissions again</h3>
+      <p>The app needs three macOS permissions: Microphone (to hear you), Accessibility (to paste), and Input Monitoring (to see the Option key). Every time the app is rebuilt, it's signed again, and macOS treats it as a brand-new app. The old permissions no longer apply, and it silently does nothing.</p>
+      <p>The fix is boring but it works: after a rebuild, remove the old "Whisper Dictation" entry from each of the three permission lists and grant all three again. The log says OK or MISSING for Accessibility and Input Monitoring every time it starts, so you can check instead of guessing.</p>
+
+      <div class="callout accent">
+        <div class="callout-label">The lesson</div>
+        <p style="margin:0;font-size:17px">None of the three bugs was in the transcription. Two were the Mac's setup and one was another app. When a tool "doesn't work", check what it's hearing and what it's allowed to do before you blame the AI part.</p>
+      </div>
+
+      <h2 id="setup">How to set it up</h2>
+
+      <p>You need a Mac with Apple Silicon (M1 or newer), macOS 13 or newer, and <a href="https://docs.astral.sh/uv/" target="_blank" rel="noopener">uv</a>, which sets up the Python environment. Then:</p>
+      <ol>
+        <li>Unzip the folder and run <code>./run.sh</code> in Terminal. The first run installs the packages and downloads the Whisper model. You hear a "Glass" sound when it's ready.</li>
+        <li>Grant Terminal the three permissions in System Settings, Privacy &amp; Security: Microphone, Accessibility and Input Monitoring.</li>
+        <li>Optional: run <code>./build_app.sh</code> to make the menu-bar app, open it, grant the same three permissions to "Whisper Dictation", and add it to Login Items. Keep the app inside the folder, because it runs the script from there. Building it needs Xcode Command Line Tools.</li>
+        <li>If it types nonsense, set your mic: copy <code>config.env.example</code> to <code>config.env</code> and fill in <code>DICTATE_MIC</code>.</li>
+      </ol>
+
+      <p>Easier still, open the folder in Claude Code and ask: "Run ./run.sh and tell me which permissions are missing." Claude can read the log and debug it with you.</p>
+
+      <h2 id="privacy">Privacy and limits</h2>
+      <ul>
+        <li><strong>Audio stays on your Mac.</strong> That's the whole point.</li>
+        <li><strong>The log does not.</strong> <code>dictate.log</code> and <code>dictate.out</code> record what you dictated, in the app's folder, for debugging. Treat them as private and delete them whenever you like.</li>
+        <li><strong>Don't share your built app.</strong> It's signed only for your own Mac, not notarised by Apple. Share the source folder instead.</li>
+        <li><strong>Read before you send.</strong> Whisper is accurate, not perfect, especially with names and mixed languages.</li>
+        <li><strong>Apple Silicon only.</strong> It won't run on Intel Macs.</li>
+      </ul>
+
+      <h2 id="download">What's in the download</h2>
+      <ul>
+        <li><code>dictate.py</code>: the app itself (hotkey, recording, Whisper, typing, menu-bar icon).</li>
+        <li><code>run.sh</code> and a double-clickable <code>run.command</code>.</li>
+        <li><code>build_app.sh</code> and a small launcher, to build the menu-bar app.</li>
+        <li><code>config.env.example</code> for your mic and options.</li>
+        <li>A README with setup, permissions and every gotcha above.</li>
+      </ul>
+
+      <p>If you like small tools like this, there are more on the <a href="../free-claude-skills">free Claude Code skills page</a>. Building with Google's IDE instead? Here are <a href="google-antigravity-ide-github-repos.html">65 GitHub repos for Antigravity</a>. And if you'd rather your tweets wrote themselves too, see the <a href="ai-tweet-generator-your-voice.html">AI tweet generator that writes in your voice</a>.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Is this Wispr Flow alternative really free?</h3>
+        <p>Yes. The app, the Whisper model and the Python packages are all free, and there is no account or subscription. You need a Mac with Apple Silicon and about 1.6 GB of disk for the model.</p>
+        <h3>Does it work on an Intel Mac?</h3>
+        <p>No. It uses mlx-whisper, which runs on Apple's MLX framework and needs an M1 chip or newer. It also needs macOS 13 or newer.</p>
+        <h3>Does my audio get sent anywhere?</h3>
+        <p>No. Speech is transcribed on your Mac and nothing is sent to a server. The one thing to watch is the log file, dictate.log, which records the text you dictated for debugging. Delete it whenever you like.</p>
+        <h3>Which apps does it type into?</h3>
+        <p>Whatever app has focus: Slack, Claude, Notes, your browser and so on. It works by pasting, so it needs the Accessibility permission on your Mac.</p>
+        <h3>Can it handle Hindi or mixed languages?</h3>
+        <p>Whisper detects the language automatically by default, and you can force one with a setting. It is accurate but not perfect, especially with names and mixed languages, so read what it typed before you send it.</p>
+      </div>
+
+<div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Talk instead of type, for free</p>
+          <p>Everything you need to run local Whisper dictation on your Mac, plus a README for the permissions. The model (about 1.6 GB) downloads on first start.</p>
+        </div>
+        <a class="download-btn" href="/downloads/free-wispr-flow-alternative-mac.zip" data-lead="free-wispr-flow-alternative-mac" download>⬇ Download free (ZIP, 16 KB)</a>
+      </div>
+
+      <p>Set it up once, pick the right mic, sort the three permissions, and try talking to your tools for a week. Then ask Claude what else on your Mac deserves its own key.</p>
+
+      <div class="post-tags">
+        <span class="post-tag">Wispr Flow Alternative</span>
+        <span class="post-tag">Mac Dictation</span>
+        <span class="post-tag">Whisper</span>
+        <span class="post-tag">Apple Silicon</span>
+        <span class="post-tag">Claude Code</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free tool · Mac</h4>
+        <p>Local Whisper dictation for Apple Silicon. Double-tap Option and talk.</p>
+        <a class="download-btn" href="/downloads/free-wispr-flow-alternative-mac.zip" data-lead="free-wispr-flow-alternative-mac" download>⬇ Download free</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#why">Why I Built It</a></li>
+          <li><a href="#what">What It Does</a></li>
+          <li><a href="#how">How It Works</a></li>
+          <li><a href="#bugs">Three Bugs That Taught Me Something</a></li>
+          <li><a href="#setup">How to Set It Up</a></li>
+          <li><a href="#privacy">Privacy and Limits</a></li>
+          <li><a href="#download">What's in the Download</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free skill, tool and kit in one place.</p></a>
+      <a href="google-antigravity-ide-github-repos.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">GITHUB REPOS</div><h4>65 Repos for Google Antigravity</h4><p>Plugins, skills and free alternatives to paid tools, sorted by use.</p></a>
+      <a href="ai-tweet-generator-your-voice.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE KIT</div><h4>AI Tweet Generator in Your Voice</h4><p>Drafts tweets in your own voice twice a day, and what I learned when I didn't post them.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>

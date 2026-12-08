@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js')</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-QRXY0C7RZR"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());if(!/(^|\.)thesoloentrepreneur\.in$/.test(location.hostname))window['ga-disable-G-QRXY0C7RZR']=true;gtag('config','G-QRXY0C7RZR');</script>
+<link rel="icon" href="/favicon.ico" sizes="48x48"/>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"/>
+<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+<link rel="manifest" href="/site.webmanifest"/>
+<meta name="theme-color" content="#141414"/>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>AI Voice Clone for Hindi and English Faceless Videos</title>
+<meta name="description" content="Use an AI voice clone of your own voice to narrate Hindi and English faceless explainer videos. Free pipeline: Fish Audio, Whisper, Playwright, Remotion."/>
+<link rel="canonical" href="https://www.thesoloentrepreneur.in/blog/ai-voice-clone-hindi-english-videos"/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://www.thesoloentrepreneur.in/blog/ai-voice-clone-hindi-english-videos"/>
+<meta property="og:title" content="AI Voice Clone for Hindi and English Faceless Videos"/>
+<meta property="og:description" content="Use an AI voice clone of your own voice to narrate Hindi and English faceless explainer videos. Free pipeline: Fish Audio, Whisper, Playwright, Remotion."/>
+<meta property="og:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<meta property="og:locale" content="en_IN"/>
+<meta property="article:author" content="Prithal Bhardwaj"/>
+<meta property="article:published_time" content="2026-12-09"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:site" content="@NotesByPrithal"/>
+<meta name="twitter:title" content="AI Voice Clone for Hindi and English Faceless Videos"/>
+<meta name="twitter:description" content="Use an AI voice clone of your own voice to narrate Hindi and English faceless explainer videos. Free pipeline: Fish Audio, Whisper, Playwright, Remotion."/>
+<meta name="twitter:image" content="https://www.thesoloentrepreneur.in/images/og-default.png"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="../site.css"/>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "I let an AI voice clone of my own voice narrate my Hindi and English explainers", "description": "Use an AI voice clone of your own voice to narrate Hindi and English faceless explainer videos. Free pipeline: Fish Audio, Whisper, Playwright, Remotion.", "image": "https://www.thesoloentrepreneur.in/images/og-default.png", "author": {"@type": "Person", "name": "Prithal Bhardwaj", "url": "https://www.thesoloentrepreneur.in"}, "publisher": {"@type": "Organization", "name": "The Solo Entrepreneur", "url": "https://www.thesoloentrepreneur.in", "logo": {"@type": "ImageObject", "url": "https://www.thesoloentrepreneur.in/images/icon-512.png"}}, "datePublished": "2026-12-09", "dateModified": "2026-12-09", "mainEntityOfPage": "https://www.thesoloentrepreneur.in/blog/ai-voice-clone-hindi-english-videos"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.thesoloentrepreneur.in/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.thesoloentrepreneur.in/blog"}, {"@type": "ListItem", "position": 3, "name": "AI Voice Clone for Hindi and English Faceless Videos", "item": "https://www.thesoloentrepreneur.in/blog/ai-voice-clone-hindi-english-videos"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it legal to use an AI voice clone?", "acceptedAnswer": {"@type": "Answer", "text": "Cloning your own voice for your own videos is the normal case. Clone only your own voice, or one you have written permission to use. Cloning someone else's voice without consent can be illegal and breaks the voice provider's terms. Label AI voices where a platform asks you to."}}, {"@type": "Question", "name": "Can I use the free local voice model for a monetised channel?", "acceptedAnswer": {"@type": "Answer", "text": "Not on its own licence. The local engine uses Fish Audio's open S2 Pro weights, which are for research and non-commercial use only. For monetised or client videos, use the hosted Fish Audio API on a paid plan, or another voice engine whose licence allows commercial use."}}, {"@type": "Question", "name": "Does the AI voice clone speak Hindi?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The same script structure works in English and Hindi. Write the Hindi narration fully in Devanagari, including tech words, so the voice and the word timings agree. Review every video, because AI narration can still mispronounce names and numbers."}}, {"@type": "Question", "name": "What computer do I need?", "acceptedAnswer": {"@type": "Answer", "text": "A Mac on Apple Silicon is recommended; that is where it was tested. You need Node.js 20+, Python 3.10+ and Homebrew, plus about 3 GB for the Whisper model and about 11 GB more if you run the voice model locally."}}, {"@type": "Question", "name": "How much does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Everything runs free on your own machine except the hosted Fish Audio API, which is billed per use. Remotion is free for individuals and companies of up to 3 people; larger teams need a company licence."}}]}</script>
+<style>
+.post-header{padding:64px 0 48px;border-bottom:1px solid var(--line)}.post-breadcrumb{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-bottom:20px;text-transform:uppercase;letter-spacing:.1em}.post-breadcrumb a{color:var(--accent)}.post-cat{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.15em;color:var(--muted);margin-bottom:14px}.post-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(26px,5vw,52px);line-height:.95;margin-bottom:20px}.post-title em{font-style:normal;color:var(--accent)}.post-subtitle{font-family:var(--font);font-size:22px;color:var(--muted);max-width:680px;margin-bottom:24px}.post-meta{font-family:var(--font);font-size:15px;color:var(--muted);display:flex;gap:20px;flex-wrap:wrap}.post-layout{display:grid;grid-template-columns:1fr 300px;gap:60px;padding:48px 0 80px;align-items:start}@media(max-width:900px){.post-layout{grid-template-columns:1fr}}.post-content h2{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(20px,3vw,28px);line-height:1;margin:48px 0 16px;padding-top:12px;border-top:1px solid var(--line)}.post-content h2:first-of-type{margin-top:0;border-top:none}.post-content h3{font-family:var(--font);font-size:21px;font-weight:700;margin:28px 0 10px}.post-content p{font-size:18px;line-height:1.65;margin-bottom:18px}.post-content ul,.post-content ol{padding-left:24px;margin-bottom:18px}.post-content li{font-size:18px;line-height:1.6;margin-bottom:8px}.post-content strong{font-weight:700}.callout{border:1px solid var(--line);border-radius:var(--radius);padding:20px 24px;margin:28px 0;background:var(--paper-2)}.callout.accent{background:#f3f3f3;border-color:var(--accent)}.callout.ink{background:var(--ink);color:var(--paper)}.callout-label{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}.callout.ink .callout-label{color:rgba(255,255,255,.6)}.number-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;margin:24px 0}.number-box{border:1px solid var(--line);border-radius:var(--radius);padding:16px;background:var(--paper);text-align:center}.number-box .num{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;color:var(--accent);display:block;margin-bottom:4px}.number-box .label{font-family:var(--font);font-size:13px;color:var(--muted)}.post-table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}.post-table th{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;text-align:left;padding:10px 14px;background:var(--ink);color:var(--paper);border:1px solid var(--line)}.post-table td{padding:10px 14px;border:1px solid var(--line);font-family:var(--font);vertical-align:top}.post-table tr:nth-child(even) td{background:var(--paper-2)}.post-sidebar{position:sticky;top:calc(var(--nav-h) + 24px)}.sidebar-toc{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px}.sidebar-toc h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:14px}.sidebar-toc ol{padding-left:18px}.sidebar-toc li{font-family:var(--font);font-size:15px;margin-bottom:8px}.sidebar-toc a{color:var(--ink)}.sidebar-toc a:hover{color:var(--accent)}.post-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.post-tag{font-family:var(--font-mono);font-size:12px;padding:4px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper-2)}.related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}.related-card{border:1px solid var(--line);border-radius:var(--radius);padding:20px;text-decoration:none;color:inherit;display:block;transition:transform .15s,box-shadow .15s}.related-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.08)}.related-card h4{font-family:var(--font);font-size:17px;margin-bottom:8px}.related-card p{font-size:14px;color:var(--muted)}
+</style>
+<style>
+.download-banner{background:var(--ink);color:#fff;border-radius:var(--radius);padding:24px;margin:8px 0 40px;display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.download-banner img{width:96px;height:auto;border-radius:6px;flex-shrink:0;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.download-banner .db-text{flex:1;min-width:200px}
+.download-banner .db-title{font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:clamp(18px,3vw,23px);margin:0 0 6px;color:#fff}
+.download-banner p{font-size:16px;color:rgba(255,255,255,.72);margin:0;line-height:1.5}
+.post-content a.download-btn,.download-btn{display:inline-flex;align-items:center;gap:8px;padding:14px 24px;background:#fff;color:var(--ink);border-radius:var(--radius);font-family:var(--font);font-weight:650;font-size:15px;text-decoration:none;white-space:nowrap;transition:transform .12s,box-shadow .12s}
+.download-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.sidebar-cta{border:1px solid var(--line);border-radius:var(--radius);padding:20px;background:var(--paper);margin-bottom:24px;text-align:center}
+.sidebar-cta img{width:120px;height:auto;border-radius:6px;margin:0 auto 12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.sidebar-cta h4{font-family:var(--font-mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);margin-bottom:8px}
+.sidebar-cta p{font-size:14px;color:var(--muted);margin-bottom:14px}
+.sidebar-cta .download-btn{background:var(--ink);color:#fff;width:100%;justify-content:center}
+.post-fig{margin:28px 0}
+.post-fig img{width:100%;height:auto;display:block;border-radius:var(--radius);border:1px solid var(--line)}
+.post-fig figcaption{font-size:14px;color:var(--muted);margin-top:8px;line-height:1.5}
+.timeline{display:flex;border:1px solid var(--ink);border-radius:10px;overflow:hidden;margin:24px 0 6px}
+.timeline span{display:block;padding:10px 2px;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:.06em;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:#f3f3f3;border-right:1px solid #d6d6d6}
+.timeline span:nth-child(even){background:#141414;color:#fff}
+.timeline span:last-child{border-right:none}
+.timeline-ends{display:flex;justify-content:space-between;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:24px}
+.post-content pre{background:#141414;color:#f1f1f1;border-radius:var(--radius);padding:18px 20px;margin:18px 0 24px;font-family:var(--font-mono);font-size:13.5px;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.post-content pre .lbl{display:block;color:#9a9a9a;font-size:11px;text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px}
+.post-content code{font-family:var(--font-mono);font-size:.88em;background:#f1f1f1;padding:1px 6px;border-radius:5px}
+.step-num{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#141414;color:#fff;font-size:14px;font-weight:700;margin-right:10px;vertical-align:2px}
+.who{display:inline-block;font-family:var(--font-mono);font-size:10.5px;text-transform:uppercase;letter-spacing:.08em;padding:2px 8px;border-radius:999px;border:1px solid var(--line);margin-right:6px;vertical-align:2px}
+.who.you{background:#141414;color:#fff;border-color:#141414}
+.check-list{list-style:none;padding-left:0}
+.check-list li{position:relative;padding-left:32px}
+.check-list li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border:2px solid #141414;border-radius:4px}
+.table-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.faq h3{font-size:19px}
+.post-content p a,.post-content li a,.post-content td a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+@media(max-width:620px){.timeline{flex-wrap:wrap}.timeline span{flex:1 1 25%!important;font-size:10px;padding:9px 0;border-bottom:1px solid #d6d6d6}.download-banner{padding:20px}.download-banner img{width:72px}}
+</style>
+</head>
+<body class="sub">
+<svg width="0" height="0" style="position:absolute;overflow:hidden" aria-hidden="true"><defs><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="2"/></filter></defs></svg>
+<nav class="nav" id="nav">
+  <a href="../index.html" class="nav-logo"><img class="mark" src="/images/logo-mark.svg" alt="" width="26" height="26">The Solo Entrepreneur</a>
+  <div class="nav-links">
+    <a href="../products.html">Products</a>
+    <a href="../blog.html">Blog</a>
+    <a href="../tools.html">Tools</a>
+    <a href="../community.html">Community</a>
+    <a href="../account.html" id="navAccountLink">Log in</a>
+    <a href="../products.html#lead" class="nav-cta">Get free eBook</a>
+  </div>
+  <button class="nav-burger" aria-label="Menu" onclick="toggleMenu()">☰</button>
+</nav>
+<div class="nav-mobile" id="navMobile">
+  <a href="../products.html">Products</a><a href="../blog.html">Blog</a><a href="../tools.html">Tools</a><a href="../community.html">Community</a><a href="../account.html">Log in</a><a href="../products.html#lead"><strong>Get free eBook →</strong></a>
+</div>
+
+<header class="post-header">
+  <div class="wrap">
+    <div class="post-breadcrumb"><a href="../blog.html">Blog</a> / Build With AI</div>
+    <div class="post-cat">§ Claude Code · Faceless Video · Free Pipeline</div>
+    <h1 class="post-title">I let an <em>AI voice clone</em> of my own voice narrate my Hindi and English explainers</h1>
+    <p class="post-subtitle">Write the video once as a script file. Get back a finished 1080p explainer with my voice, animated headlines, diagrams and real screen recordings, all timed to the spoken words, in English and in Hindi. Here is the pipeline, the rules I follow, and the free download.</p>
+    <div class="post-meta"><span>✍️ Prithal Bhardwaj</span><span>📅 December 2026</span><span>⏱ 7 min read</span><span>📦 Free download</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="post-layout">
+    <article class="post-content" id="article">
+
+      <p>Recording narration is the slowest part of making an explainer. Record it twice, once in English and once in Hindi, and the slowest part doubles. So I built a pipeline where an AI voice clone of my own voice does the reading, and the video builds itself around what it says.</p>
+
+      <p>The narrator in my explainers is a clone made from my own YouTube audio. I write the video as a script file, run one command, and get a finished 1080p MP4: narration, animated headlines, diagrams and real screen recordings with a cursor that moves like a person's, every cue landing on the word that triggers it. Then I hand the same structure a Hindi script and get the Hindi version. No face on screen, no mic session, no timeline dragging.</p>
+
+      <div class="download-banner">
+        <div class="db-text">
+          <p class="db-title">Download the Hindi + English Explainer Pipeline</p>
+          <p>The build scripts, voice engines, Whisper timing, screen recorder and Remotion video, plus an example script in both languages. Free, just your email.</p>
+        </div>
+        <a class="download-btn" href="/downloads/hindi-english-explainer-pipeline.zip" data-lead="hindi-english-explainer-pipeline" download>⬇ Download free (ZIP, 82 KB)</a>
+      </div>
+
+      <div class="number-grid">
+        <div class="number-box"><span class="num">1</span><span class="label">script file per language</span></div>
+        <div class="number-box"><span class="num">4</span><span class="label">steps, one command</span></div>
+        <div class="number-box"><span class="num">1080p</span><span class="label">finished MP4</span></div>
+        <div class="number-box"><span class="num">2</span><span class="label">languages from one structure</span></div>
+      </div>
+
+      <h2 id="what-is">What this AI voice clone pipeline does</h2>
+
+      <p>A "faceless" video is one where you never appear on camera. The story is carried by narration, text and visuals. That makes it a good fit for explainers and tutorials, and a bad fit for anything that depends on your face.</p>
+
+      <p>The pipeline takes a script written as JSON (a plain text format with labelled fields) and turns it into a video in four steps:</p>
+      <ol>
+        <li><strong>Narration.</strong> Each beat of the script is spoken by the voice engine you choose.</li>
+        <li><strong>Word timings.</strong> Whisper, a free speech-to-text model, listens to the narration and records exactly when each word is said.</li>
+        <li><strong>Screen recordings.</strong> Playwright, a browser automation tool, opens real web pages and clicks, types and scrolls on cue.</li>
+        <li><strong>Animation.</strong> Remotion, which makes videos out of web code, assembles the headlines, diagrams, chat bubbles, cards and recordings, then the audio is levelled to a standard online loudness.</li>
+      </ol>
+
+      <figure class="post-fig" style="color:var(--ink)">
+        <svg viewBox="0 0 720 110" role="img" aria-label="Pipeline: script JSON, voice, Whisper word timings, Playwright screen recordings, Remotion, finished MP4 in English and Hindi" style="width:100%;height:auto;display:block" font-family="Geist, sans-serif" font-size="13">
+          <g fill="none" stroke="currentColor" stroke-width="1.5">
+            <rect x="4" y="30" width="100" height="48" rx="10"/><rect x="126" y="30" width="100" height="48" rx="10" stroke-width="3"/>
+            <rect x="248" y="30" width="100" height="48" rx="10"/><rect x="370" y="30" width="100" height="48" rx="10"/>
+            <rect x="492" y="30" width="100" height="48" rx="10"/><rect x="614" y="30" width="102" height="48" rx="10"/>
+            <path d="M104 54h18M226 54h18M348 54h18M470 54h18M592 54h18"/>
+          </g>
+          <g fill="currentColor" text-anchor="middle">
+            <text x="54" y="58">Script JSON</text><text x="176" y="58" font-weight="700">Your voice</text>
+            <text x="298" y="58">Whisper</text><text x="420" y="58">Playwright</text>
+            <text x="542" y="58">Remotion</text><text x="665" y="58">MP4 · EN + HI</text>
+            <text x="176" y="98" font-size="11">clone</text><text x="298" y="98" font-size="11">word timings</text>
+            <text x="420" y="98" font-size="11">screen recordings</text><text x="542" y="98" font-size="11">animation</text>
+          </g>
+        </svg>
+        <figcaption>Each step feeds the next. Change one line of the script and only that line is re-voiced.</figcaption>
+      </figure>
+
+      <h2 id="rules">Rules for using an AI voice clone (read these first)</h2>
+
+      <p>Voice cloning is easy now. That is exactly why the rules matter more than the tech.</p>
+
+      <div class="callout ink">
+        <div class="callout-label">The three rules</div>
+        <p style="margin:0 0 10px;font-size:17px"><strong>1. Clone only your own voice, or one you have written permission to use.</strong> Cloning someone else's voice without consent can be illegal and breaks Fish Audio's terms.</p>
+        <p style="margin:0 0 10px;font-size:17px"><strong>2. Check the licence before you earn from it.</strong> The free local model (Fish Audio's open S2 Pro weights) is for research and non-commercial use only. For monetised or client videos, use the hosted API on a paid plan, or a voice engine whose licence allows it.</p>
+        <p style="margin:0;font-size:17px"><strong>3. Label AI voices where platforms ask.</strong> If an upload form asks whether content is AI-generated or altered, answer honestly.</p>
+      </div>
+
+      <p>The download ships with no voice at all. On first run, the local engine invents a neutral narrator so every beat sounds the same. Swapping in your own voice is a deliberate step you take yourself.</p>
+
+      <h2 id="how">How to make Hindi and English videos with an AI voice clone, step by step</h2>
+
+      <h3><span class="step-num">1</span>Pick a voice engine</h3>
+      <p>There are three, set with one line in a private <code>.env</code> file:</p>
+      <div class="table-scroll">
+      <table class="post-table">
+        <tr><th>Engine</th><th>What it is</th><th>Good for</th></tr>
+        <tr><td><code>say</code></td><td>The Mac's built-in voice</td><td>Quick drafts to check timing</td></tr>
+        <tr><td><code>local</code></td><td>The open S2 Pro model on your Mac. Free, about an 11 GB download, roughly 4× slower than real time on an M-series Mac</td><td>Personal and non-commercial videos</td></tr>
+        <tr><td><code>fish</code></td><td>The hosted <a href="https://fish.audio" target="_blank" rel="noopener">Fish Audio</a> API. Needs an account and key, billed per use</td><td>Monetised and client videos</td></tr>
+      </table>
+      </div>
+
+      <h3><span class="step-num">2</span>Add your own voice</h3>
+      <p>For the local engine, record a clean 10 to 30 second clip of yourself (one speaker, no music), save it as the narrator file with its word-for-word transcript next to it, and rebuild with <code>FORCE_TTS=1</code> so every beat is re-voiced. For the hosted engine, a small script uploads a clean 30 to 60 second recording, creates a private voice and saves its ID for you. My own narrator was cloned from my YouTube audio. It is my voice, so the consent question answers itself.</p>
+
+      <h3><span class="step-num">3</span>Write the script</h3>
+      <p>Each beat in <code>scenes.json</code> has the narration, a small eyebrow label, a headline with one highlighted phrase, and a visual. The visual is a diagram, a chat, a set of cards, or a real screen recording. Anything marked <code>at: "word"</code> happens the moment that word is spoken. That one idea is what makes the video feel edited instead of assembled.</p>
+
+      <h3><span class="step-num">4</span>Script the screen recordings</h3>
+      <p>A screen beat gives Playwright a page to open and a list of steps: click, move, type, scroll, wait, zoom in on an element, or highlight it with a label. The cursor moves on curved, eased paths and typing has an uneven human rhythm. The cursor is redrawn afterwards from a logged path, so it stays sharp even when the video zooms in. If a step starts late for its cue word, the recorder warns you. Only record accounts you own.</p>
+
+      <h3><span class="step-num">5</span>Build</h3>
+      <p>Run <code>pipeline/build.sh</code> for English or <code>pipeline/build.sh script/scenes.hi.json</code> for Hindi. Only beats whose text or voice changed are re-voiced, so small edits are fast. Unchanged screen recordings can be reused, and a live preview lets you tweak visuals before the final render.</p>
+
+      <h2 id="hindi">Making the AI voice clone work in Hindi</h2>
+
+      <p>Hindi is where most pipelines quietly fall apart, usually on timing. The voice says one thing, the transcriber hears another, and every cue drifts. The rules that keep it in sync:</p>
+      <ul>
+        <li><strong>Write the narration fully in Devanagari, tech words included.</strong> Write मेमोरी and एजेंट, not "memory" and "agent". When the voice and Whisper both see the same script, their word timings agree.</li>
+        <li><strong>On-screen text can mix scripts freely.</strong> Headlines in English or Hinglish are fine. Only the spoken text needs to be Devanagari.</li>
+        <li><strong>Fix pronunciation in one place.</strong> A small table maps words the voice gets wrong to how they should be said, for example n8n becomes "n eight n".</li>
+      </ul>
+      <p>The example in the download is the same explainer in both languages: "The 3 kinds of memory every AI agent needs", with a small demo app that the screen beats record.</p>
+
+      <h2 id="limits">What to watch out for</h2>
+      <p>This is not a magic button, and a few limits are worth knowing before you start:</p>
+      <ul>
+        <li><strong>Mispronounced names and numbers.</strong> AI narration still gets some wrong. Watch every video before you publish it.</li>
+        <li><strong>The licence trap.</strong> The free local model is the obvious choice until you monetise. Then it is the wrong one. Decide early.</li>
+        <li><strong>Disk space.</strong> About 11 GB for the local voice model and about 3 GB for Whisper, plus a browser and Node packages.</li>
+        <li><strong>Speed.</strong> The local voice runs at roughly a quarter of real time on an M-series Mac, so long scripts take a while. Draft with the Mac voice first and only switch to your clone when the timing is right.</li>
+        <li><strong>Logins.</strong> To record a site behind a login, you sign in once by hand in a saved browser profile. Keep that profile private.</li>
+      </ul>
+
+      <h2 id="setup">What's in the free download and how to set it up</h2>
+      <p>The folder holds the build and setup scripts, the three voice engines and the voice-creation script, the pronunciation table, the Whisper alignment step, the Playwright recorder, the <a href="https://www.remotion.dev" target="_blank" rel="noopener">Remotion</a> video project with its headline, diagram, chat, cards and screen components, and the example script in English and Hindi.</p>
+      <ol>
+        <li>Run <code>pipeline/setup.sh</code>. It installs ffmpeg, whisper.cpp, the Node packages and Playwright's browser, and creates your <code>.env</code>. Download the Whisper large-v3 model if it says it is missing.</li>
+        <li>Optional: run <code>pipeline/setup.sh local</code> to install the local S2 Pro voice model (the code comes from the <a href="https://github.com/fishaudio/fish-speech" target="_blank" rel="noopener">fish-speech</a> repo).</li>
+        <li>Choose your engine in <code>.env</code>. Start with <code>TTS_ENGINE=say pipeline/build.sh</code> to check timing.</li>
+        <li>Add your own voice, then build the English and Hindi versions.</li>
+      </ol>
+      <p>Or open the folder in Claude Code and ask: "Write a 90-second scenes.json explaining my topic, with one screen demo, then build a draft with the Mac voice." Claude can then translate it into Hindi following the Hindi tips, run the build and fix any timing warnings.</p>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Is it legal to use an AI voice clone?</h3>
+        <p>Cloning your own voice for your own videos is the normal case. Clone only your own voice, or one you have written permission to use. Cloning someone else's voice without consent can be illegal and breaks the voice provider's terms. Label AI voices where a platform asks you to.</p>
+        <h3>Can I use the free local voice model for a monetised channel?</h3>
+        <p>Not on its own licence. The local engine uses Fish Audio's open S2 Pro weights, which are for research and non-commercial use only. For monetised or client videos, use the hosted Fish Audio API on a paid plan, or another voice engine whose licence allows commercial use.</p>
+        <h3>Does the AI voice clone speak Hindi?</h3>
+        <p>Yes. The same script structure works in English and Hindi. Write the Hindi narration fully in Devanagari, including tech words, so the voice and the word timings agree. Review every video, because AI narration can still mispronounce names and numbers.</p>
+        <h3>What computer do I need?</h3>
+        <p>A Mac on Apple Silicon is recommended; that is where it was tested. You need Node.js 20+, Python 3.10+ and Homebrew, plus about 3 GB for the Whisper model and about 11 GB more if you run the voice model locally.</p>
+        <h3>How much does it cost?</h3>
+        <p>Everything runs free on your own machine except the hosted Fish Audio API, which is billed per use. Remotion is free for individuals and companies of up to 3 people; larger teams need a company licence.</p>
+      </div>
+
+      <div class="download-banner" style="margin-top:40px">
+        <div class="db-text">
+          <p class="db-title">Make your first explainer this week</p>
+          <p>Start with the Mac's draft voice to check timing, then switch to your own cloned voice. Everything in this post, in one 82 KB folder.</p>
+        </div>
+        <a class="download-btn" href="/downloads/hindi-english-explainer-pipeline.zip" data-lead="hindi-english-explainer-pipeline" download>⬇ Download free (ZIP, 82 KB)</a>
+      </div>
+
+      <p>Find this and every other kit on the <a href="../free-claude-skills">free Claude Code skills</a> page. If you want short vertical videos instead of explainers, see how I run <a href="faceless-reels-autopilot-claude-code.html">faceless reels on autopilot with Claude Code</a>. And if you go live as well, grab the <a href="free-obs-overlay-kit.html">free OBS overlay kit</a>.</p>
+
+      <div class="post-tags">
+        <span class="post-tag">AI Voice Clone</span>
+        <span class="post-tag">Hindi Video</span>
+        <span class="post-tag">Faceless Video</span>
+        <span class="post-tag">Remotion</span>
+        <span class="post-tag">Whisper</span>
+        <span class="post-tag">Playwright</span>
+        <span class="post-tag">Fish Audio</span>
+        <span class="post-tag">Free Download</span>
+      </div>
+    </article>
+
+    <aside class="post-sidebar">
+      <div class="sidebar-cta">
+        <h4>Free pipeline · 82 KB</h4>
+        <p>Script in, finished English and Hindi explainer out. Ships with no voice: you add your own.</p>
+        <a class="download-btn" href="/downloads/hindi-english-explainer-pipeline.zip" data-lead="hindi-english-explainer-pipeline" download>⬇ Download free (ZIP, 82 KB)</a>
+      </div>
+      <nav class="sidebar-toc">
+        <h4>📋 In This Post</h4>
+        <ol>
+          <li><a href="#what-is">What the Pipeline Does</a></li>
+          <li><a href="#rules">Voice Clone Rules</a></li>
+          <li><a href="#how">How It Works, Step by Step</a></li>
+          <li><a href="#hindi">Making It Work in Hindi</a></li>
+          <li><a href="#limits">What to Watch Out For</a></li>
+          <li><a href="#setup">Download and Set Up</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ol>
+      </nav>
+    </aside>
+  </div>
+</div>
+
+<div style="border-top:1px solid var(--line);padding:48px 0;background:var(--paper-2)">
+  <div class="wrap">
+    <h3 style="font-family:var(--font);font-weight:650;letter-spacing:-.02em;font-size:24px;margin-bottom:24px">Keep building with AI →</h3>
+    <div class="related-grid">
+      <a href="../free-claude-skills" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FREE SKILLS</div><h4>All free Claude Code skills</h4><p>Every free kit, skill and playbook in one place.</p></a>
+      <a href="faceless-reels-autopilot-claude-code.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">FACELESS REELS</div><h4>Faceless Reels on Autopilot</h4><p>Three animated reels a day, made by Claude Code with free tools.</p></a>
+      <a href="free-obs-overlay-kit.html" class="related-card"><div style="font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-bottom:6px">LIVE STREAMING</div><h4>Free OBS Overlay Kit</h4><p>A full stream look built from one JSON file, with music composed in code.</p></a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== FOOTER ===== -->
+<div class="foot-wrap">
+  <div class="foot-curve"></div>
+  <footer class="footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <div class="foot-brand"><img class="mark" src="/images/logo-mark-light.svg" alt="" width="30" height="30">The Solo Entrepreneur</div>
+          <p class="foot-tag">Build smarter. Automate more. Earn online — without a co-founder.</p>
+        </div>
+        <div class="foot-col">
+          <a href="../products.html">Products</a>
+          <a href="../products.html#templates">Automation templates</a>
+          <a href="../products.html#pdf">Business-idea ebooks</a>
+          <a href="../blog.html">Playbooks &amp; blog</a>
+          <a href="../tools.html">Free tools</a>
+          <a href="../community.html">Founders Wing</a>
+          <a href="../videos.html">Videos</a>
+          <a href="../account.html">My account</a>
+        </div>
+        <div class="foot-col">
+          <a href="https://www.youtube.com/@thesoloentrepreneur07" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.instagram.com/thesoloentrepreneur.yt/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://twitter.com/NotesByPrithal" target="_blank" rel="noopener">X (Twitter)</a>
+          <a href="/contact">Contact</a>
+          <a href="/return-policy">Refund &amp; cancellation</a>
+          <a href="/shipping-policy">Shipping &amp; delivery</a>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© The Solo Entrepreneur 2025–2026</span>
+        <a href="../privacy-policy.html">Privacy policy</a>
+        <a href="../terms.html">Terms</a>
+      </div>
+    </div>
+  </footer>
+</div>
+<script src="../site.js"></script>
+<script src="../lead-gate.js" defer></script>
+</body>
+</html>
