@@ -29,15 +29,31 @@ const PLAN_BY_PRODUCT_ID = Object.fromEntries(
 // price. The code is only a lookup key, so it can't be used to invent a price.
 // This used to be a forced Razorpay offer, but that offer wasn't enabled for
 // UPI, so checkout hid UPI whenever the code was applied.
-// No code is running now (DIWALI ended 15 Nov 2026). To run one, add e.g.
+// A coupon takes either percentOff or amountOff (in paise). Examples:
 //   CODE: { percentOff: 20, label: '20% off', plans: ['starter', 'annual'], endsOn: 'YYYY-MM-DD' }
-const COUPONS = {};
+//   CODE: { amountOff: 100000, label: '₹1,000 off', plans: ['starter'] }
+// Codes are matched ignoring case, spaces and hyphens ("vip pass" = VIPPASS).
+const COUPONS = {
+  // Private code for people Prithal invites personally. It is never shown on
+  // either site; it only works when someone types it or opens ?coupon=VIPPASS.
+  VIPPASS: { amountOff: 100000, label: '₹1,000 off', plans: ['starter', 'annual'] },
+};
+
+const normalizeCode = raw => raw.trim().toUpperCase().replace(/[\s-]+/g, '');
+
+function discountedAmount(amount, coupon) {
+  const off = coupon.amountOff != null
+    ? coupon.amountOff
+    : Math.round(amount * coupon.percentOff / 100);
+  // Never let a coupon take an order to zero or below.
+  return Math.max(amount - off, 100);
+}
 
 const todayIST = () => new Date(Date.now() + 5.5 * 3600 * 1000).toISOString().slice(0, 10);
 
 function resolveCoupon(rawCode, planKey) {
   if (!rawCode || typeof rawCode !== 'string') return null;
-  const code = rawCode.trim().toUpperCase();
+  const code = normalizeCode(rawCode);
   const coupon = Object.hasOwn(COUPONS, code) ? COUPONS[code] : null;
   if (!coupon) return null;
   if (!coupon.plans.includes(planKey)) return null;
@@ -74,7 +90,7 @@ export default async function handler(req, res) {
 
   const appliedCoupon = resolveCoupon(coupon, planKey);
   const amount = appliedCoupon
-    ? Math.round(selectedPlan.amount * (100 - appliedCoupon.percentOff) / 100)
+    ? discountedAmount(selectedPlan.amount, appliedCoupon)
     : selectedPlan.amount;
 
   const credentials = Buffer.from(
@@ -95,7 +111,7 @@ export default async function handler(req, res) {
         // Guest checkout: never trust a caller-supplied account ID.
         // claim_my_orders must bind this email to a verified account in the DB.
         user_id: '',
-        coupon: appliedCoupon ? coupon.trim().toUpperCase() : '',
+        coupon: appliedCoupon ? normalizeCode(coupon) : '',
       },
     };
 

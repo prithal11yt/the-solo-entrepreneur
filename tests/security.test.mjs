@@ -80,6 +80,16 @@ test('an ended or unknown coupon charges full price and says so',async t=>{
   assert.equal(payloads.length,1);assert.equal(payloads[0].offers,undefined);assert.equal(payloads[0].amount,749900);
   assert.equal(res.body.amount,749900);assert.equal(res.body.couponApplied,false);assert.ok(res.body.couponError);
 });
+test('VIPPASS takes 1,000 rupees off either membership and nothing else',async t=>{
+  const payloads=[];t.mock.method(globalThis,'fetch',async(url,opts)=>{payloads.push(JSON.parse(opts.body));return {ok:true,status:200,json:async()=>({id:'order_vip'})};});
+  for(const [plan,coupon,expected] of [['starter','VIPPASS',649900],['annual','VIPPASS',1149900],['starter',' vip pass ',649900],['starter','vip-pass',649900]]){
+    const res=response();await createOrder(request({plan,coupon,name:'Test',email:'test@example.com'}),res);
+    assert.equal(res.body.amount,expected);assert.equal(res.body.couponApplied,true);
+    assert.equal(payloads.at(-1).amount,expected);assert.equal(payloads.at(-1).notes.coupon,'VIPPASS');
+  }
+  const other=response();await createOrder(request({product_id:'pdf',coupon:'VIPPASS',name:'Test',email:'test@example.com'}),other);
+  assert.equal(other.body.amount,49900);assert.equal(other.body.couponApplied,false);
+});
 const signed=(orderId,paymentId)=>({razorpay_order_id:orderId,razorpay_payment_id:paymentId,
   razorpay_signature:createHmac('sha256','test-only').update(`${orderId}|${paymentId}`).digest('hex')});
 test('payment signatures accept genuine data and reject tampering',async t=>{
