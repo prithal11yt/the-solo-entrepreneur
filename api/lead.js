@@ -21,6 +21,7 @@ const SOURCES = new Set([
   'podcast-prep-sop',
   'google-antigravity-repos',
   'free-wispr-flow-alternative-mac',
+  'product-launch-video-with-ai',
 ]);
 
 export default async function handler(req, res) {
