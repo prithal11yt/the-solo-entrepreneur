@@ -22,6 +22,7 @@ const SOURCES = new Set([
   'google-antigravity-repos',
   'free-wispr-flow-alternative-mac',
   'product-launch-video-with-ai',
+  'ai-startup-ideas-2027',
 ]);
 
 export default async function handler(req, res) {
